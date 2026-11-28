@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "tool_version": "1.1.0",
-  "checked_at": "2026-11-28T15:42:29.3123708Z",
+  "checked_at": "2026-11-28T21:42:43.8561604Z",
   "enabled": true,
   "config_from_server": true,
   "config": {
@@ -12,27 +12,27 @@
     "run_now_after": ""
   },
   "ran_probe": true,
-  "last_probe_at": "2026-11-28T15:42:29.3123708Z",
-  "catalog_revision": 364,
+  "last_probe_at": "2026-11-28T21:42:43.8561604Z",
+  "catalog_revision": 366,
   "total_keys": 1015,
   "hidden": 9,
-  "cycle_position": 793,
+  "cycle_position": 865,
   "error": "",
   "pages": {
-    "catalog_revision": 364,
+    "catalog_revision": 366,
     "changed": true,
     "freshness": "ok",
     "availability": "ok",
     "error": ""
   },
   "last_probe": {
-    "at": "2026-11-28T15:42:29.3123708Z",
-    "seconds": 586,
+    "at": "2026-11-28T21:42:43.8561604Z",
+    "seconds": 78,
     "probed": 100,
     "ok": 90,
-    "hashed": 35,
-    "transient": 0,
-    "broken": 7,
+    "hashed": 20,
+    "transient": 1,
+    "broken": 6,
     "hash_mismatch": 3,
     "skipped": 0,
     "wide_outage": false
@@ -1163,34 +1163,10 @@
   ],
   "heal_blocked": [
     {
-      "vkey": "w:ablaze.floorp|latest",
-      "slug": "ablaze-floorp",
-      "version": "latest",
-      "reason_vi": "không sinh được link thay thế cho lỗi \"winget manifest missing\" (winget-pkgs chưa có bản mới hơn latest)"
-    },
-    {
-      "vkey": "w:anaconda.miniconda3|latest",
-      "slug": "anaconda-miniconda3",
-      "version": "latest",
-      "reason_vi": "không sinh được link thay thế cho lỗi \"winget manifest missing\" (winget-pkgs chưa có bản mới hơn latest)"
-    },
-    {
-      "vkey": "w:codeium.windsurf|2.3.15",
-      "slug": "codeium-windsurf",
-      "version": "2.3.15",
-      "reason_vi": "link cố định không ghi số phiên bản: HTTP 404; winget-pkgs chưa có bản mới hơn 2.3.15"
-    },
-    {
       "vkey": "w:delugeteam.deluge|2.2.0",
       "slug": "delugeteam-deluge",
       "version": "2.2.0",
       "reason_vi": "đổi http sang https: network error: The SSL connection could not be established, see inner exception.; winget-pkgs chưa có bản mới hơn 2.2.0"
-    },
-    {
-      "vkey": "w:iridiumio.compactgui|latest",
-      "slug": "iridiumio-compactgui",
-      "version": "latest",
-      "reason_vi": "không sinh được link thay thế cho lỗi \"winget manifest missing\" (winget-pkgs chưa có bản mới hơn latest)"
     },
     {
       "vkey": "w:microsoft.office|16.0.20228.20124",
@@ -1233,18 +1209,6 @@
       "slug": "techpowerup-throttlestop",
       "version": "9.7",
       "reason_vi": "bộ cài là tệp zip: không có chữ ký Authenticode để kiểm người phát hành, không tự chữa (chủ xem SHA-256 mới rồi duyệt tay)"
-    },
-    {
-      "vkey": "w:wampserver.wampserver|3.4.0",
-      "slug": "wampserver-wampserver",
-      "version": "3.4.0",
-      "reason_vi": "link cố định không ghi số phiên bản: HTTP 404; winget-pkgs chưa có bản mới hơn 3.4.0"
-    },
-    {
-      "vkey": "w:warp.warp|latest",
-      "slug": "warp-warp",
-      "version": "latest",
-      "reason_vi": "không sinh được link thay thế cho lỗi \"winget manifest missing\" (winget-pkgs chưa có bản mới hơn latest)"
     }
   ]
 }
