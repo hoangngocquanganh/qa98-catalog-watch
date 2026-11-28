@@ -234,6 +234,11 @@ namespace CatalogWatch
             var n = Parse("InstallerType: exe\nInstallers:\n- Architecture: x64\n  InstallerUrl: https://h/a.exe\n  InstallerSwitches:\n    Silent: ''\n    Custom: /S\n- Architecture: x86\n  InstallerType: msi\n  InstallerUrl: https://h/b.msi\n");
             Check(n.Count == 2 && SilentCheck(n, CpuArch.X64) == "exe_no_switch", "kiểm im lặng: exe thiếu Silent phải ra exe_no_switch");
             Check(SilentCheck(n, CpuArch.Neutral) == "ok", "kiểm im lặng: bản neutral còn file msi là ok");
+            static string Dirs(params string[] n) => "[" + string.Join(",", n.Select(x => "{\"type\":\"dir\",\"name\":\"" + x + "\"}")) + ",{\"type\":\"file\",\"name\":\"9.9\"}]";
+            Check(LinkProbeLogic.PickLatestWingetDir(Dirs("12.9.2@146.0.2", "12.21.0@159.0", "12.20.2@158.0.1", "Beta")) == "12.21.0@159.0", "bản latest: phải chọn thư mục mới nhất theo số, bỏ thư mục con / tệp");
+            Check(LinkProbeLogic.PickLatestWingetDir(Dirs("v4.0.0-beta.12", "3.8.0", "v4.0.0-beta.9")) == "3.8.0", "bản latest: tên bắt đầu bằng số đứng trên tên có tiền tố v (như WinGet)");
+            Check(LinkProbeLogic.PickLatestWingetDir(Dirs("v0.2026.11.04.08.17.stable_01", "v0.2026.11.18.08.17.stable_04", "v0.2026.10.14.08.27.stable_03")) == "v0.2026.11.18.08.17.stable_04", "bản latest: toàn tên tiền tố v vẫn chọn bản mới nhất");
+            Check(LinkProbeLogic.PickLatestWingetDir("{\"message\":\"Not Found\"}") == null, "bản latest: JSON lỗi phải ra null");
             return bad;
         }
     }

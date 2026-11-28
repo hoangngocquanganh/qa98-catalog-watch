@@ -327,6 +327,30 @@ namespace SysInfoWpf.Services.SoftwareCenter.Health
             return res;
         }
 
+        /// <summary>
+        /// Catalog phát version "latest" khi số bản WinGet không ghim được (VD "12.20.2@158.0.1", "v4.0.0-beta.12"): app cài bản mới nhất,
+        /// nên bot phải dò manifest của thư mục bản mới nhất thật, không phải manifests/.../latest/ (không tồn tại).
+        /// Ưu tiên tên bắt đầu bằng chữ số (như WinGet xếp "3.8.0" trên "v4.0.0-beta.12"); không có thì lấy tên chứa chữ số, bỏ "v" đầu khi so.
+        /// </summary>
+        public static string PickLatestWingetDir(string json)
+        {
+            var all = new List<string>();
+            try
+            {
+                using var doc = System.Text.Json.JsonDocument.Parse(json ?? "");
+                if (doc.RootElement.ValueKind == System.Text.Json.JsonValueKind.Array)
+                    foreach (var e in doc.RootElement.EnumerateArray())
+                        if (e.ValueKind == System.Text.Json.JsonValueKind.Object && e.TryGetProperty("type", out var ty) && ty.GetString() == "dir"
+                            && e.TryGetProperty("name", out var nm) && nm.GetString() is string s && s.Length <= 128 && s.Any(char.IsDigit))
+                            all.Add(s);
+            }
+            catch (System.Text.Json.JsonException) { }
+            var pool = all.Where(s => char.IsDigit(s[0])).ToList();
+            if (pool.Count == 0) pool = all;
+            static string Bare(string s) => s.Length > 1 && (s[0] == 'v' || s[0] == 'V') && char.IsDigit(s[1]) ? s.Substring(1) : s;
+            return pool.OrderByDescending(Bare, Comparer<string>.Create(CompareVersions)).FirstOrDefault();
+        }
+
         /// <summary>Loại đề xuất cho người duyệt (proposals.json, dữ liệu KHÔNG tin cậy).</summary>
         public static string Classify(ProbeOutcome o, bool hidden, Discovery d)
         {
@@ -392,7 +416,9 @@ namespace SysInfoWpf.Services.SoftwareCenter.Health
                 var sources = new List<Source>();
                 if (t.IsWinget)
                 {
-                    string murl = LinkProbeLogic.WingetManifestUrl(t.ManifestId, t.Version);
+                    var (ver, vf, vr) = await ResolveWingetVersionAsync(t, ct);
+                    if (vf != null) { perTarget.Add((t, null, vf, "winget manifest list " + vr, LinkProbeLogic.WingetDirApiUrl(t.ManifestId))); continue; }
+                    string murl = LinkProbeLogic.WingetManifestUrl(t.ManifestId, ver);
                     res.Tried.Add(LinkProbeLogic.PublicUrl(murl));
                     var (yaml, mf, mr) = await GetTextAsync(murl, ct);
                     if (mf != null) { perTarget.Add((t, null, mf, mr == "HTTP 404" ? "winget manifest missing" : "winget manifest " + mr, murl)); continue; }
@@ -452,6 +478,7 @@ namespace SysInfoWpf.Services.SoftwareCenter.Health
         {
             var d = new Discovery();
             if (!SoftwareCatalogParser.IsSafeWingetId(t.ManifestId) || t.Version.Length == 0) return d;
+            if (IsLatest(t)) return d;   // "latest" luôn theo bản mới nhất: không có bản cũ / mới hơn để đề xuất, chỉ báo lỗi dò
             string murl = LinkProbeLogic.WingetManifestUrl(t.ManifestId, t.Version);
             var (yaml, fail, _) = await GetTextAsync(murl, ct);
             if (fail == null)
@@ -486,6 +513,19 @@ namespace SysInfoWpf.Services.SoftwareCenter.Health
             if (ni.Count > 0) { d.CandidateUrl = LinkProbeLogic.PublicUrl(ni[0].Url); d.CandidateSha256 = ni[0].Sha256; }
             d.Note = "approved version missing from winget-pkgs; newer manifest found (needs review, not downloaded)";
             return d;
+        }
+
+        static bool IsLatest(ProbeTarget t) => t.IsWinget && string.Equals(t.Version, "latest", StringComparison.OrdinalIgnoreCase);
+
+        /// <summary>Bản manifest cần dò: version đã ghim, hoặc thư mục bản mới nhất trên winget-pkgs khi catalog phát "latest".</summary>
+        async Task<(string Version, ProbeOutcome? Fail, string Reason)> ResolveWingetVersionAsync(ProbeTarget t, CancellationToken ct)
+        {
+            if (!IsLatest(t)) return (t.Version, null, "");
+            if (!SoftwareCatalogParser.IsSafeWingetId(t.ManifestId)) return (null, ProbeOutcome.Broken, "unsafe winget id");
+            var (json, f, r) = await GetTextAsync(LinkProbeLogic.WingetDirApiUrl(t.ManifestId), ct);
+            if (f != null) return (null, f, r);
+            string v = LinkProbeLogic.PickLatestWingetDir(json);
+            return v == null ? (null, ProbeOutcome.Broken, "no version folder") : (v, null, "");
         }
 
         // ------------------------------------------------------------------ HTTP
