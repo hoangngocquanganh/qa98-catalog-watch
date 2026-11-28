@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "tool_version": "1.1.0",
-  "checked_at": "2026-11-28T15:35:20.89947Z",
+  "checked_at": "2026-11-28T15:42:29.3123708Z",
   "enabled": true,
   "config_from_server": true,
   "config": {
@@ -12,29 +12,29 @@
     "run_now_after": ""
   },
   "ran_probe": true,
-  "last_probe_at": "2026-11-28T15:35:20.89947Z",
-  "catalog_revision": 363,
+  "last_probe_at": "2026-11-28T15:42:29.3123708Z",
+  "catalog_revision": 364,
   "total_keys": 1015,
-  "hidden": 15,
-  "cycle_position": 725,
+  "hidden": 9,
+  "cycle_position": 793,
   "error": "",
   "pages": {
-    "catalog_revision": 363,
+    "catalog_revision": 364,
     "changed": true,
     "freshness": "ok",
     "availability": "ok",
     "error": ""
   },
   "last_probe": {
-    "at": "2026-11-28T15:35:20.89947Z",
-    "seconds": 66,
-    "probed": 99,
-    "ok": 86,
-    "hashed": 26,
-    "transient": 1,
-    "broken": 9,
+    "at": "2026-11-28T15:42:29.3123708Z",
+    "seconds": 586,
+    "probed": 100,
+    "ok": 90,
+    "hashed": 35,
+    "transient": 0,
+    "broken": 7,
     "hash_mismatch": 3,
-    "skipped": 1,
+    "skipped": 0,
     "wide_outage": false
   },
   "silent_missing": [
@@ -1191,12 +1191,6 @@
       "slug": "iridiumio-compactgui",
       "version": "latest",
       "reason_vi": "không sinh được link thay thế cho lỗi \"winget manifest missing\" (winget-pkgs chưa có bản mới hơn latest)"
-    },
-    {
-      "vkey": "w:kde.okular|26.11.80",
-      "slug": "kde-okular",
-      "version": "26.11.80",
-      "reason_vi": "link cố định không ghi số phiên bản: HTTP 404; winget-pkgs chưa có bản mới hơn 26.11.80"
     },
     {
       "vkey": "w:microsoft.office|16.0.20228.20124",

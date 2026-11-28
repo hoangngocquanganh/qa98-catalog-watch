@@ -1,9 +1,9 @@
 # Báo cáo dò link bộ cài QA98
 
-- Lượt chạy: 2026-11-28 15:35 UTC — catalog revision 363, 1015 khoá (gói × phiên bản) cần dò.
-- Đã dò lượt này: **100** — đạt 86 (tải cả file kiểm SHA-256: 26), lỗi tạm 1, link chết 9, sai file 3, bỏ qua (file quá giới hạn tải thử) 1.
-- Đang tạm ẩn: **15** (mới ẩn lượt này 0, vừa hiện lại 0).
-- Đề xuất (proposals.json, dữ liệu chưa tin cậy): healthy 86, needs_review 12, transient 1.
+- Lượt chạy: 2026-11-28 15:42 UTC — catalog revision 364, 1015 khoá (gói × phiên bản) cần dò.
+- Đã dò lượt này: **100** — đạt 90 (tải cả file kiểm SHA-256: 35), lỗi tạm 0, link chết 7, sai file 3, bỏ qua (file quá giới hạn tải thử) 0.
+- Đang tạm ẩn: **9** (mới ẩn lượt này 0, vừa hiện lại 4).
+- Đề xuất (proposals.json, dữ liệu chưa tin cậy): healthy 90, needs_review 10.
 
 Ngưỡng: link chết / sai file ẩn sau 3 lượt lỗi, mỗi lượt cách lượt trước ≥ 6 giờ; lỗi tạm (timeout, 429, 5xx) không bao giờ ẩn; đang ẩn cần 2 lượt đạt (có kiểm SHA-256) mới hiện lại.
 
@@ -11,12 +11,8 @@ Ngưỡng: link chết / sai file ẩn sau 3 lượt lỗi, mỗi lượt cách 
 
 | Gói | Bản | Lý do | Từ lúc | Số lần lỗi | Ghi chú | Link đã thử |
 |---|---|---|---|---|---|---|
-| Ablaze.Floorp | latest | winget manifest missing | — | 0 | https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Ablaze/Floorp/latest/Ablaze.Floorp.installer.yaml | https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Ablaze/Floorp/12.21.0%40159.0/Ablaze.Floorp.installer.yaml<br>https://github.com/Floorp-Projects/Floorp/releases/download/v12.21.0/floorp-windows-x86_64.installer.exe |
-| Anaconda.Miniconda3 | latest | winget manifest missing | — | 0 | https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Anaconda/Miniconda3/latest/Anaconda.Miniconda3.installer.yaml | https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Anaconda/Miniconda3/py314_26.9.4-1/Anaconda.Miniconda3.installer.yaml<br>https://repo.anaconda.com/miniconda/Miniconda3-py314_26.9.4-1-Windows-x86_64.exe |
-| Codeium.Windsurf | 2.3.15 | HTTP 404 | 2026-11-25 13:37 UTC | 7 | https://windsurf-stable.codeiumdata.com/win32-x64-user/stable/c46c49e94b4d3f41181204d59809d8f1b2c48d68/WindsurfUserSetup-x64-2.3.15.exe | https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/Codeium/Windsurf/2.3.15/Codeium.Windsurf.installer.yaml<br>https://windsurf-stable.codeiumdata.com/win32-x64-user/stable/c46c49e94b4d3f41181204d59809d8f1b2c48d68/WindsurfUserSetup-x64-2.3.15.exe<br>https://windsurf-stable.codeiumdata.com/win32-x64/stable/c46c49e94b4d3f41181204d59809d8f1b2c48d68/WindsurfSetup-x64-2.3.15.exe<br>https://windsurf-stable.codeiumdata.com/win32-arm64-user/stable/c46c49e94b4d3f41181204d59809d8f1b2c48d68/WindsurfUserSetup-arm64-2.3.15.exe<br>https://windsurf-stable.codeiumdata.com/win32-arm64/stable/c46c49e94b4d3f41181204d59809d8f1b2c48d68/WindsurfSetup-arm64-2.3.15.exe |
 | DelugeTeam.Deluge | 2.2.0 | url is not https | 2026-11-10 11:35 UTC | 46 | http://download.deluge-torrent.org/windows/deluge-2.2.0-win32-setup.exe | https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DelugeTeam/Deluge/2.2.0/DelugeTeam.Deluge.installer.yaml<br>http://download.deluge-torrent.org/windows/deluge-2.2.0-win32-setup.exe<br>http://download.deluge-torrent.org/windows/deluge-2.2.0-win64-setup.exe |
-| Freeplane.Freeplane | 1.13.5 | sha256 mismatch | 2026-11-26 14:22 UTC | 5 | https://sourceforge.net/projects/freeplane/files/freeplane%20stable/Freeplane-Setup-1.13.5.exe/download expected 4261a47714ae3fcff1cf6ce33f4b186a10bc66baed605b60d167c598a0290816 got d4b65a2c9ad12dcfa7ec34e7a9cca6d1a08d6f2e5e023691d726365e24644959 | https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/f/Freeplane/Freeplane/1.13.5/Freeplane.Freeplane.installer.yaml<br>https://sourceforge.net/projects/freeplane/files/freeplane%20stable/Freeplane-Setup-1.13.5.exe/download |
-| IridiumIO.CompactGUI | latest | winget manifest missing | — | 0 | https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/IridiumIO/CompactGUI/latest/IridiumIO.CompactGUI.installer.yaml | https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/IridiumIO/CompactGUI/3.8.0/IridiumIO.CompactGUI.installer.yaml<br>https://github.com/IridiumIO/CompactGUI/releases/download/v3.8.0/CompactGUI.exe |
+| Freeplane.Freeplane | 1.13.5 | sha256 mismatch | 2026-11-26 14:22 UTC | 5 | https://sourceforge.net/projects/freeplane/files/freeplane%20stable/Freeplane-Setup-1.13.5.exe/download expected 4261a47714ae3fcff1cf6ce33f4b186a10bc66baed605b60d167c598a0290816 got d4b65a2c9ad12dcfa7ec34e7a9cca6d1a08d6f2e5e023691d726365e24644959 | https://github.com/freeplane/freeplane/releases/download/release-1.13.5/Freeplane-Setup-1.13.5.exe<br>https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/f/Freeplane/Freeplane/1.13.5/Freeplane.Freeplane.installer.yaml<br>https://sourceforge.net/projects/freeplane/files/freeplane%20stable/Freeplane-Setup-1.13.5.exe/download |
 | Microsoft.Office | 16.0.20228.20124 | sha256 mismatch | 2026-11-11 18:46 UTC | 43 | https://officecdn.microsoft.com/pr/wsus/setup.exe expected f266bc16834fbfae5aa7aca7c27ed5f393cac0bb2acebc2d5bb2dd7813cf7497 got daea2a1c2beef16e88dded58916b9c4d816ff247e76ee5ebb41c3810fee16be1 | https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/Office/16.0.20228.20124/Microsoft.Office.installer.yaml<br>https://officecdn.microsoft.com/pr/wsus/setup.exe |
 | PaulPacifico.ShutterEncoder | 20.5 | sha256 mismatch | 2026-11-23 02:54 UTC | 13 | https://www.shutterencoder.com/Shutter%20Encoder%2020.5%20Windows%2064bits.exe expected 18779ec1472e6ee4712ca7e74d1d03c19baee8add2315d675acc58673f9d8e0b got 888898bf804e80d6d6c320183cfb4d4ace727249ee641f5eb13b919326d12031 | https://www.shutterencoder.com/Shutter%20Encoder%2020.5%20Windows%2064bits.exe<br>https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/PaulPacifico/ShutterEncoder/20.5/PaulPacifico.ShutterEncoder.installer.yaml |
 | PearAI.PearAI | 1.8.9 | HTTP 404 | 2026-11-17 08:34 UTC | 27 | https://pearai-app.nyc3.digitaloceanspaces.com/PearAI-latest/windows-x64/PearAISetup.exe | https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/PearAI/PearAI/1.8.9/PearAI.PearAI.installer.yaml<br>https://pearai-app.nyc3.digitaloceanspaces.com/PearAI-latest/windows-x64/PearAISetup.exe |
@@ -24,31 +20,32 @@ Ngưỡng: link chết / sai file ẩn sau 3 lượt lỗi, mỗi lượt cách 
 | TechPowerUp.GPU-Z | 2.72.0 | HTTP 404 | 2026-11-24 00:04 UTC | 11 | https://us1-dl.techpowerup.com/files/GPU-Z.2.72.0.exe | https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/TechPowerUp/GPU-Z/2.72.0/TechPowerUp.GPU-Z.installer.yaml<br>https://us1-dl.techpowerup.com/files/GPU-Z.2.72.0.exe |
 | TechPowerUp.NVCleanstall | 1.19.0 | redirect to non-https | 2026-11-13 18:16 UTC | 38 | https://closest-dl.techpowerup.com/files/NVCleanstall_1.19.0.exe | https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/TechPowerUp/NVCleanstall/1.19.0/TechPowerUp.NVCleanstall.installer.yaml<br>https://closest-dl.techpowerup.com/files/NVCleanstall_1.19.0.exe |
 | TechPowerUp.ThrottleStop | 9.7 | HTTP 404 | 2026-11-13 18:16 UTC | 38 | https://uk2-dl.techpowerup.com/files/ThrottleStop_9.7.zip | https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/TechPowerUp/ThrottleStop/9.7/TechPowerUp.ThrottleStop.installer.yaml<br>https://uk2-dl.techpowerup.com/files/ThrottleStop_9.7.zip |
-| Wampserver.Wampserver | 3.4.0 | HTTP 404 | 2026-11-24 09:45 UTC | 10 | https://wampserver.aviatechno.net/files/install/wampserver3.4.0_x64.exe | https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/w/Wampserver/Wampserver/3.4.0/Wampserver.Wampserver.installer.yaml<br>https://wampserver.aviatechno.net/files/install/wampserver3.4.0_x64.exe |
-| Warp.Warp | latest | winget manifest missing | — | 0 | https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/w/Warp/Warp/latest/Warp.Warp.installer.yaml | https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/w/Warp/Warp/v0.2026.11.18.08.17.stable_04/Warp.Warp.installer.yaml<br>https://app.warp.dev/download/windows |
 
 Duyệt: sửa link / hash trong catalog rồi ký lại (bản mới => khoá mới, mục cũ tự hết tác dụng), hoặc chờ bot tự hiện lại khi link hết lỗi. Hiện lại bằng tay: xoá mục khỏi state.json (README).
 
 ## Vừa hiện lại
 
-Không có.
+| Gói | Bản | Đạt lần cuối |
+|---|---|---|
+| Ablaze.Floorp | latest | 2026-11-28 15:42 UTC |
+| Anaconda.Miniconda3 | latest | 2026-11-28 15:42 UTC |
+| IridiumIO.CompactGUI | latest | 2026-11-28 15:42 UTC |
+| Warp.Warp | latest | 2026-11-28 15:42 UTC |
 
 ## Đề xuất cần duyệt
 
 | Gói | Bản | Loại | Bản đề xuất | URL đề xuất | SHA-256 đề xuất | Bằng chứng |
 |---|---|---|---|---|---|---|
-| Codeium.Windsurf | 2.3.15 | needs_review | — | — | — | https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/Codeium/Windsurf/2.3.15/Codeium.Windsurf.installer.yaml winget manifest exists but installer does not serve the expected file |
 | DelugeTeam.Deluge | 2.2.0 | needs_review | — | — | — | https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DelugeTeam/Deluge/2.2.0/DelugeTeam.Deluge.installer.yaml winget manifest exists but installer does not serve the expected file |
-| Freeplane.Freeplane | 1.13.5 | needs_review | — | — | — | https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/f/Freeplane/Freeplane/1.13.5/Freeplane.Freeplane.installer.yaml winget manifest exists but installer does not serve the expected file |
+| Freeplane.Freeplane | 1.13.5 | needs_review | — | https://sourceforge.net/projects/freeplane/files/freeplane%20stable/Freeplane-Setup-1.13.5.exe/download | 4261a47714ae3fcff1cf6ce33f4b186a10bc66baed605b60d167c598a0290816 | https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/f/Freeplane/Freeplane/1.13.5/Freeplane.Freeplane.installer.yaml winget has same version with different sha256 |
 | Microsoft.Office | 16.0.20228.20124 | needs_review | — | — | — | https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/Office/16.0.20228.20124/Microsoft.Office.installer.yaml winget manifest exists but installer does not serve the expected file |
 | mIRC.mIRC | 7.83 | needs_review | — | — | — | https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/mIRC/mIRC/7.83/mIRC.mIRC.installer.yaml winget manifest exists but installer does not serve the expected file |
-| PaulPacifico.ShutterEncoder | 20.5 | needs_review | — | — | — | https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/PaulPacifico/ShutterEncoder/20.5/PaulPacifico.ShutterEncoder.installer.yaml |
+| PaulPacifico.ShutterEncoder | 20.5 | needs_review | — | https://www.shutterencoder.com/Shutter%20Encoder%2020.5%20Windows%2064bits.exe | 18779ec1472e6ee4712ca7e74d1d03c19baee8add2315d675acc58673f9d8e0b | https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/PaulPacifico/ShutterEncoder/20.5/PaulPacifico.ShutterEncoder.installer.yaml winget has same version with different sha256 |
 | PearAI.PearAI | 1.8.9 | needs_review | — | — | — | https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/PearAI/PearAI/1.8.9/PearAI.PearAI.installer.yaml winget manifest exists but installer does not serve the expected file |
 | RazerInc.RazerInstaller.Synapse3 | 1.22.0.737 | needs_review | — | — | — | https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RazerInc/RazerInstaller/Synapse3/1.22.0.737/RazerInc.RazerInstaller.Synapse3.installer.yaml winget manifest exists but installer does not serve the expected file |
 | TechPowerUp.GPU-Z | 2.72.0 | needs_review | — | — | — | https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/TechPowerUp/GPU-Z/2.72.0/TechPowerUp.GPU-Z.installer.yaml winget manifest exists but installer does not serve the expected file |
 | TechPowerUp.NVCleanstall | 1.19.0 | needs_review | — | — | — | https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/TechPowerUp/NVCleanstall/1.19.0/TechPowerUp.NVCleanstall.installer.yaml winget manifest exists but installer does not serve the expected file |
 | TechPowerUp.ThrottleStop | 9.7 | needs_review | — | — | — | https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/TechPowerUp/ThrottleStop/9.7/TechPowerUp.ThrottleStop.installer.yaml winget manifest exists but installer does not serve the expected file |
-| Wampserver.Wampserver | 3.4.0 | needs_review | — | — | — | https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/w/Wampserver/Wampserver/3.4.0/Wampserver.Wampserver.installer.yaml winget manifest exists but installer does not serve the expected file |
 
 same_artifact = cùng SHA-256 đã tải kiểm, chỉ đổi URL; new_artifact = bản mới hơn trong winget-pkgs (chưa tải, phải kiểm file + chữ ký trên máy quản trị trước khi ký catalog); retire_candidate = cả thư mục gói mất khỏi winget-pkgs.
 
