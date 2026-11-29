@@ -1,22 +1,19 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-29T10:32:23.7937665Z",
-  "catalog_revision": 370,
+  "updated_at": "2026-11-29T21:48:30.5110527Z",
+  "catalog_revision": 374,
   "last_run": {
-    "at": "2026-11-29T10:32:23.7937665Z",
+    "at": "2026-11-29T21:48:30.5110527Z",
     "seconds": 5,
-    "checked": 12,
-    "downloads": 3,
-    "downloaded_mb": 135,
-    "pinned": 0,
-    "skipped": 12,
+    "checked": 6,
+    "downloads": 5,
+    "downloaded_mb": 190,
+    "pinned": 5,
+    "skipped": 1,
     "transient": 0,
     "deferred": 0,
     "skip_reasons": {
-      "neutral version but installer differs by arch …; split versions per arch to pin": 8,
-      "authenticode NotSigned": 2,
-      "installer type … not supported by pinned route": 1,
-      "download larger than … MB": 1
+      "installer type … not supported by pinned route": 1
     }
   },
   "entries": [
@@ -1195,22 +1192,23 @@
       "silent_check": "ok"
     },
     {
-      "key": "argotronic.argusmonitor|7.4.3.3193|neutral",
+      "key": "argotronic.argusmonitor|7.5.1.3200|neutral",
       "status": "pinned",
       "id": "Argotronic.ArgusMonitor",
-      "version": "7.4.3.3193",
+      "version": "7.5.1.3200",
       "arch": "neutral",
       "installer_type": "nullsoft",
       "installer_arch": "x64",
       "url": "https://www.argusmonitor.com/downloads/ArgusMonitor_Setup.exe",
-      "sha256": "482e135557c000ee8dd45289490f620dc8e8fd37c48ec4db83c75de41f5a374e",
-      "size": 15313608,
+      "sha256": "497d16ce59d75952377d8961c2b1241562c5002f6b5f11c125d661d46992b1f5",
+      "size": 15828112,
       "signer_subject": "E=zertifikat@argotronic.com, CN=Argotronic eGbR, O=Argotronic eGbR, STREET=Josef-Wirth-Weg 16 a, L=Muenchen, S=Bayern, C=DE, OID.1.3.6.1.4.1.311.60.2.1.1=Muenchen, OID.1.3.6.1.4.1.311.60.2.1.2=Bayern, OID.1.3.6.1.4.1.311.60.2.1.3=DE, SERIALNUMBER=GsR 1164, OID.2.5.4.15=Private Organization",
       "signer_thumbprint": "CE7B8316A1FB1400ACE7F804921C315622179F31",
       "allowed_hosts": [
         "www.argusmonitor.com"
       ],
-      "checked_at": "2026-11-10T10:42:13.2283092Z"
+      "checked_at": "2026-11-29T21:48:30.5110527Z",
+      "silent_check": "ok"
     },
     {
       "key": "astral-sh.uv|0.13.10|neutral",
@@ -4119,35 +4117,35 @@
       "silent_check": "ok"
     },
     {
-      "key": "eclipseadoptium.temurin.8.jdk|8.0.512.9|neutral",
+      "key": "eclipseadoptium.temurin.8.jdk|8.0.514.1|neutral",
       "status": "pinned",
       "id": "EclipseAdoptium.Temurin.8.JDK",
-      "version": "8.0.512.9",
+      "version": "8.0.514.1",
       "arch": "neutral",
       "installer_type": "wix",
       "installer_arch": "x64",
-      "url": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u512-b09/OpenJDK8U-jdk_x64_windows_hotspot_8u512b09.msi",
-      "sha256": "77a730e65149c4cc426209672c7bd1b996ba6423e04c563c381ba083278cf165",
-      "size": 88891392,
+      "url": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_x64_windows_hotspot_8u514b01.msi",
+      "sha256": "6ac94e5559cda472e867800a18d56afbfb24d9f1220bed1d16bafe1849fa25ca",
+      "size": 88911872,
       "signer_subject": "CN=Eclipse Foundation, O=Eclipse Foundation, L=Bruxelles, C=BE",
       "signer_thumbprint": "F621CFCD35923BF836B2C2AED71EE689262AFE5D",
       "allowed_hosts": [
         "github.com",
         "release-assets.githubusercontent.com"
       ],
-      "checked_at": "2026-11-10T12:29:04.7928657Z",
+      "checked_at": "2026-11-29T21:48:30.5110527Z",
       "silent_check": "ok"
     },
     {
-      "key": "eclipseadoptium.temurin.8.jre|8.0.512.9|neutral",
+      "key": "eclipseadoptium.temurin.8.jre|8.0.514.1|neutral",
       "status": "pinned",
       "id": "EclipseAdoptium.Temurin.8.JRE",
-      "version": "8.0.512.9",
+      "version": "8.0.514.1",
       "arch": "neutral",
       "installer_type": "wix",
       "installer_arch": "x64",
-      "url": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u512-b09/OpenJDK8U-jre_x64_windows_hotspot_8u512b09.msi",
-      "sha256": "c60f51ed33d483cebae883d22cba42fb956c79a42150b22fe42341967973c129",
+      "url": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jre_x64_windows_hotspot_8u514b01.msi",
+      "sha256": "595e113a6e208b032c092c23c5527fc811ba9cf7e7d5fe61184ec7a163a305bc",
       "size": 32038912,
       "signer_subject": "CN=Eclipse Foundation, O=Eclipse Foundation, L=Bruxelles, C=BE",
       "signer_thumbprint": "F621CFCD35923BF836B2C2AED71EE689262AFE5D",
@@ -4155,7 +4153,7 @@
         "github.com",
         "release-assets.githubusercontent.com"
       ],
-      "checked_at": "2026-11-10T12:29:04.7928657Z",
+      "checked_at": "2026-11-29T21:48:30.5110527Z",
       "silent_check": "ok"
     },
     {
@@ -5443,22 +5441,22 @@
       "silent_check": "ok"
     },
     {
-      "key": "gitbutler.gitbutler|0.22.3|neutral",
+      "key": "gitbutler.gitbutler|0.23.5|neutral",
       "status": "pinned",
       "id": "GitButler.GitButler",
-      "version": "0.22.3",
+      "version": "0.23.5",
       "arch": "neutral",
       "installer_type": "wix",
       "installer_arch": "x64",
-      "url": "https://releases.gitbutler.com/releases/release/0.22.3-3234/windows/x86_64/GitButler_0.22.3_x64_en-US.msi",
-      "sha256": "2152c30d907b3bcc2cc7f470eccb342c0903a5902340f4d7dcb4d8a96a22a68e",
-      "size": 36335616,
+      "url": "https://releases.gitbutler.com/releases/release/0.23.5-3373/windows/x86_64/GitButler_0.23.5_x64_en-US.msi",
+      "sha256": "d819bb074fc3f542062bf299d15ad01cb80008fae481a250575165d31d55278f",
+      "size": 58523648,
       "signer_subject": "CN=GitButler Inc., O=GitButler Inc., L=Berkeley, S=California, C=US, SERIALNUMBER=7253865, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
       "signer_thumbprint": "2127A275172F4C14C5675089F36CE1A3C94AAC0F",
       "allowed_hosts": [
         "releases.gitbutler.com"
       ],
-      "checked_at": "2026-11-10T14:21:52.6730199Z",
+      "checked_at": "2026-11-29T21:48:30.5110527Z",
       "silent_check": "ok"
     },
     {
@@ -11972,23 +11970,23 @@
       "silent_check": "ok"
     },
     {
-      "key": "nathancorvussolis.corvusskk|3.3.4|neutral",
+      "key": "nathancorvussolis.corvusskk|3.3.5|neutral",
       "status": "pinned",
       "id": "nathancorvussolis.corvusskk",
-      "version": "3.3.4",
+      "version": "3.3.5",
       "arch": "neutral",
       "installer_type": "inno",
       "installer_arch": "x86",
-      "url": "https://github.com/nathancorvussolis/corvusskk/releases/download/3.3.4/corvusskk-3.3.4.exe",
-      "sha256": "f2e8f204e7cee3551c5a5cf2681c86cbb18e5cadbf600f16518f4a3ad35aa820",
-      "size": 4559648,
+      "url": "https://github.com/nathancorvussolis/corvusskk/releases/download/3.3.5/corvusskk-3.3.5.exe",
+      "sha256": "7e22fdbcae55a3ec08c01901b6c60776e3e6d20af9d5f02a6f35dab638f7cffc",
+      "size": 4560768,
       "signer_subject": "CN=\"Open Source Developer, Nobuyuki SASAKI\", O=Open Source Developer, L=Yokohama, S=Kanagawa, C=JP",
       "signer_thumbprint": "34DCB401FB7F42EB9F5BD5B72BC196AAF7ACE5A7",
       "allowed_hosts": [
         "github.com",
         "release-assets.githubusercontent.com"
       ],
-      "checked_at": "2026-11-11T09:31:06.8323988Z",
+      "checked_at": "2026-11-29T21:48:30.5110527Z",
       "silent_check": "ok"
     },
     {
@@ -13818,7 +13816,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-22T20:45:44.9165188Z",
+      "checked_at": "2026-11-29T21:48:30.5110527Z",
       "silent_check": "exe"
     },
     {
