@@ -1,21 +1,22 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-28T21:46:32.6136339Z",
-  "catalog_revision": 366,
+  "updated_at": "2026-11-29T10:32:23.7937665Z",
+  "catalog_revision": 370,
   "last_run": {
-    "at": "2026-11-28T21:46:32.6136339Z",
-    "seconds": 10,
-    "checked": 18,
-    "downloads": 4,
-    "downloaded_mb": 522,
-    "pinned": 2,
-    "skipped": 16,
+    "at": "2026-11-29T10:32:23.7937665Z",
+    "seconds": 5,
+    "checked": 12,
+    "downloads": 3,
+    "downloaded_mb": 135,
+    "pinned": 0,
+    "skipped": 12,
     "transient": 0,
     "deferred": 0,
     "skip_reasons": {
-      "neutral version but installer differs by arch …; split versions per arch to pin": 12,
+      "neutral version but installer differs by arch …; split versions per arch to pin": 8,
       "authenticode NotSigned": 2,
-      "installer type … not supported by pinned route": 2
+      "installer type … not supported by pinned route": 1,
+      "download larger than … MB": 1
     }
   },
   "entries": [
@@ -293,11 +294,11 @@
       "checked_at": "2026-11-10T10:42:13.2283092Z"
     },
     {
-      "key": "agalwood.motrix|2.4.7|neutral",
+      "key": "agalwood.motrix|2.4.8|neutral",
       "status": "skipped",
       "reason": "neutral version but installer differs by arch (arm64,x64); split versions per arch to pin",
       "id": "agalwood.Motrix",
-      "version": "2.4.7",
+      "version": "2.4.8",
       "arch": "neutral",
       "installer_type": "",
       "installer_arch": "",
@@ -307,7 +308,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-27T10:57:12.8664958Z",
+      "checked_at": "2026-11-29T10:32:23.7937665Z",
       "silent_check": "ok"
     },
     {
@@ -801,7 +802,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-22T09:52:13.2225408Z",
+      "checked_at": "2026-11-29T10:32:23.7937665Z",
       "silent_check": "ok"
     },
     {
@@ -1340,11 +1341,11 @@
       "silent_check": "exe"
     },
     {
-      "key": "autohotkey.autohotkey|2.0.32|neutral",
+      "key": "autohotkey.autohotkey|2.0.33|neutral",
       "status": "skipped",
       "reason": "installer type 'exe' not supported by pinned route",
       "id": "AutoHotkey.AutoHotkey",
-      "version": "2.0.32",
+      "version": "2.0.33",
       "arch": "neutral",
       "installer_type": "",
       "installer_arch": "",
@@ -1354,7 +1355,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-28T10:32:42.6825384Z",
+      "checked_at": "2026-11-29T10:32:23.7937665Z",
       "silent_check": "exe"
     },
     {
@@ -2634,7 +2635,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-22T09:52:13.2225408Z",
+      "checked_at": "2026-11-29T10:32:23.7937665Z",
       "silent_check": "exe"
     },
     {
@@ -5883,11 +5884,11 @@
       "silent_check": "ok"
     },
     {
-      "key": "google.androidstudio|2026.2.2.10|neutral",
+      "key": "google.androidstudio|2026.2.2.11|neutral",
       "status": "skipped",
       "reason": "download larger than 1024 MB",
       "id": "Google.AndroidStudio",
-      "version": "2026.2.2.10",
+      "version": "2026.2.2.11",
       "arch": "neutral",
       "installer_type": "",
       "installer_arch": "",
@@ -5897,7 +5898,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-22T09:52:13.2225408Z",
+      "checked_at": "2026-11-29T10:32:23.7937665Z",
       "silent_check": "ok"
     },
     {
@@ -10043,11 +10044,11 @@
       "silent_check": "exe"
     },
     {
-      "key": "microsoft.openjdk.17|17.0.21.102|neutral",
+      "key": "microsoft.openjdk.17|17.0.21.103|neutral",
       "status": "skipped",
       "reason": "neutral version but installer differs by arch (arm64,x64); split versions per arch to pin",
       "id": "Microsoft.OpenJDK.17",
-      "version": "17.0.21.102",
+      "version": "17.0.21.103",
       "arch": "neutral",
       "installer_type": "",
       "installer_arch": "",
@@ -10057,15 +10058,15 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-25T23:08:36.5757528Z",
+      "checked_at": "2026-11-29T10:32:23.7937665Z",
       "silent_check": "ok"
     },
     {
-      "key": "microsoft.openjdk.21|21.0.13.102|neutral",
+      "key": "microsoft.openjdk.21|21.0.13.103|neutral",
       "status": "skipped",
       "reason": "neutral version but installer differs by arch (arm64,x64); split versions per arch to pin",
       "id": "Microsoft.OpenJDK.21",
-      "version": "21.0.13.102",
+      "version": "21.0.13.103",
       "arch": "neutral",
       "installer_type": "",
       "installer_arch": "",
@@ -10075,7 +10076,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-26T10:59:15.2436904Z",
+      "checked_at": "2026-11-29T10:32:23.7937665Z",
       "silent_check": "ok"
     },
     {
@@ -12268,7 +12269,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-22T09:52:13.2225408Z",
+      "checked_at": "2026-11-29T10:32:23.7937665Z",
       "silent_check": "ok"
     },
     {
@@ -15837,7 +15838,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-22T09:52:13.2225408Z",
+      "checked_at": "2026-11-29T10:32:23.7937665Z",
       "silent_check": "ok"
     },
     {
@@ -16307,11 +16308,11 @@
       "silent_check": "ok"
     },
     {
-      "key": "softfever.orcaslicer|2.5.2|neutral",
+      "key": "softfever.orcaslicer|2.5.3|neutral",
       "status": "skipped",
       "reason": "neutral version but installer differs by arch (arm64,x64); split versions per arch to pin",
       "id": "SoftFever.OrcaSlicer",
-      "version": "2.5.2",
+      "version": "2.5.3",
       "arch": "neutral",
       "installer_type": "",
       "installer_arch": "",
@@ -16321,7 +16322,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-22T09:52:13.2225408Z",
+      "checked_at": "2026-11-29T10:32:23.7937665Z",
       "silent_check": "ok"
     },
     {
@@ -17775,7 +17776,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-22T09:52:13.2225408Z",
+      "checked_at": "2026-11-29T10:32:23.7937665Z",
       "silent_check": "ok"
     },
     {
@@ -18964,7 +18965,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-22T09:52:13.2225408Z",
+      "checked_at": "2026-11-29T10:32:23.7937665Z",
       "silent_check": "ok"
     },
     {
