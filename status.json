@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "tool_version": "1.1.0",
-  "checked_at": "2026-11-28T21:42:43.8561604Z",
+  "checked_at": "2026-11-29T02:41:35.3116763Z",
   "enabled": true,
   "config_from_server": true,
   "config": {
@@ -11,15 +11,15 @@
     "concurrency_per_host": 2,
     "run_now_after": ""
   },
-  "ran_probe": true,
+  "ran_probe": false,
   "last_probe_at": "2026-11-28T21:42:43.8561604Z",
-  "catalog_revision": 366,
-  "total_keys": 1015,
-  "hidden": 9,
-  "cycle_position": 865,
+  "catalog_revision": 367,
+  "total_keys": 0,
+  "hidden": 0,
+  "cycle_position": 0,
   "error": "",
   "pages": {
-    "catalog_revision": 366,
+    "catalog_revision": 367,
     "changed": true,
     "freshness": "ok",
     "availability": "ok",
@@ -1150,15 +1150,34 @@
       "size": 110605856,
       "signer_subject": "CN=Open Source Developer Dmitry Polivaev, O=Open Source Developer, L=Munich, S=Bavaria, C=DE",
       "signer_thumbprint": "A81DBAE0287FECA724BEDC9FEB5797ACA026E6CB",
-      "final_host": "gigenet.dl.sourceforge.net",
+      "final_host": "cfhcable.dl.sourceforge.net",
       "hosts": [
         "sourceforge.net",
         "downloads.sourceforge.net",
-        "gigenet.dl.sourceforge.net"
+        "cfhcable.dl.sourceforge.net"
       ],
-      "evidence_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới); Authenticode hợp lệ, ký bởi \"CN=Open Source Developer Dmitry Polivaev, O=Open Source Developer, L=Munich, S=Bavaria, C=DE\"; cùng chứng chỉ với bản tham chiếu 1.13.5 (pin, thumbprint trùng); 105.5 MB (tham chiếu 105.5 MB)",
+      "evidence_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới); SHA-256 trùng tệp đã duyệt (cùng tệp, chỉ đổi link)",
       "from_url": "https://sourceforge.net/projects/freeplane/files/freeplane%20stable/Freeplane-Setup-1.13.5.exe/download",
-      "checked_at": "2026-11-26T23:03:04.0917061Z"
+      "checked_at": "2026-11-28T21:46:43.6116263Z"
+    },
+    {
+      "vkey": "w:paulpacifico.shutterencoder|20.5",
+      "slug": "paulpacifico-shutterencoder",
+      "winget_id": "PaulPacifico.ShutterEncoder",
+      "version": "20.5",
+      "kind": "same_url_new_hash",
+      "url": "https://www.shutterencoder.com/Shutter%20Encoder%2020.5%20Windows%2064bits.exe",
+      "sha256": "888898bf804e80d6d6c320183cfb4d4ace727249ee641f5eb13b919326d12031",
+      "size": 166422744,
+      "signer_subject": "CN=Paul Pacifico, O=Paul Pacifico, L=MERIGNAC, S=Nouvelle-Aquitaine, C=FR",
+      "signer_thumbprint": "4D9510F4CD23C00651A65998DE66C48599113BEE",
+      "final_host": "www.shutterencoder.com",
+      "hosts": [
+        "www.shutterencoder.com"
+      ],
+      "evidence_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới); SHA-256 trùng tệp đã duyệt (cùng tệp, chỉ đổi link)",
+      "from_url": "https://www.shutterencoder.com/Shutter%20Encoder%2020.5%20Windows%2064bits.exe",
+      "checked_at": "2026-11-28T21:46:43.6116263Z"
     }
   ],
   "heal_blocked": [
@@ -1173,12 +1192,6 @@
       "slug": "microsoft-office",
       "version": "16.0.20228.20124",
       "reason_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới): chưa có chữ ký tham chiếu của gói (bản tốt đã ghim) để đối chiếu; tệp mới ký bởi \"CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US\" (SHA-256 daea2a1c2beef16e88dded58916b9c4d816ff247e76ee5ebb41c3810fee16be1, 6.7 MB)"
-    },
-    {
-      "vkey": "w:paulpacifico.shutterencoder|20.5",
-      "slug": "paulpacifico-shutterencoder",
-      "version": "20.5",
-      "reason_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới): chưa có chữ ký tham chiếu của gói (bản tốt đã ghim) để đối chiếu; tệp mới ký bởi \"CN=Paul Pacifico, O=Paul Pacifico, L=MERIGNAC, S=Nouvelle-Aquitaine, C=FR\" (SHA-256 888898bf804e80d6d6c320183cfb4d4ace727249ee641f5eb13b919326d12031, 158.7 MB)"
     },
     {
       "vkey": "w:pearai.pearai|1.8.9",
