@@ -1,18 +1,37 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-29T21:48:36.4390382Z",
+  "updated_at": "2026-11-30T11:44:40.8127887Z",
   "last_run": {
-    "at": "2026-11-29T21:48:36.4390382Z",
-    "seconds": 9,
-    "failing": 10,
-    "healed": 2,
+    "at": "2026-11-30T11:44:40.8127887Z",
+    "seconds": 16,
+    "failing": 11,
+    "healed": 3,
     "blocked": 8,
-    "downloads": 5,
-    "downloaded_mb": 81,
+    "downloads": 8,
+    "downloaded_mb": 536,
     "harvested": 0,
     "anchors": 461
   },
   "heals": [
+    {
+      "vkey": "w:aomei.backupper.standard|8.5.1",
+      "slug": "aomei-backupper-standard",
+      "winget_id": "AOMEI.Backupper.Standard",
+      "version": "8.5.1",
+      "kind": "same_url_new_hash",
+      "url": "https://www.aomeiget.com/download/adb/AOMEIBackupperStd.exe",
+      "sha256": "69d12457a6df03d7c7848bbd0ea1a7456b778b444f9501ce5899be619c71ca32",
+      "size": 200328544,
+      "signer_subject": "CN=AOMEI International Network Limited, O=AOMEI International Network Limited, L=Kwun Tong, S=Kowloon, C=HK, OID.1.3.6.1.4.1.311.60.2.1.3=HK, SERIALNUMBER=67838642, OID.2.5.4.15=Private Organization",
+      "signer_thumbprint": "0349F62EB2E6DEC8B00A6E0E3CD49E5622E297FB",
+      "final_host": "www.aomeiget.com",
+      "hosts": [
+        "www.aomeiget.com"
+      ],
+      "evidence_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới); Authenticode hợp lệ, ký bởi \"CN=AOMEI International Network Limited, O=AOMEI International Network Limited, L=Kwun Tong, S=Kowloon, C=HK, OID.1.3.6.1.4.1.311.60.2.1.3=HK, SERIALNUMBER=67838642, OID.2.5.4.15=Private Organization\"; cùng chứng chỉ với bản tham chiếu 8.5.1 (pin, thumbprint trùng); 191.0 MB (tham chiếu 191.2 MB)",
+      "from_url": "https://www.aomeiget.com/download/adb/AOMEIBackupperStd.exe",
+      "checked_at": "2026-11-30T11:44:40.8127887Z"
+    },
     {
       "vkey": "w:freeplane.freeplane|1.13.5",
       "slug": "freeplane-freeplane",
@@ -24,15 +43,15 @@
       "size": 110605856,
       "signer_subject": "CN=Open Source Developer Dmitry Polivaev, O=Open Source Developer, L=Munich, S=Bavaria, C=DE",
       "signer_thumbprint": "A81DBAE0287FECA724BEDC9FEB5797ACA026E6CB",
-      "final_host": "cfhcable.dl.sourceforge.net",
+      "final_host": "cytranet.dl.sourceforge.net",
       "hosts": [
         "sourceforge.net",
         "downloads.sourceforge.net",
-        "cfhcable.dl.sourceforge.net"
+        "cytranet.dl.sourceforge.net"
       ],
       "evidence_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới); SHA-256 trùng tệp đã duyệt (cùng tệp, chỉ đổi link)",
       "from_url": "https://sourceforge.net/projects/freeplane/files/freeplane%20stable/Freeplane-Setup-1.13.5.exe/download",
-      "checked_at": "2026-11-28T21:46:43.6116263Z"
+      "checked_at": "2026-11-30T11:44:40.8127887Z"
     },
     {
       "vkey": "w:paulpacifico.shutterencoder|20.5",
@@ -51,7 +70,7 @@
       ],
       "evidence_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới); SHA-256 trùng tệp đã duyệt (cùng tệp, chỉ đổi link)",
       "from_url": "https://www.shutterencoder.com/Shutter%20Encoder%2020.5%20Windows%2064bits.exe",
-      "checked_at": "2026-11-28T21:46:43.6116263Z"
+      "checked_at": "2026-11-30T11:44:40.8127887Z"
     }
   ],
   "heal_blocked": [
@@ -347,13 +366,13 @@
     },
     {
       "id": "w:amazon.awscli",
-      "version": "2.42.5",
-      "sha256": "ee60dbabfa9c6d42c581bff830a8c2c249b3d21a8e09be5a90610d5566d826e2",
-      "size": 51691520,
+      "version": "2.42.7",
+      "sha256": "de1c55ac4052a838f00d7c1165907756f1bf6ad25a4e3c191e36b529f71dfe47",
+      "size": 52056064,
       "subject": "CN=\"Amazon Web Services, Inc.\", OU=AWS, O=\"Amazon Web Services, Inc.\", L=Seattle, S=Washington, C=US, SERIALNUMBER=4152954, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
       "thumbprint": "81A9EFB93199F2C7441EE14050360EDAB7E8242A",
       "source": "pin",
-      "at": "2026-11-28T10:32:42.6825384Z"
+      "at": "2026-11-30T11:44:34.4754902Z"
     },
     {
       "id": "w:amazon.corretto.11.jdk",

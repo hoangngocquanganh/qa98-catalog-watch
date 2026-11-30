@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "untrusted": true,
-  "generated_at": "2026-11-29T21:48:30.5110527Z",
-  "catalog_revision": 374,
+  "generated_at": "2026-11-30T11:44:34.4754902Z",
+  "catalog_revision": 379,
   "count": 365,
   "pins": [
     {
@@ -108,19 +108,19 @@
     },
     {
       "id": "Amazon.AWSCLI",
-      "version": "2.42.5",
+      "version": "2.42.7",
       "arch": "neutral",
       "installer_type": "wix",
       "installer_arch": "x64",
-      "url": "https://awscli.amazonaws.com/AWSCLIV2-2.42.5.msi",
-      "sha256": "ee60dbabfa9c6d42c581bff830a8c2c249b3d21a8e09be5a90610d5566d826e2",
-      "size": 51691520,
+      "url": "https://awscli.amazonaws.com/AWSCLIV2-2.42.7.msi",
+      "sha256": "de1c55ac4052a838f00d7c1165907756f1bf6ad25a4e3c191e36b529f71dfe47",
+      "size": 52056064,
       "signer_subject": "CN=\"Amazon Web Services, Inc.\", OU=AWS, O=\"Amazon Web Services, Inc.\", L=Seattle, S=Washington, C=US, SERIALNUMBER=4152954, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
       "signer_thumbprint": "81A9EFB93199F2C7441EE14050360EDAB7E8242A",
       "allowed_hosts": [
         "awscli.amazonaws.com"
       ],
-      "checked_at": "2026-11-28T10:32:42.6825384Z"
+      "checked_at": "2026-11-30T11:44:34.4754902Z"
     },
     {
       "id": "Amazon.Corretto.17.JDK",

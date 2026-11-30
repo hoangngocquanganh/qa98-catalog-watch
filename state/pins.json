@@ -1,19 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-29T21:48:30.5110527Z",
-  "catalog_revision": 374,
+  "updated_at": "2026-11-30T11:44:34.4754902Z",
+  "catalog_revision": 379,
   "last_run": {
-    "at": "2026-11-29T21:48:30.5110527Z",
-    "seconds": 5,
-    "checked": 6,
-    "downloads": 5,
-    "downloaded_mb": 190,
-    "pinned": 5,
-    "skipped": 1,
+    "at": "2026-11-30T11:44:34.4754902Z",
+    "seconds": 6,
+    "checked": 7,
+    "downloads": 3,
+    "downloaded_mb": 240,
+    "pinned": 1,
+    "skipped": 6,
     "transient": 0,
     "deferred": 0,
     "skip_reasons": {
-      "installer type … not supported by pinned route": 1
+      "authenticode NotSigned": 2,
+      "neutral version but installer differs by arch …; split versions per arch to pin": 2,
+      "installer type … not supported by pinned route": 2
     }
   },
   "entries": [
@@ -472,22 +474,22 @@
       "silent_check": "ok"
     },
     {
-      "key": "amazon.awscli|2.42.5|neutral",
+      "key": "amazon.awscli|2.42.7|neutral",
       "status": "pinned",
       "id": "Amazon.AWSCLI",
-      "version": "2.42.5",
+      "version": "2.42.7",
       "arch": "neutral",
       "installer_type": "wix",
       "installer_arch": "x64",
-      "url": "https://awscli.amazonaws.com/AWSCLIV2-2.42.5.msi",
-      "sha256": "ee60dbabfa9c6d42c581bff830a8c2c249b3d21a8e09be5a90610d5566d826e2",
-      "size": 51691520,
+      "url": "https://awscli.amazonaws.com/AWSCLIV2-2.42.7.msi",
+      "sha256": "de1c55ac4052a838f00d7c1165907756f1bf6ad25a4e3c191e36b529f71dfe47",
+      "size": 52056064,
       "signer_subject": "CN=\"Amazon Web Services, Inc.\", OU=AWS, O=\"Amazon Web Services, Inc.\", L=Seattle, S=Washington, C=US, SERIALNUMBER=4152954, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
       "signer_thumbprint": "81A9EFB93199F2C7441EE14050360EDAB7E8242A",
       "allowed_hosts": [
         "awscli.amazonaws.com"
       ],
-      "checked_at": "2026-11-28T10:32:42.6825384Z",
+      "checked_at": "2026-11-30T11:44:34.4754902Z",
       "silent_check": "ok"
     },
     {
@@ -4343,11 +4345,11 @@
       "silent_check": "ok"
     },
     {
-      "key": "emoacht.monitorian|4.16.14|neutral",
+      "key": "emoacht.monitorian|4.16.15|neutral",
       "status": "skipped",
       "reason": "installer type 'zip' not supported by pinned route",
       "id": "emoacht.Monitorian",
-      "version": "4.16.14",
+      "version": "4.16.15",
       "arch": "neutral",
       "installer_type": "",
       "installer_arch": "",
@@ -4357,7 +4359,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-26T23:02:42.4560885Z",
+      "checked_at": "2026-11-30T11:44:34.4754902Z",
       "silent_check": "ok"
     },
     {
@@ -4919,7 +4921,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-23T10:51:51.5995551Z",
+      "checked_at": "2026-11-30T11:44:34.4754902Z",
       "silent_check": "ok"
     },
     {
@@ -5091,11 +5093,11 @@
       "silent_check": "exe"
     },
     {
-      "key": "ganttproject.ganttproject|3.3.3330|neutral",
+      "key": "ganttproject.ganttproject|3.4.3400|neutral",
       "status": "skipped",
       "reason": "authenticode NotSigned: The file <file> is not digitally signed. You cannot run this script on the current system. For more information about running scripts and setting execution policy, see about_Execution_Policies at https:/go.microsoft.com/fwlink/?LinkID=135170",
       "id": "GanttProject.GanttProject",
-      "version": "3.3.3330",
+      "version": "3.4.3400",
       "arch": "neutral",
       "installer_type": "",
       "installer_arch": "",
@@ -5105,7 +5107,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-27T10:57:12.8664958Z",
+      "checked_at": "2026-11-30T11:44:34.4754902Z",
       "silent_check": "ok"
     },
     {
@@ -9217,7 +9219,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-23T10:51:51.5995551Z",
+      "checked_at": "2026-11-30T11:44:34.4754902Z",
       "silent_check": "ok"
     },
     {
@@ -14232,11 +14234,11 @@
       "silent_check": "exe"
     },
     {
-      "key": "postman.postman|12.38.6|neutral",
+      "key": "postman.postman|12.39.0|neutral",
       "status": "skipped",
       "reason": "installer type 'exe' not supported by pinned route",
       "id": "Postman.Postman",
-      "version": "12.38.6",
+      "version": "12.39.0",
       "arch": "neutral",
       "installer_type": "",
       "installer_arch": "",
@@ -14246,7 +14248,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-27T10:57:12.8664958Z",
+      "checked_at": "2026-11-30T11:44:34.4754902Z",
       "silent_check": "exe"
     },
     {
@@ -19317,11 +19319,11 @@
       "silent_check": "ok"
     },
     {
-      "key": "zen-team.zen-browser|1.24.3b|neutral",
+      "key": "zen-team.zen-browser|1.25b|neutral",
       "status": "skipped",
       "reason": "neutral version but installer differs by arch (arm64,x64); split versions per arch to pin",
       "id": "Zen-Team.Zen-Browser",
-      "version": "1.24.3b",
+      "version": "1.25b",
       "arch": "neutral",
       "installer_type": "",
       "installer_arch": "",
@@ -19331,7 +19333,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-26T10:59:15.2436904Z",
+      "checked_at": "2026-11-30T11:44:34.4754902Z",
       "silent_check": "ok"
     },
     {
