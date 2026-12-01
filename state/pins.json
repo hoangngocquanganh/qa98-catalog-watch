@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-30T11:44:34.4754902Z",
-  "catalog_revision": 379,
+  "updated_at": "2026-12-01T04:45:48.7643049Z",
+  "catalog_revision": 388,
   "last_run": {
-    "at": "2026-11-30T11:44:34.4754902Z",
-    "seconds": 6,
-    "checked": 7,
-    "downloads": 3,
-    "downloaded_mb": 240,
-    "pinned": 1,
-    "skipped": 6,
+    "at": "2026-12-01T04:45:48.7643049Z",
+    "seconds": 11,
+    "checked": 47,
+    "downloads": 9,
+    "downloaded_mb": 995,
+    "pinned": 6,
+    "skipped": 41,
     "transient": 0,
     "deferred": 0,
     "skip_reasons": {
-      "authenticode NotSigned": 2,
-      "neutral version but installer differs by arch …; split versions per arch to pin": 2,
-      "installer type … not supported by pinned route": 2
+      "neutral version but installer differs by arch …; split versions per arch to pin": 22,
+      "installer type … not supported by pinned route": 16,
+      "authenticode NotSigned": 3
     }
   },
   "entries": [
@@ -898,11 +898,11 @@
       "silent_check": "exe"
     },
     {
-      "key": "anysphere.cursor|3.32.10|neutral",
+      "key": "anysphere.cursor|3.32.24|neutral",
       "status": "skipped",
       "reason": "neutral version but installer differs by arch (arm64,x64); split versions per arch to pin",
       "id": "Anysphere.Cursor",
-      "version": "3.32.10",
+      "version": "3.32.24",
       "arch": "neutral",
       "installer_type": "",
       "installer_arch": "",
@@ -912,7 +912,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-27T10:57:12.8664958Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "ok"
     },
     {
@@ -1597,11 +1597,11 @@
       "silent_check": "ok"
     },
     {
-      "key": "beekeeper-studio.beekeeper-studio|6.3.3|neutral",
+      "key": "beekeeper-studio.beekeeper-studio|6.3.4|neutral",
       "status": "skipped",
       "reason": "neutral version but installer differs by arch (arm64,x64); split versions per arch to pin",
       "id": "beekeeper-studio.beekeeper-studio",
-      "version": "6.3.3",
+      "version": "6.3.4",
       "arch": "neutral",
       "installer_type": "",
       "installer_arch": "",
@@ -1611,7 +1611,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-27T10:57:12.8664958Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "ok"
     },
     {
@@ -1777,7 +1777,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-24T01:42:49.9208734Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "exe_no_switch"
     },
     {
@@ -1795,7 +1795,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-24T01:42:49.9208734Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "exe"
     },
     {
@@ -2013,7 +2013,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-24T01:42:49.9208734Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "ok"
     },
     {
@@ -2054,11 +2054,11 @@
       "silent_check": "ok"
     },
     {
-      "key": "bytedance.lark|8.7.16|neutral",
+      "key": "bytedance.lark|8.8.10|neutral",
       "status": "skipped",
       "reason": "neutral version but installer differs by arch (x64,x86); split versions per arch to pin",
       "id": "ByteDance.Lark",
-      "version": "8.7.16",
+      "version": "8.8.10",
       "arch": "neutral",
       "installer_type": "",
       "installer_arch": "",
@@ -2068,7 +2068,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-24T12:35:06.7731767Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "exe"
     },
     {
@@ -2235,7 +2235,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-24T01:42:49.9208734Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "exe"
     },
     {
@@ -2508,26 +2508,27 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-24T01:42:49.9208734Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "ok"
     },
     {
-      "key": "cloudflare.warp|26.8.2115.0|neutral",
+      "key": "cloudflare.warp|26.9.3927.0|neutral",
       "status": "pinned",
       "id": "Cloudflare.Warp",
-      "version": "26.8.2115.0",
+      "version": "26.9.3927.0",
       "arch": "neutral",
       "installer_type": "wix",
       "installer_arch": "x64",
-      "url": "https://downloads.cloudflareclient.com/v1/download/windows/version/2026.8.2115.0",
-      "sha256": "ab3138dbebdf132af076b5ebcb25b42345d29258acb76267c3bd1f8cfea57a53",
-      "size": 60104704,
+      "url": "https://downloads.cloudflareclient.com/v1/download/windows/version/2026.9.3927.0",
+      "sha256": "7f3e84d21fff9d54ca799b6448424aeddaec6bea676706dd7c512040a3622976",
+      "size": 68624384,
       "signer_subject": "CN=\"Cloudflare, Inc.\", O=\"Cloudflare, Inc.\", L=San Francisco, S=California, C=US, SERIALNUMBER=4710875, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
       "signer_thumbprint": "0B6C68C4BAD79F9AC39E07FE84223FB796D4D0BC",
       "allowed_hosts": [
         "downloads.cloudflareclient.com"
       ],
-      "checked_at": "2026-11-10T10:47:18.4487002Z"
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
+      "silent_check": "ok"
     },
     {
       "key": "cloudstack.msty|1.9.2|neutral",
@@ -3212,11 +3213,11 @@
       "silent_check": "ok"
     },
     {
-      "key": "dbeaver.dbeaver.community|26.2.5|neutral",
+      "key": "dbeaver.dbeaver.community|26.3.0|neutral",
       "status": "skipped",
       "reason": "neutral version but installer differs by arch (arm64,x64); split versions per arch to pin",
       "id": "DBeaver.DBeaver.Community",
-      "version": "26.2.5",
+      "version": "26.3.0",
       "arch": "neutral",
       "installer_type": "",
       "installer_arch": "",
@@ -3226,27 +3227,27 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-26T10:59:15.2436904Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "ok"
     },
     {
-      "key": "dbeaver.dbeaver.community|26.2.5|x64",
+      "key": "dbeaver.dbeaver.community|26.3.0|x64",
       "status": "pinned",
       "id": "DBeaver.DBeaver.Community",
-      "version": "26.2.5",
+      "version": "26.3.0",
       "arch": "x64",
       "installer_type": "nullsoft",
       "installer_arch": "x64",
-      "url": "https://github.com/dbeaver/dbeaver/releases/download/26.2.5/dbeaver-ce-26.2.5-windows-x86_64.exe",
-      "sha256": "8cce0a921ef3e0f43dd13357304bd0c18eff1cfcbf52f848db8f854af469cce3",
-      "size": 114998288,
+      "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.0/dbeaver-ce-26.3.0-windows-x86_64.exe",
+      "sha256": "f424af7d2b86857f7ad5b10c070ca5260f8f6ef0d53196ed6433b1104630868d",
+      "size": 116368768,
       "signer_subject": "CN=DBeaver Corp, O=DBeaver Corp, L=New York, S=New York, C=US",
       "signer_thumbprint": "3D6F5CE8A7F8BAB9AAF4BAF37BD131E71254CA1F",
       "allowed_hosts": [
         "github.com",
         "release-assets.githubusercontent.com"
       ],
-      "checked_at": "2026-11-19T10:27:50.0698934Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "ok"
     },
     {
@@ -3268,11 +3269,11 @@
       "silent_check": "ok"
     },
     {
-      "key": "deepl.deepl|26.11.1|neutral",
+      "key": "deepl.deepl|26.11.2|neutral",
       "status": "skipped",
       "reason": "installer type 'exe' not supported by pinned route",
       "id": "DeepL.DeepL",
-      "version": "26.11.1",
+      "version": "26.11.2",
       "arch": "neutral",
       "installer_type": "",
       "installer_arch": "",
@@ -3282,7 +3283,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-24T23:30:10.3372444Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "exe"
     },
     {
@@ -3373,7 +3374,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-24T01:42:49.9208734Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "exe"
     },
     {
@@ -3632,11 +3633,11 @@
       "silent_check": "ok"
     },
     {
-      "key": "discord.discord.canary|1.0.1364|neutral",
+      "key": "discord.discord.canary|1.0.1365|neutral",
       "status": "skipped",
       "reason": "installer type 'exe' not supported by pinned route",
       "id": "Discord.Discord.Canary",
-      "version": "1.0.1364",
+      "version": "1.0.1365",
       "arch": "neutral",
       "installer_type": "",
       "installer_arch": "",
@@ -3646,15 +3647,15 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-26T10:59:15.2436904Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "exe_no_switch"
     },
     {
-      "key": "discord.discord|1.0.9270|neutral",
+      "key": "discord.discord|1.0.9271|neutral",
       "status": "skipped",
       "reason": "installer type 'exe' not supported by pinned route",
       "id": "Discord.Discord",
-      "version": "1.0.9270",
+      "version": "1.0.9271",
       "arch": "neutral",
       "installer_type": "",
       "installer_arch": "",
@@ -3664,7 +3665,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-24T01:42:49.9208734Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "exe_no_switch"
     },
     {
@@ -3706,11 +3707,11 @@
       "silent_check": "ok"
     },
     {
-      "key": "docker.dockerdesktop|4.100.1|neutral",
+      "key": "docker.dockerdesktop|4.101.0|neutral",
       "status": "skipped",
       "reason": "neutral version but installer differs by arch (arm64,x64); split versions per arch to pin",
       "id": "Docker.DockerDesktop",
-      "version": "4.100.1",
+      "version": "4.101.0",
       "arch": "neutral",
       "installer_type": "",
       "installer_arch": "",
@@ -3720,15 +3721,15 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-24T01:42:49.9208734Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "exe"
     },
     {
-      "key": "doist.todoist|9.36.4|neutral",
+      "key": "doist.todoist|9.37.0|neutral",
       "status": "skipped",
       "reason": "neutral version but installer differs by arch (arm64,x64); split versions per arch to pin",
       "id": "Doist.Todoist",
-      "version": "9.36.4",
+      "version": "9.37.0",
       "arch": "neutral",
       "installer_type": "",
       "installer_arch": "",
@@ -3738,7 +3739,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-25T23:08:36.5757528Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "ok"
     },
     {
@@ -3833,11 +3834,11 @@
       "silent_check": "ok"
     },
     {
-      "key": "duckduckgo.desktopbrowser|0.181.4.0|neutral",
+      "key": "duckduckgo.desktopbrowser|0.182.0.0|neutral",
       "status": "skipped",
       "reason": "installer type 'msix' not supported by pinned route",
       "id": "DuckDuckGo.DesktopBrowser",
-      "version": "0.181.4.0",
+      "version": "0.182.0.0",
       "arch": "neutral",
       "installer_type": "",
       "installer_arch": "",
@@ -3847,7 +3848,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-24T01:42:49.9208734Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "ok"
     },
     {
@@ -3887,11 +3888,11 @@
       "silent_check": "ok"
     },
     {
-      "key": "duplicati.duplicati|2.4.1.1|neutral",
+      "key": "duplicati.duplicati|2.4.1.2|neutral",
       "status": "skipped",
       "reason": "neutral version but installer differs by arch (arm64,x64,x86); split versions per arch to pin",
       "id": "Duplicati.Duplicati",
-      "version": "2.4.1.1",
+      "version": "2.4.1.2",
       "arch": "neutral",
       "installer_type": "",
       "installer_arch": "",
@@ -3901,27 +3902,27 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-26T10:59:15.2436904Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "ok"
     },
     {
-      "key": "duplicati.duplicati|2.4.1.1|x64",
+      "key": "duplicati.duplicati|2.4.1.2|x64",
       "status": "pinned",
       "id": "Duplicati.Duplicati",
-      "version": "2.4.1.1",
+      "version": "2.4.1.2",
       "arch": "x64",
       "installer_type": "wix",
       "installer_arch": "x64",
-      "url": "https://github.com/duplicati/duplicati/releases/download/v2.4.1.1_stable_2026-11-25/duplicati-2.4.1.1_stable_2026-11-25-win-x64-gui.msi",
-      "sha256": "11f908cb3c52e50215b97217d06eca752224aeb3010cecfe2e9ed867af1e7d6a",
-      "size": 110167552,
+      "url": "https://github.com/duplicati/duplicati/releases/download/v2.4.1.2_stable_2026-11-30/duplicati-2.4.1.2_stable_2026-11-30-win-x64-gui.msi",
+      "sha256": "37a2d505470d21eb288e77b71a2c48187db728955c7a43074f75191e1296cbc3",
+      "size": 110197248,
       "signer_subject": "OID.1.3.6.1.4.1.311.60.2.1.3=US, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.2.5.4.15=Private Organization, CN=Duplicati Inc., SERIALNUMBER=2952188, O=Duplicati Inc., L=San Francisco, S=California, C=US",
       "signer_thumbprint": "7812DFC61915A4BFC049834D63DBD2E9340D82FC",
       "allowed_hosts": [
         "github.com",
         "release-assets.githubusercontent.com"
       ],
-      "checked_at": "2026-11-26T10:59:15.2436904Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "ok"
     },
     {
@@ -5259,11 +5260,11 @@
       "silent_check": "ok"
     },
     {
-      "key": "geogebra.geometry|6.0.937|neutral",
+      "key": "geogebra.geometry|6.0.938|neutral",
       "status": "skipped",
       "reason": "installer type 'exe' not supported by pinned route",
       "id": "GeoGebra.Geometry",
-      "version": "6.0.937",
+      "version": "6.0.938",
       "arch": "neutral",
       "installer_type": "",
       "installer_arch": "",
@@ -5273,7 +5274,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-24T01:42:49.9208734Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "exe"
     },
     {
@@ -7216,23 +7217,23 @@
       "silent_check": "ok"
     },
     {
-      "key": "jannisx11.blockbench|5.2.2|neutral",
+      "key": "jannisx11.blockbench|5.2.4|neutral",
       "status": "pinned",
       "id": "JannisX11.Blockbench",
-      "version": "5.2.2",
+      "version": "5.2.4",
       "arch": "neutral",
       "installer_type": "nullsoft",
       "installer_arch": "x64",
-      "url": "https://github.com/JannisX11/blockbench/releases/download/v5.2.2/Blockbench_5.2.2.exe",
-      "sha256": "de14d72e27a6598ad5595ca5e66c15ea0e360de5218207f934572265245a2bc1",
-      "size": 229218776,
+      "url": "https://github.com/JannisX11/blockbench/releases/download/v5.2.4/Blockbench_5.2.4.exe",
+      "sha256": "85c94a5255678b55596b0c60a6db89f30bbb959f3237bfd07724d27ef9129709",
+      "size": 229240720,
       "signer_subject": "CN=Jannis Tobias Petersen, O=Jannis Tobias Petersen, S=Schleswig-Holstein, C=DE",
       "signer_thumbprint": "C58B108F74F9778617E7419693180E2C5E8CCBCD",
       "allowed_hosts": [
         "github.com",
         "release-assets.githubusercontent.com"
       ],
-      "checked_at": "2026-11-10T14:32:28.4341544Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "ok"
     },
     {
@@ -7484,7 +7485,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-24T01:42:49.9208734Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "ok"
     },
     {
@@ -7895,11 +7896,11 @@
       "silent_check": "ok"
     },
     {
-      "key": "kangfenmao.cherrystudio|2.2.5|neutral",
+      "key": "kangfenmao.cherrystudio|2.2.6|neutral",
       "status": "skipped",
       "reason": "neutral version but installer differs by arch (arm64,x64); split versions per arch to pin",
       "id": "kangfenmao.CherryStudio",
-      "version": "2.2.5",
+      "version": "2.2.6",
       "arch": "neutral",
       "installer_type": "",
       "installer_arch": "",
@@ -7909,7 +7910,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-28T21:46:32.6136339Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "ok"
     },
     {
@@ -8908,7 +8909,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-24T01:42:49.9208734Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "ok"
     },
     {
@@ -9078,11 +9079,11 @@
       "silent_check": "ok"
     },
     {
-      "key": "mercurial.mercurial|7.1.2|neutral",
+      "key": "mercurial.mercurial|7.2.5|neutral",
       "status": "skipped",
       "reason": "neutral version but installer differs by arch (x64,x86); split versions per arch to pin",
       "id": "Mercurial.Mercurial",
-      "version": "7.1.2",
+      "version": "7.2.5",
       "arch": "neutral",
       "installer_type": "",
       "installer_arch": "",
@@ -9092,7 +9093,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-24T23:30:10.3372444Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "ok"
     },
     {
@@ -10008,11 +10009,11 @@
       "silent_check": "exe"
     },
     {
-      "key": "microsoft.office|16.0.20228.20124|neutral",
+      "key": "microsoft.office|16.0.20527.20150|neutral",
       "status": "skipped",
       "reason": "installer type 'exe' not supported by pinned route",
       "id": "Microsoft.Office",
-      "version": "16.0.20228.20124",
+      "version": "16.0.20527.20150",
       "arch": "neutral",
       "installer_type": "",
       "installer_arch": "",
@@ -10022,7 +10023,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-24T23:30:10.3372444Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "exe"
     },
     {
@@ -10040,7 +10041,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-24T01:42:49.9208734Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "exe"
     },
     {
@@ -10112,7 +10113,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-24T01:42:49.9208734Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "ok"
     },
     {
@@ -11281,11 +11282,11 @@
       "silent_check": "ok"
     },
     {
-      "key": "miro.miro|0.11.196|neutral",
+      "key": "miro.miro|0.11.207|neutral",
       "status": "skipped",
       "reason": "neutral version but installer differs by arch (x64,x86); split versions per arch to pin",
       "id": "Miro.Miro",
-      "version": "0.11.196",
+      "version": "0.11.207",
       "arch": "neutral",
       "installer_type": "",
       "installer_arch": "",
@@ -11295,7 +11296,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-25T11:24:30.7987019Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "ok"
     },
     {
@@ -12102,23 +12103,23 @@
       "silent_check": "ok"
     },
     {
-      "key": "nextcloud.nextclouddesktop|35.0.3|neutral",
+      "key": "nextcloud.nextclouddesktop|35.0.5|neutral",
       "status": "pinned",
       "id": "Nextcloud.NextcloudDesktop",
-      "version": "35.0.3",
+      "version": "35.0.5",
       "arch": "neutral",
       "installer_type": "wix",
       "installer_arch": "x64",
-      "url": "https://github.com/nextcloud-releases/desktop/releases/download/v35.0.3/Nextcloud-35.0.3-x64.msi",
-      "sha256": "09dbaecd4585078f33cbcd62482fc244d2146a92aeef2f3324a68478b12685d2",
-      "size": 62775296,
+      "url": "https://github.com/nextcloud-releases/desktop/releases/download/v35.0.5/Nextcloud-35.0.5-x64.msi",
+      "sha256": "e9e5d62e902ac5f713d919c4f7d2615de6e38b9c763603427e11e5a524242879",
+      "size": 62865408,
       "signer_subject": "CN=Nextcloud GmbH, O=Nextcloud GmbH, S=Baden-Wuerttemberg, C=DE",
       "signer_thumbprint": "2932517EB259A454D963A39C7D003E096D968404",
       "allowed_hosts": [
         "github.com",
         "release-assets.githubusercontent.com"
       ],
-      "checked_at": "2026-11-11T09:31:06.8323988Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "ok"
     },
     {
@@ -12176,7 +12177,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-24T01:42:49.9208734Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "ok"
     },
     {
@@ -12788,11 +12789,11 @@
       "silent_check": "ok"
     },
     {
-      "key": "ocbase.occt.personal|17.2.3.0|neutral",
+      "key": "ocbase.occt.personal|17.2.4.0|neutral",
       "status": "skipped",
       "reason": "installer type 'portable' not supported by pinned route",
       "id": "OCBase.OCCT.Personal",
-      "version": "17.2.3.0",
+      "version": "17.2.4.0",
       "arch": "neutral",
       "installer_type": "",
       "installer_arch": "",
@@ -12802,7 +12803,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-28T10:32:42.6825384Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "ok"
     },
     {
@@ -13228,11 +13229,11 @@
       "silent_check": "ok"
     },
     {
-      "key": "opentofu.tofu|1.13.10|neutral",
+      "key": "opentofu.tofu|1.13.11|neutral",
       "status": "skipped",
       "reason": "neutral version but installer differs by arch (arm64,x64,x86); split versions per arch to pin",
       "id": "OpenTofu.Tofu",
-      "version": "1.13.10",
+      "version": "1.13.11",
       "arch": "neutral",
       "installer_type": "",
       "installer_arch": "",
@@ -13242,7 +13243,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-26T23:02:42.4560885Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "ok"
     },
     {
@@ -14062,7 +14063,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-24T01:42:49.9208734Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "ok"
     },
     {
@@ -14234,11 +14235,11 @@
       "silent_check": "exe"
     },
     {
-      "key": "postman.postman|12.39.0|neutral",
+      "key": "postman.postman|12.39.1|neutral",
       "status": "skipped",
       "reason": "installer type 'exe' not supported by pinned route",
       "id": "Postman.Postman",
-      "version": "12.39.0",
+      "version": "12.39.1",
       "arch": "neutral",
       "installer_type": "",
       "installer_arch": "",
@@ -14248,7 +14249,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-30T11:44:34.4754902Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "exe"
     },
     {
@@ -14377,8 +14378,8 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-24T01:42:49.9208734Z",
-      "silent_check": "ok"
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
+      "silent_check": "exe"
     },
     {
       "key": "processingfoundation.processing|4.5.8|neutral",
@@ -14509,7 +14510,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-24T01:42:49.9208734Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "ok"
     },
     {
@@ -15269,7 +15270,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-24T01:42:49.9208734Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "ok"
     },
     {
@@ -16581,7 +16582,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-24T01:42:49.9208734Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "exe"
     },
     {
@@ -16728,7 +16729,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-24T01:42:49.9208734Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "ok"
     },
     {
@@ -16746,7 +16747,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-24T01:42:49.9208734Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "ok"
     },
     {
@@ -17283,22 +17284,22 @@
       "silent_check": "ok"
     },
     {
-      "key": "telerik.fiddler.everywhere|8.4.0|neutral",
+      "key": "telerik.fiddler.everywhere|8.5.0|neutral",
       "status": "pinned",
       "id": "Telerik.Fiddler.Everywhere",
-      "version": "8.4.0",
+      "version": "8.5.0",
       "arch": "neutral",
       "installer_type": "nullsoft",
       "installer_arch": "x64",
-      "url": "https://downloads.getfiddler.com/win/Fiddler%20Everywhere%208.4.0.exe",
-      "sha256": "58e625ae29baf34f933ad5ac303f9c7b54ec6e3db29d8e8bb04ba3345adb8a8c",
-      "size": 214153712,
+      "url": "https://downloads.getfiddler.com/win/Fiddler%20Everywhere%208.5.0.exe",
+      "sha256": "de488a0618987532bf03dfe7a19d0ffdd9979668586a7f3e5c13f85835147d74",
+      "size": 217578448,
       "signer_subject": "CN=PROGRESS SOFTWARE CORPORATION, O=PROGRESS SOFTWARE CORPORATION, L=Burlington, S=Massachusetts, C=US, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US, SERIALNUMBER=5743582, OID.2.5.4.15=Private Organization",
       "signer_thumbprint": "EEB3EC48AA807336AA732AC9B310131DFAA034D1",
       "allowed_hosts": [
         "downloads.getfiddler.com"
       ],
-      "checked_at": "2026-11-12T21:30:14.6167696Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "ok"
     },
     {
@@ -18439,7 +18440,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-24T01:42:49.9208734Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "ok"
     },
     {
@@ -18951,11 +18952,11 @@
       "silent_check": "ok"
     },
     {
-      "key": "xanashi.icaros|3.9.9.201|neutral",
+      "key": "xanashi.icaros|3.3.6.000|neutral",
       "status": "skipped",
       "reason": "authenticode NotSigned: The file <file> is not digitally signed. You cannot run this script on the current system. For more information about running scripts and setting execution policy, see about_Execution_Policies at https:/go.microsoft.com/fwlink/?LinkID=135170",
       "id": "Xanashi.Icaros",
-      "version": "3.9.9.201",
+      "version": "3.3.6.000",
       "arch": "neutral",
       "installer_type": "",
       "installer_arch": "",
@@ -18965,7 +18966,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-29T10:32:23.7937665Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "ok"
     },
     {
@@ -19204,15 +19205,15 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-24T01:42:49.9208734Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "ok"
     },
     {
-      "key": "yandex.browser|26.11.1.1152|neutral",
+      "key": "yandex.browser|26.11.2.1247|neutral",
       "status": "skipped",
       "reason": "installer type 'exe' not supported by pinned route",
       "id": "Yandex.Browser",
-      "version": "26.11.1.1152",
+      "version": "26.11.2.1247",
       "arch": "neutral",
       "installer_type": "",
       "installer_arch": "",
@@ -19222,7 +19223,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-25T11:24:30.7987019Z",
+      "checked_at": "2026-12-01T04:45:48.7643049Z",
       "silent_check": "exe"
     },
     {

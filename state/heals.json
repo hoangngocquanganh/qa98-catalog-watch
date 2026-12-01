@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-30T11:44:40.8127887Z",
+  "updated_at": "2026-12-01T04:46:00.4821437Z",
   "last_run": {
-    "at": "2026-11-30T11:44:40.8127887Z",
-    "seconds": 16,
-    "failing": 11,
+    "at": "2026-12-01T04:46:00.4821437Z",
+    "seconds": 12,
+    "failing": 10,
     "healed": 3,
-    "blocked": 8,
-    "downloads": 8,
-    "downloaded_mb": 536,
+    "blocked": 7,
+    "downloads": 4,
+    "downloaded_mb": 74,
     "harvested": 0,
     "anchors": 461
   },
@@ -79,12 +79,6 @@
       "slug": "delugeteam-deluge",
       "version": "2.2.0",
       "reason_vi": "đổi http sang https: network error: The SSL connection could not be established, see inner exception.; winget-pkgs chưa có bản mới hơn 2.2.0"
-    },
-    {
-      "vkey": "w:microsoft.office|16.0.20228.20124",
-      "slug": "microsoft-office",
-      "version": "16.0.20228.20124",
-      "reason_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới): chưa có chữ ký tham chiếu của gói (bản tốt đã ghim) để đối chiếu; tệp mới ký bởi \"CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US\" (SHA-256 daea2a1c2beef16e88dded58916b9c4d816ff247e76ee5ebb41c3810fee16be1, 6.7 MB)"
     },
     {
       "vkey": "w:pearai.pearai|1.8.9",
@@ -1176,13 +1170,13 @@
     },
     {
       "id": "w:cloudflare.warp",
-      "version": "26.8.2115.0",
-      "sha256": "ab3138dbebdf132af076b5ebcb25b42345d29258acb76267c3bd1f8cfea57a53",
-      "size": 60104704,
+      "version": "26.9.3927.0",
+      "sha256": "7f3e84d21fff9d54ca799b6448424aeddaec6bea676706dd7c512040a3622976",
+      "size": 68624384,
       "subject": "CN=\"Cloudflare, Inc.\", O=\"Cloudflare, Inc.\", L=San Francisco, S=California, C=US, SERIALNUMBER=4710875, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
       "thumbprint": "0B6C68C4BAD79F9AC39E07FE84223FB796D4D0BC",
       "source": "pin",
-      "at": "2026-11-10T10:47:18.4487002Z"
+      "at": "2026-12-01T04:45:48.7643049Z"
     },
     {
       "id": "w:clsid2.mpc-hc",
@@ -1496,13 +1490,13 @@
     },
     {
       "id": "w:dbeaver.dbeaver.community",
-      "version": "26.2.5",
-      "sha256": "8cce0a921ef3e0f43dd13357304bd0c18eff1cfcbf52f848db8f854af469cce3",
-      "size": 114998288,
+      "version": "26.3.0",
+      "sha256": "f424af7d2b86857f7ad5b10c070ca5260f8f6ef0d53196ed6433b1104630868d",
+      "size": 116368768,
       "subject": "CN=DBeaver Corp, O=DBeaver Corp, L=New York, S=New York, C=US",
       "thumbprint": "3D6F5CE8A7F8BAB9AAF4BAF37BD131E71254CA1F",
       "source": "pin",
-      "at": "2026-11-19T10:27:50.0698934Z"
+      "at": "2026-12-01T04:45:48.7643049Z"
     },
     {
       "id": "w:debaucheeopensourcegroup.barrier",
@@ -1666,13 +1660,13 @@
     },
     {
       "id": "w:duplicati.duplicati",
-      "version": "2.4.1.1",
-      "sha256": "11f908cb3c52e50215b97217d06eca752224aeb3010cecfe2e9ed867af1e7d6a",
-      "size": 110167552,
+      "version": "2.4.1.2",
+      "sha256": "37a2d505470d21eb288e77b71a2c48187db728955c7a43074f75191e1296cbc3",
+      "size": 110197248,
       "subject": "OID.1.3.6.1.4.1.311.60.2.1.3=US, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.2.5.4.15=Private Organization, CN=Duplicati Inc., SERIALNUMBER=2952188, O=Duplicati Inc., L=San Francisco, S=California, C=US",
       "thumbprint": "7812DFC61915A4BFC049834D63DBD2E9340D82FC",
       "source": "pin",
-      "at": "2026-11-26T10:59:15.2436904Z"
+      "at": "2026-12-01T04:45:48.7643049Z"
     },
     {
       "id": "w:easeus.partitionmaster",
@@ -2426,13 +2420,13 @@
     },
     {
       "id": "w:jannisx11.blockbench",
-      "version": "5.2.2",
-      "sha256": "de14d72e27a6598ad5595ca5e66c15ea0e360de5218207f934572265245a2bc1",
-      "size": 229218776,
+      "version": "5.2.4",
+      "sha256": "85c94a5255678b55596b0c60a6db89f30bbb959f3237bfd07724d27ef9129709",
+      "size": 229240720,
       "subject": "CN=Jannis Tobias Petersen, O=Jannis Tobias Petersen, S=Schleswig-Holstein, C=DE",
       "thumbprint": "C58B108F74F9778617E7419693180E2C5E8CCBCD",
       "source": "pin",
-      "at": "2026-11-10T14:32:28.4341544Z"
+      "at": "2026-12-01T04:45:48.7643049Z"
     },
     {
       "id": "w:jetbrains.pycharm.community",
@@ -3266,13 +3260,13 @@
     },
     {
       "id": "w:nextcloud.nextclouddesktop",
-      "version": "35.0.3",
-      "sha256": "09dbaecd4585078f33cbcd62482fc244d2146a92aeef2f3324a68478b12685d2",
-      "size": 62775296,
+      "version": "35.0.5",
+      "sha256": "e9e5d62e902ac5f713d919c4f7d2615de6e38b9c763603427e11e5a524242879",
+      "size": 62865408,
       "subject": "CN=Nextcloud GmbH, O=Nextcloud GmbH, S=Baden-Wuerttemberg, C=DE",
       "thumbprint": "2932517EB259A454D963A39C7D003E096D968404",
       "source": "pin",
-      "at": "2026-11-11T09:31:06.8323988Z"
+      "at": "2026-12-01T04:45:48.7643049Z"
     },
     {
       "id": "w:nextcloud.talk",
@@ -4286,13 +4280,13 @@
     },
     {
       "id": "w:telerik.fiddler.everywhere",
-      "version": "8.4.0",
-      "sha256": "58e625ae29baf34f933ad5ac303f9c7b54ec6e3db29d8e8bb04ba3345adb8a8c",
-      "size": 214153712,
+      "version": "8.5.0",
+      "sha256": "de488a0618987532bf03dfe7a19d0ffdd9979668586a7f3e5c13f85835147d74",
+      "size": 217578448,
       "subject": "CN=PROGRESS SOFTWARE CORPORATION, O=PROGRESS SOFTWARE CORPORATION, L=Burlington, S=Massachusetts, C=US, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US, SERIALNUMBER=5743582, OID.2.5.4.15=Private Organization",
       "thumbprint": "EEB3EC48AA807336AA732AC9B310131DFAA034D1",
       "source": "pin",
-      "at": "2026-11-12T21:30:14.6167696Z"
+      "at": "2026-12-01T04:45:48.7643049Z"
     },
     {
       "id": "w:tencent.qqpinyin",
