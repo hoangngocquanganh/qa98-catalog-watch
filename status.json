@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "tool_version": "1.1.0",
-  "checked_at": "2026-11-30T23:39:00.7827014Z",
+  "checked_at": "2026-12-01T12:22:36.0699701Z",
   "enabled": true,
   "config_from_server": true,
   "config": {
@@ -12,25 +12,25 @@
     "run_now_after": ""
   },
   "ran_probe": true,
-  "last_probe_at": "2026-11-30T23:39:00.7827014Z",
-  "catalog_revision": 385,
+  "last_probe_at": "2026-12-01T12:22:36.0699701Z",
+  "catalog_revision": 392,
   "total_keys": 1014,
   "hidden": 9,
-  "cycle_position": 215,
+  "cycle_position": 285,
   "error": "",
   "pages": {
-    "catalog_revision": 385,
+    "catalog_revision": 392,
     "changed": true,
     "freshness": "ok",
     "availability": "ok",
     "error": ""
   },
   "last_probe": {
-    "at": "2026-11-30T23:39:00.7827014Z",
-    "seconds": 214,
+    "at": "2026-12-01T12:22:36.0699701Z",
+    "seconds": 441,
     "probed": 100,
     "ok": 91,
-    "hashed": 59,
+    "hashed": 71,
     "transient": 0,
     "broken": 6,
     "hash_mismatch": 3,
@@ -69,14 +69,14 @@
     {
       "slug": "discord",
       "winget_id": "Discord.Discord",
-      "version": "1.0.9270",
+      "version": "1.0.9271",
       "installer_type": "exe",
       "silent_switch": false
     },
     {
       "slug": "discord-discord-canary",
       "winget_id": "Discord.Discord.Canary",
-      "version": "1.0.1364",
+      "version": "1.0.1365",
       "installer_type": "exe",
       "silent_switch": false
     },
@@ -207,13 +207,6 @@
       "silent_switch": true
     },
     {
-      "slug": "autodesk-fusion",
-      "winget_id": "Autodesk.Fusion",
-      "version": "2706.1.17",
-      "installer_type": "exe",
-      "silent_switch": true
-    },
-    {
       "slug": "autohotkey-autohotkey",
       "winget_id": "AutoHotkey.AutoHotkey",
       "version": "2.0.33",
@@ -252,6 +245,13 @@
       "slug": "bytedance-capcut",
       "winget_id": "ByteDance.CapCut",
       "version": "9.9.0.4252",
+      "installer_type": "exe",
+      "silent_switch": true
+    },
+    {
+      "slug": "bytedance-lark",
+      "winget_id": "ByteDance.Lark",
+      "version": "8.8.10",
       "installer_type": "exe",
       "silent_switch": true
     },
@@ -312,6 +312,13 @@
       "silent_switch": true
     },
     {
+      "slug": "deepl-deepl",
+      "winget_id": "DeepL.DeepL",
+      "version": "26.11.2",
+      "installer_type": "exe",
+      "silent_switch": true
+    },
+    {
       "slug": "dell-commandupdate",
       "winget_id": "Dell.CommandUpdate",
       "version": "5.7.2",
@@ -349,7 +356,7 @@
     {
       "slug": "docker-dockerdesktop",
       "winget_id": "Docker.DockerDesktop",
-      "version": "4.100.1",
+      "version": "4.101.0",
       "installer_type": "exe",
       "silent_switch": true
     },
@@ -403,16 +410,16 @@
       "silent_switch": true
     },
     {
-      "slug": "foxit-reader",
-      "winget_id": "Foxit.FoxitReader",
-      "version": "2026.2.1.39815",
+      "slug": "fxsound-fxsound",
+      "winget_id": "FxSound.FxSound",
+      "version": "1.2.18.0",
       "installer_type": "exe",
       "silent_switch": true
     },
     {
-      "slug": "fxsound-fxsound",
-      "winget_id": "FxSound.FxSound",
-      "version": "1.2.18.0",
+      "slug": "geogebra-geometry",
+      "winget_id": "GeoGebra.Geometry",
+      "version": "6.0.938",
       "installer_type": "exe",
       "silent_switch": true
     },
@@ -595,6 +602,13 @@
       "slug": "microsoft-mouseandkeyboardcenter",
       "winget_id": "Microsoft.MouseandKeyboardCenter",
       "version": "14.41.137.0",
+      "installer_type": "exe",
+      "silent_switch": true
+    },
+    {
+      "slug": "microsoft-office",
+      "winget_id": "Microsoft.Office",
+      "version": "16.0.20527.20150",
       "installer_type": "exe",
       "silent_switch": true
     },
@@ -872,6 +886,13 @@
       "silent_switch": true
     },
     {
+      "slug": "privateinternetaccess-privateinternetaccess",
+      "winget_id": "PrivateInternetAccess.PrivateInternetAccess",
+      "version": "3.8.0+08539",
+      "installer_type": "exe",
+      "silent_switch": true
+    },
+    {
       "slug": "proton-protonmail",
       "winget_id": "Proton.ProtonMail",
       "version": "1.16.1",
@@ -984,13 +1005,6 @@
       "silent_switch": true
     },
     {
-      "slug": "surfshark-surfshark",
-      "winget_id": "Surfshark.Surfshark",
-      "version": "6.22.1.999",
-      "installer_type": "exe",
-      "silent_switch": true
-    },
-    {
       "slug": "techpowerup-gpu-z",
       "winget_id": "TechPowerUp.GPU-Z",
       "version": "2.72.0",
@@ -1094,6 +1108,13 @@
       "version": "3.46.5382",
       "installer_type": "exe",
       "silent_switch": true
+    },
+    {
+      "slug": "yandex-browser",
+      "winget_id": "Yandex.Browser",
+      "version": "26.11.2.1247",
+      "installer_type": "exe",
+      "silent_switch": true
     }
   ],
   "heals": [
@@ -1163,12 +1184,6 @@
       "slug": "delugeteam-deluge",
       "version": "2.2.0",
       "reason_vi": "đổi http sang https: network error: The SSL connection could not be established, see inner exception.; winget-pkgs chưa có bản mới hơn 2.2.0"
-    },
-    {
-      "vkey": "w:microsoft.office|16.0.20228.20124",
-      "slug": "microsoft-office",
-      "version": "16.0.20228.20124",
-      "reason_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới): chưa có chữ ký tham chiếu của gói (bản tốt đã ghim) để đối chiếu; tệp mới ký bởi \"CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US\" (SHA-256 daea2a1c2beef16e88dded58916b9c4d816ff247e76ee5ebb41c3810fee16be1, 6.7 MB)"
     },
     {
       "vkey": "w:pearai.pearai|1.8.9",
