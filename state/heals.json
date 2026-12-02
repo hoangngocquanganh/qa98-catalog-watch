@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-01T04:46:00.4821437Z",
+  "updated_at": "2026-12-02T12:31:39.4081564Z",
   "last_run": {
-    "at": "2026-12-01T04:46:00.4821437Z",
+    "at": "2026-12-02T12:31:39.4081564Z",
     "seconds": 12,
     "failing": 10,
-    "healed": 3,
-    "blocked": 7,
-    "downloads": 4,
-    "downloaded_mb": 74,
+    "healed": 4,
+    "blocked": 6,
+    "downloads": 7,
+    "downloaded_mb": 482,
     "harvested": 0,
     "anchors": 461
   },
@@ -30,7 +30,7 @@
       ],
       "evidence_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới); Authenticode hợp lệ, ký bởi \"CN=AOMEI International Network Limited, O=AOMEI International Network Limited, L=Kwun Tong, S=Kowloon, C=HK, OID.1.3.6.1.4.1.311.60.2.1.3=HK, SERIALNUMBER=67838642, OID.2.5.4.15=Private Organization\"; cùng chứng chỉ với bản tham chiếu 8.5.1 (pin, thumbprint trùng); 191.0 MB (tham chiếu 191.2 MB)",
       "from_url": "https://www.aomeiget.com/download/adb/AOMEIBackupperStd.exe",
-      "checked_at": "2026-11-30T11:44:40.8127887Z"
+      "checked_at": "2026-12-02T12:31:39.4081564Z"
     },
     {
       "vkey": "w:freeplane.freeplane|1.13.5",
@@ -51,7 +51,26 @@
       ],
       "evidence_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới); SHA-256 trùng tệp đã duyệt (cùng tệp, chỉ đổi link)",
       "from_url": "https://sourceforge.net/projects/freeplane/files/freeplane%20stable/Freeplane-Setup-1.13.5.exe/download",
-      "checked_at": "2026-11-30T11:44:40.8127887Z"
+      "checked_at": "2026-12-02T12:31:39.4081564Z"
+    },
+    {
+      "vkey": "w:glarysoft.glaryutilities|6.50.0.54",
+      "slug": "glarysoft-glaryutilities",
+      "winget_id": "Glarysoft.GlaryUtilities",
+      "version": "6.50.0.54",
+      "kind": "same_url_new_hash",
+      "url": "https://download.glarysoft.com/gusetup.exe",
+      "sha256": "34559d4d5beab9eea0293c4356e8c14df6a461e10ceb97b9b6c4d4d240bc2c97",
+      "size": 28577632,
+      "signer_subject": "CN=Glarysoft Ltd, O=Glarysoft Ltd, S=Beijing, C=CN, SERIALNUMBER=91110108680456115E, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.1=Haidian District, OID.1.3.6.1.4.1.311.60.2.1.2=Beijing, OID.1.3.6.1.4.1.311.60.2.1.3=CN",
+      "signer_thumbprint": "90CB5CB0A58D79135C213220E02C6209C6F8DC8E",
+      "final_host": "download.glarysoft.com",
+      "hosts": [
+        "download.glarysoft.com"
+      ],
+      "evidence_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới); Authenticode hợp lệ, ký bởi \"CN=Glarysoft Ltd, O=Glarysoft Ltd, S=Beijing, C=CN, SERIALNUMBER=91110108680456115E, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.1=Haidian District, OID.1.3.6.1.4.1.311.60.2.1.2=Beijing, OID.1.3.6.1.4.1.311.60.2.1.3=CN\"; cùng chứng chỉ với bản tham chiếu 6.50.0.54 (pin, thumbprint trùng); 27.3 MB (tham chiếu 27.2 MB)",
+      "from_url": "https://download.glarysoft.com/gusetup.exe",
+      "checked_at": "2026-12-02T12:31:39.4081564Z"
     },
     {
       "vkey": "w:paulpacifico.shutterencoder|20.5",
@@ -70,7 +89,7 @@
       ],
       "evidence_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới); SHA-256 trùng tệp đã duyệt (cùng tệp, chỉ đổi link)",
       "from_url": "https://www.shutterencoder.com/Shutter%20Encoder%2020.5%20Windows%2064bits.exe",
-      "checked_at": "2026-11-30T11:44:40.8127887Z"
+      "checked_at": "2026-12-02T12:31:39.4081564Z"
     }
   ],
   "heal_blocked": [
@@ -109,12 +128,6 @@
       "slug": "techpowerup-throttlestop",
       "version": "9.7",
       "reason_vi": "bộ cài là tệp zip: không có chữ ký Authenticode để kiểm người phát hành, không tự chữa (chủ xem SHA-256 mới rồi duyệt tay)"
-    },
-    {
-      "vkey": "w:virtualdesktop.streamer|1.34.25",
-      "slug": "virtualdesktop-streamer",
-      "version": "1.34.25",
-      "reason_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới): chưa có chữ ký tham chiếu của gói (bản tốt đã ghim) để đối chiếu; tệp mới ký bởi \"CN=\"Virtual Desktop, Inc\", O=\"Virtual Desktop, Inc\", L=Los Angeles, S=California, C=US, SERIALNUMBER=5848606, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=California, OID.1.3.6.1.4.1.311.60.2.1.3=US\" (SHA-256 0bd9d30d39138be323f398dde360e7ff35420f97b491a5afff6cf439e26aef33, 74.5 MB); winget-pkgs chưa có bản mới hơn 1.34.25"
     }
   ],
   "anchors": [
@@ -220,13 +233,13 @@
     },
     {
       "id": "w:adguard.adguard",
-      "version": "8.0.5595",
-      "sha256": "37287b28a7742d954a62577d7b434aba3bd900ccb782ea8f235a5556fb742fbe",
-      "size": 105211296,
+      "version": "8.0.5604",
+      "sha256": "0e2a187f21769dbff860dfedec936f49e8428e830c1d1590f5e379f02edd7f7c",
+      "size": 98478512,
       "subject": "CN=Adguard Software Limited, O=Adguard Software Limited, L=Limassol, C=CY, SERIALNUMBER=HE 332952, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=CY",
       "thumbprint": "32C54BF90362116E5EFE7219DABD1A5FCA64C7B9",
       "source": "pin",
-      "at": "2026-11-10T10:42:13.2283092Z"
+      "at": "2026-12-02T12:31:07.1913165Z"
     },
     {
       "id": "w:adguard.adguardvpn",
@@ -360,13 +373,13 @@
     },
     {
       "id": "w:amazon.awscli",
-      "version": "2.42.7",
-      "sha256": "de1c55ac4052a838f00d7c1165907756f1bf6ad25a4e3c191e36b529f71dfe47",
-      "size": 52056064,
+      "version": "2.43.1",
+      "sha256": "86df4598e60f77b6194a7d72657f506c2a14918810d1cd1bb42c3dd0a02a17c8",
+      "size": 55484416,
       "subject": "CN=\"Amazon Web Services, Inc.\", OU=AWS, O=\"Amazon Web Services, Inc.\", L=Seattle, S=Washington, C=US, SERIALNUMBER=4152954, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
       "thumbprint": "81A9EFB93199F2C7441EE14050360EDAB7E8242A",
       "source": "pin",
-      "at": "2026-11-30T11:44:34.4754902Z"
+      "at": "2026-12-02T12:31:07.1913165Z"
     },
     {
       "id": "w:amazon.corretto.11.jdk",
@@ -1020,13 +1033,13 @@
     },
     {
       "id": "w:bytedance.doubaoinputmethod",
-      "version": "1.1.1.12",
-      "sha256": "296e5c334395cf230655d8835542dc7b8c4a1e6eb2a22d22213b5282b1c7b0db",
-      "size": 317948424,
+      "version": "1.1.1.13",
+      "sha256": "5e98855026e8faa1a0a05b3798e2ee662f908df7998e7690d1cfcdb4fcfd1004",
+      "size": 318026144,
       "subject": "CN=北京春田知韵科技有限公司, O=北京春田知韵科技有限公司, S=北京市, C=CN, SERIALNUMBER=91110102MACQD9K640, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.1=西城区, OID.1.3.6.1.4.1.311.60.2.1.2=北京市, OID.1.3.6.1.4.1.311.60.2.1.3=CN",
       "thumbprint": "5D37C15025DAF2656F152207714B7FA36753540A",
       "source": "pin",
-      "at": "2026-11-24T12:35:06.7731767Z"
+      "at": "2026-12-02T12:31:07.1913165Z"
     },
     {
       "id": "w:bytedance.trae",
@@ -1170,13 +1183,13 @@
     },
     {
       "id": "w:cloudflare.warp",
-      "version": "26.9.3927.0",
-      "sha256": "7f3e84d21fff9d54ca799b6448424aeddaec6bea676706dd7c512040a3622976",
-      "size": 68624384,
+      "version": "26.9.4083.0",
+      "sha256": "886a97433afffe0233ea61cff18d6893ebe1586df5a67db5d8075385db1e2c5e",
+      "size": 68591616,
       "subject": "CN=\"Cloudflare, Inc.\", O=\"Cloudflare, Inc.\", L=San Francisco, S=California, C=US, SERIALNUMBER=4710875, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
       "thumbprint": "0B6C68C4BAD79F9AC39E07FE84223FB796D4D0BC",
       "source": "pin",
-      "at": "2026-12-01T04:45:48.7643049Z"
+      "at": "2026-12-02T12:31:07.1913165Z"
     },
     {
       "id": "w:clsid2.mpc-hc",
@@ -1280,13 +1293,13 @@
     },
     {
       "id": "w:comfy.comfyui-desktop",
-      "version": "1.2.2",
-      "sha256": "8a77914b198043ef303f663d9f84051c92bbf72f70a74fa79834a52909748fae",
-      "size": 219956272,
+      "version": "1.2.3",
+      "sha256": "b7289786b26eebe3067f73981714427e6e167458547e397d60b22b9bf4cd6e45",
+      "size": 220224408,
       "subject": "CN=Drip Artificial Inc, O=Drip Artificial Inc, L=San Francisco, S=California, C=US, SERIALNUMBER=7174150, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
       "thumbprint": "1D402FC088C188225E418022A10EF440671A3728",
       "source": "pin",
-      "at": "2026-11-25T23:08:36.5757528Z"
+      "at": "2026-12-02T12:31:07.1913165Z"
     },
     {
       "id": "w:comodo.comododragon",
@@ -1940,13 +1953,13 @@
     },
     {
       "id": "w:finalwire.aida64.extreme",
-      "version": "8.40",
-      "sha256": "e36a35dd6ca5f2f627ff82c2a49543d4769cec5b0eaa1575b67627fff9a995a0",
-      "size": 62652384,
+      "version": "8.50",
+      "sha256": "a3a2c5dba8f806f28b690230d6f443480504992292768d0cfcea08fdd99b3fb8",
+      "size": 62604520,
       "subject": "CN=FinalWire Kft., O=FinalWire Kft., L=Budapest, C=HU, SERIALNUMBER=01-09-942549, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=HU",
       "thumbprint": "948F306B529D54986EFDF8B33A5F02EC73A4476D",
       "source": "pin",
-      "at": "2026-11-10T14:21:52.6730199Z"
+      "at": "2026-12-02T12:31:07.1913165Z"
     },
     {
       "id": "w:firealpaca.firealpaca",
@@ -2030,13 +2043,13 @@
     },
     {
       "id": "w:genymobile.genymotion",
-      "version": "3.10.0",
-      "sha256": "a8505f39b29cc56e3fc332c52dfb0ff6ac6e821719e31bc89c98dec7c1abbd16",
-      "size": 162319360,
+      "version": "3.11.0",
+      "sha256": "bfbf61c6c809e1094a901e951f6358fc31fa3cdbc36e657096ab99b2bc9cbc81",
+      "size": 164034504,
       "subject": "CN=Geny mobile SAS, O=Geny mobile SAS, L=Lyon, C=FR, SERIALNUMBER=529 450 363, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.1=Paris, OID.1.3.6.1.4.1.311.60.2.1.2=Île-de-France, OID.1.3.6.1.4.1.311.60.2.1.3=FR",
-      "thumbprint": "EC0EC8E028A868E6259F8D81986612A587FA8FA5",
+      "thumbprint": "6F81B24F2BA1EC4875040A6B9494544383DA75BA",
       "source": "pin",
-      "at": "2026-11-10T14:21:52.6730199Z"
+      "at": "2026-12-02T12:31:07.1913165Z"
     },
     {
       "id": "w:gimp.gimp.3",
@@ -2210,13 +2223,13 @@
     },
     {
       "id": "w:grammarly.grammarly",
-      "version": "1.2.316.2014",
-      "sha256": "495b24095db53d47deadc93c847e56ceba62d312b88652c5acd2e96595bcfd11",
-      "size": 84059072,
+      "version": "1.2.320.2019",
+      "sha256": "8beba1edee010d4fddc78a76358ee6776efef4d6a147ed9b11cffba1b84e2d7d",
+      "size": 84246648,
       "subject": "CN=\"Grammarly, Inc.\", O=\"Grammarly, Inc.\", L=San Francisco, S=California, C=US",
       "thumbprint": "5F26C960EE0F5416EEEC88FB873AE0F43E661AAF",
       "source": "pin",
-      "at": "2026-11-27T10:57:12.8664958Z"
+      "at": "2026-12-02T12:31:07.1913165Z"
     },
     {
       "id": "w:grammarly.grammarly.office",
@@ -2290,13 +2303,13 @@
     },
     {
       "id": "w:hoppscotch.hoppscotch",
-      "version": "26.11.0-0",
-      "sha256": "cf63c18a5cd1467a3437b4410eca5bcd3ba04eba552f26c628754f6cbb31a13b",
-      "size": 47554560,
+      "version": "26.11.1-0",
+      "sha256": "240617ef304b2808fba495f69f0e8878a457ab20559d2367ca75629304cc5ac8",
+      "size": 47558656,
       "subject": "CN=HOPPSCOTCH LIMITED, O=HOPPSCOTCH LIMITED, STREET=12 New Fetter Lane, L=London, C=GB, PostalCode=EC4A 1JP",
-      "thumbprint": "FDC9CFC15C6617BCB734AD99CCBB1E4597EF3A00",
+      "thumbprint": "73AAD61C876BA035B7F852BEB3897FA645741AC1",
       "source": "pin",
-      "at": "2026-11-24T12:35:06.7731767Z"
+      "at": "2026-12-02T12:31:07.1913165Z"
     },
     {
       "id": "w:hulubulusoftware.advancedrenamer",
