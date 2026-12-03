@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "untrusted": true,
-  "generated_at": "2026-12-02T12:31:07.1913165Z",
-  "catalog_revision": 402,
-  "count": 359,
+  "generated_at": "2026-12-03T16:38:58.1776546Z",
+  "catalog_revision": 411,
+  "count": 363,
   "pins": [
     {
       "id": "AdGuard.AdGuardVPN",
@@ -205,20 +205,20 @@
     },
     {
       "id": "Anki.Anki",
-      "version": "26.09.4",
+      "version": "26.09.5",
       "arch": "x64",
       "installer_type": "wix",
       "installer_arch": "x64",
-      "url": "https://github.com/ankitects/anki/releases/download/26.09.4/anki-26.09.4-win-x64.msi",
-      "sha256": "c35e7b90acf2929a71d70ac755a3dd0685f9fbe1a89d2f9edabb6fe7c0d91cba",
-      "size": 201621504,
+      "url": "https://github.com/ankitects/anki/releases/download/26.09.5/anki-26.09.5-win-x64.msi",
+      "sha256": "488019b65c9e5c49cf7ae93364ef0add9d6caba45510fff723de68cbdccf8a3a",
+      "size": 201641984,
       "signer_subject": "CN=Anki Software LLC, O=Anki Software LLC, L=Flagstaff, S=Arizona, C=US",
-      "signer_thumbprint": "CD0E64BECCCCF95B15F70D0B4174F6452FE86161",
+      "signer_thumbprint": "0BA4459E9E56B7AF8438C73C07642AB041226467",
       "allowed_hosts": [
         "github.com",
         "release-assets.githubusercontent.com"
       ],
-      "checked_at": "2026-11-13T11:46:19.970466Z"
+      "checked_at": "2026-12-03T16:38:58.1776546Z"
     },
     {
       "id": "AntibodySoftware.WizFile",
@@ -453,20 +453,20 @@
     },
     {
       "id": "Bambulab.Bambustudio",
-      "version": "02.09.02.62",
+      "version": "02.09.02.63",
       "arch": "neutral",
       "installer_type": "nullsoft",
       "installer_arch": "x64",
-      "url": "https://github.com/bambulab/BambuStudio/releases/download/v02.09.02.62/Bambu_Studio_win-v02.09.02.62-20261124164959.exe",
-      "sha256": "f2c038305625c59c3cdf1cb30da7e8625e9bf1b132cc1be7c58a9e1e3903d022",
-      "size": 391369848,
+      "url": "https://github.com/bambulab/BambuStudio/releases/download/v02.09.02.62/Bambu_Studio_win-v02.09.02.63.exe",
+      "sha256": "38df5b8c47a352ba577416ef4079545d6d33a59af4e7eb3659003b7ffcdbec70",
+      "size": 391354112,
       "signer_subject": "CN=\"Shanghai Lunkuo Technology Co., Ltd\", O=\"Shanghai Lunkuo Technology Co., Ltd\", L=Shanghai, S=Shanghai, C=CN, OID.1.3.6.1.4.1.311.60.2.1.2=Shanghai, OID.1.3.6.1.4.1.311.60.2.1.3=CN, SERIALNUMBER=91310120MA1J0TKL4G, OID.2.5.4.15=Private Organization",
       "signer_thumbprint": "3DCA1E74C49CDCD6B6F551500F6F7667AF28D8DB",
       "allowed_hosts": [
         "github.com",
         "release-assets.githubusercontent.com"
       ],
-      "checked_at": "2026-11-25T11:24:30.7987019Z"
+      "checked_at": "2026-12-03T16:38:58.1776546Z"
     },
     {
       "id": "BandicamCompany.Bandicam",
@@ -1045,19 +1045,19 @@
     },
     {
       "id": "Devolutions.UniGetUI",
-      "version": "2026.3.4",
+      "version": "2026.3.6",
       "arch": "x64",
       "installer_type": "inno",
       "installer_arch": "x64",
-      "url": "https://cdn.devolutions.net/download/Devolutions.UniGetUI.win-x64.2026.3.4.0.exe",
-      "sha256": "0ac7b9e196c46019b99460dcf14bb10eb5275aeebdf2a0644ad70b9758b4e9cc",
-      "size": 38432864,
+      "url": "https://cdn.devolutions.net/download/Devolutions.UniGetUI.win-x64.2026.3.6.0.exe",
+      "sha256": "1fcc38daf36ea60f71cc7061f4d99f96ca0b35c1ddf2876605eb4b3c4ffccbe7",
+      "size": 39749528,
       "signer_subject": "E=security@devolutions.net, CN=DEVOLUTIONS INC., O=DEVOLUTIONS INC., L=Lavaltrie, S=Quebec, C=CA, OID.1.3.6.1.4.1.311.60.2.1.2=Quebec, OID.1.3.6.1.4.1.311.60.2.1.3=CA, SERIALNUMBER=1162544689, OID.2.5.4.15=Private Organization",
       "signer_thumbprint": "50F753333811FF11F1920274AFDE3FFD4468B210",
       "allowed_hosts": [
         "cdn.devolutions.net"
       ],
-      "checked_at": "2026-11-13T20:55:58.7181039Z"
+      "checked_at": "2026-12-03T16:38:58.1776546Z"
     },
     {
       "id": "DigitalScholar.Zotero",
@@ -2776,22 +2776,6 @@
       "checked_at": "2026-11-18T10:16:40.654227Z"
     },
     {
-      "id": "Microsoft.Azd",
-      "version": "1.40.100",
-      "arch": "neutral",
-      "installer_type": "wix",
-      "installer_arch": "x64",
-      "url": "https://download.microsoft.com/download/d8eb79b0-49ea-4306-aca0-11177fe0621b/4d487ee4-4958-4b62-8dba-6e7e0607b505/azd-windows-amd64.msi",
-      "sha256": "d53b2e7adbbe9516f4f36e596f48fa96d9a075112de572f27a6be2af402f8929",
-      "size": 21512192,
-      "signer_subject": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
-      "signer_thumbprint": "AB172913A2960A224809EE8A0C371CD47A079B72",
-      "allowed_hosts": [
-        "download.microsoft.com"
-      ],
-      "checked_at": "2026-11-26T10:59:15.2436904Z"
-    },
-    {
       "id": "Microsoft.DotNet.AspNetCore.8",
       "version": "8.0.34",
       "arch": "x64",
@@ -3471,6 +3455,22 @@
       "checked_at": "2026-11-12T21:30:14.6167696Z"
     },
     {
+      "id": "MusicBrainz.Picard",
+      "version": "3.0.6",
+      "arch": "neutral",
+      "installer_type": "nullsoft",
+      "installer_arch": "x64",
+      "url": "https://data.musicbrainz.org/pub/musicbrainz/picard/picard-setup-3.0.6.exe",
+      "sha256": "fda9c393df094fb65b8224ca668f5f437460985a9d23706ff85ba83116c285d6",
+      "size": 64953120,
+      "signer_subject": "CN=MetaBrainz Foundation Inc., O=MetaBrainz Foundation Inc., L=Covina, S=California, C=US",
+      "signer_thumbprint": "3E7F1495381ABCCC980401699C24DF74CD784F9C",
+      "allowed_hosts": [
+        "data.musicbrainz.org"
+      ],
+      "checked_at": "2026-12-03T16:38:58.1776546Z"
+    },
+    {
       "id": "namazso.OpenHashTab",
       "version": "3.1.1",
       "arch": "x64",
@@ -3485,6 +3485,23 @@
         "oht.namazso.eu"
       ],
       "checked_at": "2026-11-13T20:55:58.7181039Z"
+    },
+    {
+      "id": "nathancorvussolis.corvusskk",
+      "version": "3.3.6",
+      "arch": "neutral",
+      "installer_type": "inno",
+      "installer_arch": "x86",
+      "url": "https://github.com/nathancorvussolis/corvusskk/releases/download/3.3.6/corvusskk-3.3.6.exe",
+      "sha256": "038b2a0b4fdf59e2e97720461b84f5840e05ad4ae07b8b82ed93728b6a19deff",
+      "size": 4560888,
+      "signer_subject": "CN=\"Open Source Developer, Nobuyuki SASAKI\", O=Open Source Developer, L=Yokohama, S=Kanagawa, C=JP",
+      "signer_thumbprint": "34DCB401FB7F42EB9F5BD5B72BC196AAF7ACE5A7",
+      "allowed_hosts": [
+        "github.com",
+        "release-assets.githubusercontent.com"
+      ],
+      "checked_at": "2026-12-03T16:38:58.1776546Z"
     },
     {
       "id": "NDI.NDITools",
@@ -3754,6 +3771,22 @@
       "checked_at": "2026-11-13T11:46:19.970466Z"
     },
     {
+      "id": "OpenJS.NodeJS.LTS",
+      "version": "26.14.0",
+      "arch": "x64",
+      "installer_type": "wix",
+      "installer_arch": "x64",
+      "url": "https://nodejs.org/dist/v26.14.0/node-v26.14.0-x64.msi",
+      "sha256": "15733229f9d24a1f152926ec7fe0ecde91060df53f260eef24ddcb24767237c5",
+      "size": 36524032,
+      "signer_subject": "CN=OpenJS Foundation, O=OpenJS Foundation, L=San Francisco, S=California, C=US",
+      "signer_thumbprint": "03FAA2155997FD0F30C4EE56F8298BD03E4C7D1E",
+      "allowed_hosts": [
+        "nodejs.org"
+      ],
+      "checked_at": "2026-12-03T16:38:58.1776546Z"
+    },
+    {
       "id": "OpenJS.NodeJS",
       "version": "26.12.1",
       "arch": "x64",
@@ -3804,19 +3837,19 @@
     },
     {
       "id": "OpenWhisperSystems.Signal",
-      "version": "8.36.0",
+      "version": "8.37.0",
       "arch": "neutral",
       "installer_type": "nullsoft",
       "installer_arch": "x64",
-      "url": "https://updates.signal.org/desktop/signal-desktop-win-8.36.0.exe",
-      "sha256": "4ba887638e25bf0d8c178b62274fd6d011c10c104f8db76b8855d1ca1af6483f",
-      "size": 285322040,
+      "url": "https://updates.signal.org/desktop/signal-desktop-win-8.37.0.exe",
+      "sha256": "e37c0632fc0be780576c334abc3a1a599bab01bbced5a4653e3e8c995da8ac14",
+      "size": 285476616,
       "signer_subject": "CN=\"Signal Messenger, LLC\", O=\"Signal Messenger, LLC\", L=Mountain View, S=California, C=US, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US, SERIALNUMBER=6703101, OID.2.5.4.15=Private Organization",
       "signer_thumbprint": "8A5A56EFFDC462AE8A6CF732BB21E2541995BF36",
       "allowed_hosts": [
         "updates.signal.org"
       ],
-      "checked_at": "2026-11-19T22:13:14.084533Z"
+      "checked_at": "2026-12-03T16:38:58.1776546Z"
     },
     {
       "id": "Oracle.JDK.17",
@@ -4651,6 +4684,22 @@
       "checked_at": "2026-11-12T09:54:49.3674978Z"
     },
     {
+      "id": "RevoUninstaller.RevoUninstaller",
+      "version": "2.7.5",
+      "arch": "neutral",
+      "installer_type": "inno",
+      "installer_arch": "x86",
+      "url": "https://revouninstaller.b-cdn.net/ruf275/revosetup.exe",
+      "sha256": "52aee6dfef718e36e0081ee05e0e9e0f7acc0a7829d59c998fae239ebdf8ae08",
+      "size": 11848784,
+      "signer_subject": "CN=VS REVO GROUP OOD, O=VS REVO GROUP OOD, L=Ruse, C=BG, SERIALNUMBER=200204019, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=BG",
+      "signer_thumbprint": "47FFEC5C7C4B6688DC1923D7863183C6B2F651B7",
+      "allowed_hosts": [
+        "revouninstaller.b-cdn.net"
+      ],
+      "checked_at": "2026-12-03T16:38:58.1776546Z"
+    },
+    {
       "id": "RProject.R",
       "version": "4.6.2",
       "arch": "neutral",
@@ -4977,6 +5026,22 @@
         "release-assets.githubusercontent.com"
       ],
       "checked_at": "2026-11-12T21:30:14.6167696Z"
+    },
+    {
+      "id": "SteelSeries.GG",
+      "version": "125.0.0",
+      "arch": "neutral",
+      "installer_type": "nullsoft",
+      "installer_arch": "x64",
+      "url": "https://engine.steelseriescdn.com/SteelSeriesGG125.0.0Setup.exe",
+      "sha256": "dab8c301c3b774aaf5652bff0f7f26c4f9d0a98171c45f6d8e0accb43f1b134c",
+      "size": 438336504,
+      "signer_subject": "CN=GN Hearing A/S, O=GN Hearing A/S, L=Ballerup, C=DK, SERIALNUMBER=55082715, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=DK",
+      "signer_thumbprint": "C540E47CE151E3301E14F5C54129920E5ECB60B3",
+      "allowed_hosts": [
+        "engine.steelseriescdn.com"
+      ],
+      "checked_at": "2026-12-03T16:38:58.1776546Z"
     },
     {
       "id": "Streamlabs.Streamlabs",
