@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "tool_version": "1.1.0",
-  "checked_at": "2026-12-02T11:16:04.2081653Z",
+  "checked_at": "2026-12-03T13:35:54.6550778Z",
   "enabled": true,
   "config_from_server": true,
   "config": {
@@ -12,28 +12,28 @@
     "run_now_after": ""
   },
   "ran_probe": true,
-  "last_probe_at": "2026-12-02T11:16:04.2081653Z",
-  "catalog_revision": 401,
+  "last_probe_at": "2026-12-03T13:35:54.6550778Z",
+  "catalog_revision": 411,
   "total_keys": 1016,
   "hidden": 9,
-  "cycle_position": 359,
+  "cycle_position": 430,
   "error": "",
   "pages": {
-    "catalog_revision": 401,
+    "catalog_revision": 411,
     "changed": true,
     "freshness": "ok",
     "availability": "ok",
     "error": ""
   },
   "last_probe": {
-    "at": "2026-12-02T11:16:04.2081653Z",
-    "seconds": 78,
+    "at": "2026-12-03T13:35:54.6550778Z",
+    "seconds": 71,
     "probed": 100,
-    "ok": 89,
-    "hashed": 55,
-    "transient": 1,
-    "broken": 6,
-    "hash_mismatch": 4,
+    "ok": 90,
+    "hashed": 51,
+    "transient": 6,
+    "broken": 3,
+    "hash_mismatch": 1,
     "skipped": 0,
     "wide_outage": false
   },
@@ -70,13 +70,6 @@
       "slug": "discord",
       "winget_id": "Discord.Discord",
       "version": "1.0.9271",
-      "installer_type": "exe",
-      "silent_switch": false
-    },
-    {
-      "slug": "discord-discord-canary",
-      "winget_id": "Discord.Discord.Canary",
-      "version": "1.0.1365",
       "installer_type": "exe",
       "silent_switch": false
     },
@@ -126,6 +119,13 @@
       "slug": "adobe-acrobat-reader-32-bit",
       "winget_id": "Adobe.Acrobat.Reader.32-bit",
       "version": "26.003.22110",
+      "installer_type": "exe",
+      "silent_switch": true
+    },
+    {
+      "slug": "adobe-acrobat-reader-64-bit",
+      "winget_id": "Adobe.Acrobat.Reader.64-bit",
+      "version": "26.003.22182",
       "installer_type": "exe",
       "silent_switch": true
     },
@@ -200,6 +200,13 @@
       "silent_switch": true
     },
     {
+      "slug": "autodesk-fusion",
+      "winget_id": "Autodesk.Fusion",
+      "version": "2707.1.23",
+      "installer_type": "exe",
+      "silent_switch": true
+    },
+    {
       "slug": "autohotkey-autohotkey",
       "winget_id": "AutoHotkey.AutoHotkey",
       "version": "2.0.33",
@@ -242,9 +249,9 @@
       "silent_switch": true
     },
     {
-      "slug": "celsys-clipstudiopaint",
-      "winget_id": "Celsys.ClipStudioPaint",
-      "version": "5.1.5",
+      "slug": "bytedance-lark",
+      "winget_id": "ByteDance.Lark",
+      "version": "8.9.10",
       "installer_type": "exe",
       "silent_switch": true
     },
@@ -333,13 +340,6 @@
       "silent_switch": true
     },
     {
-      "slug": "dialpad-dialpad",
-      "winget_id": "Dialpad.Dialpad",
-      "version": "2611.1.1",
-      "installer_type": "exe",
-      "silent_switch": true
-    },
-    {
       "slug": "docker-dockerdesktop",
       "winget_id": "Docker.DockerDesktop",
       "version": "4.101.0",
@@ -392,6 +392,13 @@
       "slug": "foundry376-mailspring",
       "winget_id": "Foundry376.Mailspring",
       "version": "1.26.2",
+      "installer_type": "exe",
+      "silent_switch": true
+    },
+    {
+      "slug": "foxit-reader",
+      "winget_id": "Foxit.FoxitReader",
+      "version": "2026.2.2.39862",
       "installer_type": "exe",
       "silent_switch": true
     },
@@ -494,6 +501,13 @@
       "silent_switch": true
     },
     {
+      "slug": "jetbrains-toolbox",
+      "winget_id": "JetBrains.Toolbox",
+      "version": "3.10.0.0",
+      "installer_type": "exe",
+      "silent_switch": true
+    },
+    {
       "slug": "khronosgroup-vulkanrt",
       "winget_id": "KhronosGroup.VulkanRT",
       "version": "1.4.363.0",
@@ -525,13 +539,6 @@
       "slug": "mailbird-mailbird",
       "winget_id": "Mailbird.Mailbird",
       "version": "3.0.63",
-      "installer_type": "exe",
-      "silent_switch": true
-    },
-    {
-      "slug": "malwarebytes",
-      "winget_id": "Malwarebytes.Malwarebytes",
-      "version": "5.7.3.376",
       "installer_type": "exe",
       "silent_switch": true
     },
@@ -1033,13 +1040,6 @@
       "silent_switch": true
     },
     {
-      "slug": "vivaldi",
-      "winget_id": "Vivaldi.Vivaldi",
-      "version": "8.3.4191.47",
-      "installer_type": "exe",
-      "silent_switch": true
-    },
-    {
       "slug": "whirlwindfx-signalrgb",
       "winget_id": "WhirlwindFX.SignalRgb",
       "version": "2.5.86",
@@ -1073,13 +1073,6 @@
       "version": "3.46.5382",
       "installer_type": "exe",
       "silent_switch": true
-    },
-    {
-      "slug": "yandex-browser",
-      "winget_id": "Yandex.Browser",
-      "version": "26.11.2.1247",
-      "installer_type": "exe",
-      "silent_switch": true
     }
   ],
   "heals": [
@@ -1100,7 +1093,7 @@
       ],
       "evidence_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới); Authenticode hợp lệ, ký bởi \"CN=AOMEI International Network Limited, O=AOMEI International Network Limited, L=Kwun Tong, S=Kowloon, C=HK, OID.1.3.6.1.4.1.311.60.2.1.3=HK, SERIALNUMBER=67838642, OID.2.5.4.15=Private Organization\"; cùng chứng chỉ với bản tham chiếu 8.5.1 (pin, thumbprint trùng); 191.0 MB (tham chiếu 191.2 MB)",
       "from_url": "https://www.aomeiget.com/download/adb/AOMEIBackupperStd.exe",
-      "checked_at": "2026-11-30T11:44:40.8127887Z"
+      "checked_at": "2026-12-02T12:31:39.4081564Z"
     },
     {
       "vkey": "w:freeplane.freeplane|1.13.5",
@@ -1121,7 +1114,26 @@
       ],
       "evidence_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới); SHA-256 trùng tệp đã duyệt (cùng tệp, chỉ đổi link)",
       "from_url": "https://sourceforge.net/projects/freeplane/files/freeplane%20stable/Freeplane-Setup-1.13.5.exe/download",
-      "checked_at": "2026-11-30T11:44:40.8127887Z"
+      "checked_at": "2026-12-02T12:31:39.4081564Z"
+    },
+    {
+      "vkey": "w:glarysoft.glaryutilities|6.50.0.54",
+      "slug": "glarysoft-glaryutilities",
+      "winget_id": "Glarysoft.GlaryUtilities",
+      "version": "6.50.0.54",
+      "kind": "same_url_new_hash",
+      "url": "https://download.glarysoft.com/gusetup.exe",
+      "sha256": "34559d4d5beab9eea0293c4356e8c14df6a461e10ceb97b9b6c4d4d240bc2c97",
+      "size": 28577632,
+      "signer_subject": "CN=Glarysoft Ltd, O=Glarysoft Ltd, S=Beijing, C=CN, SERIALNUMBER=91110108680456115E, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.1=Haidian District, OID.1.3.6.1.4.1.311.60.2.1.2=Beijing, OID.1.3.6.1.4.1.311.60.2.1.3=CN",
+      "signer_thumbprint": "90CB5CB0A58D79135C213220E02C6209C6F8DC8E",
+      "final_host": "download.glarysoft.com",
+      "hosts": [
+        "download.glarysoft.com"
+      ],
+      "evidence_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới); Authenticode hợp lệ, ký bởi \"CN=Glarysoft Ltd, O=Glarysoft Ltd, S=Beijing, C=CN, SERIALNUMBER=91110108680456115E, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.1=Haidian District, OID.1.3.6.1.4.1.311.60.2.1.2=Beijing, OID.1.3.6.1.4.1.311.60.2.1.3=CN\"; cùng chứng chỉ với bản tham chiếu 6.50.0.54 (pin, thumbprint trùng); 27.3 MB (tham chiếu 27.2 MB)",
+      "from_url": "https://download.glarysoft.com/gusetup.exe",
+      "checked_at": "2026-12-02T12:31:39.4081564Z"
     },
     {
       "vkey": "w:paulpacifico.shutterencoder|20.5",
@@ -1140,7 +1152,7 @@
       ],
       "evidence_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới); SHA-256 trùng tệp đã duyệt (cùng tệp, chỉ đổi link)",
       "from_url": "https://www.shutterencoder.com/Shutter%20Encoder%2020.5%20Windows%2064bits.exe",
-      "checked_at": "2026-11-30T11:44:40.8127887Z"
+      "checked_at": "2026-12-02T12:31:39.4081564Z"
     }
   ],
   "heal_blocked": [
