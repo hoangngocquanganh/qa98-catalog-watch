@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "untrusted": true,
-  "generated_at": "2026-12-03T16:38:58.1776546Z",
+  "generated_at": "2026-12-04T13:43:19.8885596Z",
   "catalog_revision": 411,
-  "count": 363,
+  "count": 364,
   "pins": [
     {
       "id": "AdGuard.AdGuardVPN",
@@ -3223,6 +3223,23 @@
         "launcher.mojang.com"
       ],
       "checked_at": "2026-11-11T09:31:06.8323988Z"
+    },
+    {
+      "id": "MongoDB.Compass.Full",
+      "version": "1.53.4.0",
+      "arch": "neutral",
+      "installer_type": "wix",
+      "installer_arch": "x64",
+      "url": "https://github.com/mongodb-js/compass/releases/download/v1.53.4/mongodb-compass-1.53.4-win32-x64.msi",
+      "sha256": "a7df81e8b32c29b5fda326d6032e2a2e0062e8510d8eb6e51844cda6008b3be0",
+      "size": 209092608,
+      "signer_subject": "CN=\"MongoDB, Inc.\", O=\"MongoDB, Inc.\", L=New York, S=New York, C=US",
+      "signer_thumbprint": "A5BBE2A6DA1D2A6E057EF870267E6A91E4D56BAA",
+      "allowed_hosts": [
+        "github.com",
+        "release-assets.githubusercontent.com"
+      ],
+      "checked_at": "2026-12-04T13:43:19.8885596Z"
     },
     {
       "id": "MongoDB.Server",
