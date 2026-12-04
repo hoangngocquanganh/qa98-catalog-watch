@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "tool_version": "1.1.0",
-  "checked_at": "2026-12-03T13:35:54.6550778Z",
+  "checked_at": "2026-12-04T08:23:06.923997Z",
   "enabled": true,
   "config_from_server": true,
   "config": {
@@ -12,28 +12,28 @@
     "run_now_after": ""
   },
   "ran_probe": true,
-  "last_probe_at": "2026-12-03T13:35:54.6550778Z",
+  "last_probe_at": "2026-12-04T08:23:06.923997Z",
   "catalog_revision": 411,
   "total_keys": 1016,
-  "hidden": 9,
-  "cycle_position": 430,
+  "hidden": 10,
+  "cycle_position": 501,
   "error": "",
   "pages": {
     "catalog_revision": 411,
-    "changed": true,
+    "changed": false,
     "freshness": "ok",
     "availability": "ok",
     "error": ""
   },
   "last_probe": {
-    "at": "2026-12-03T13:35:54.6550778Z",
-    "seconds": 71,
+    "at": "2026-12-04T08:23:06.923997Z",
+    "seconds": 99,
     "probed": 100,
-    "ok": 90,
-    "hashed": 51,
-    "transient": 6,
-    "broken": 3,
-    "hash_mismatch": 1,
+    "ok": 85,
+    "hashed": 59,
+    "transient": 1,
+    "broken": 7,
+    "hash_mismatch": 7,
     "skipped": 0,
     "wide_outage": false
   },
@@ -252,6 +252,13 @@
       "slug": "bytedance-lark",
       "winget_id": "ByteDance.Lark",
       "version": "8.9.10",
+      "installer_type": "exe",
+      "silent_switch": true
+    },
+    {
+      "slug": "celsys-clipstudiopaint",
+      "winget_id": "Celsys.ClipStudioPaint",
+      "version": "5.2.0",
       "installer_type": "exe",
       "silent_switch": true
     },
@@ -802,6 +809,13 @@
       "silent_switch": true
     },
     {
+      "slug": "nvidia-geforcenow",
+      "winget_id": "Nvidia.GeForceNow",
+      "version": "2.0.91.121",
+      "installer_type": "exe",
+      "silent_switch": true
+    },
+    {
       "slug": "nvidia-physx",
       "winget_id": "Nvidia.PhysX",
       "version": "9.26.0703",
@@ -861,6 +875,13 @@
       "slug": "postgresql-postgresql-18",
       "winget_id": "PostgreSQL.PostgreSQL.18",
       "version": "18.7-2",
+      "installer_type": "exe",
+      "silent_switch": true
+    },
+    {
+      "slug": "postman-postman",
+      "winget_id": "Postman.Postman",
+      "version": "12.39.4",
       "installer_type": "exe",
       "silent_switch": true
     },
@@ -984,6 +1005,13 @@
       "silent_switch": true
     },
     {
+      "slug": "surfshark-surfshark",
+      "winget_id": "Surfshark.Surfshark",
+      "version": "7.0.0.999",
+      "installer_type": "exe",
+      "silent_switch": true
+    },
+    {
       "slug": "techpowerup-gpu-z",
       "winget_id": "TechPowerUp.GPU-Z",
       "version": "2.72.0",
@@ -1022,6 +1050,13 @@
       "slug": "trimble-sketchup-2026",
       "winget_id": "Trimble.SketchUp.2026",
       "version": "26.2.243",
+      "installer_type": "exe",
+      "silent_switch": true
+    },
+    {
+      "slug": "veeam-veeamagent",
+      "winget_id": "Veeam.VeeamAgent",
+      "version": "13.2.0.151",
       "installer_type": "exe",
       "silent_switch": true
     },
@@ -1071,6 +1106,13 @@
       "slug": "wire-wire",
       "winget_id": "wire.wire",
       "version": "3.46.5382",
+      "installer_type": "exe",
+      "silent_switch": true
+    },
+    {
+      "slug": "yandex-browser",
+      "winget_id": "Yandex.Browser",
+      "version": "26.11.2.1267",
       "installer_type": "exe",
       "silent_switch": true
     }
