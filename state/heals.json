@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T13:57:54.9555733Z",
+  "updated_at": "2026-12-04T22:02:29.0223111Z",
   "last_run": {
-    "at": "2026-12-04T13:57:54.9555733Z",
-    "seconds": 30,
+    "at": "2026-12-04T22:02:29.0223111Z",
+    "seconds": 11,
     "failing": 14,
     "healed": 5,
     "blocked": 9,
-    "downloads": 12,
-    "downloaded_mb": 764,
+    "downloads": 6,
+    "downloaded_mb": 180,
     "harvested": 0,
     "anchors": 463
   },
@@ -129,7 +129,7 @@
       "vkey": "w:logitech.optionsplus|3.0.1033034",
       "slug": "logitech-optionsplus",
       "version": "3.0.1033034",
-      "reason_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới): chưa có chữ ký tham chiếu của gói (bản tốt đã ghim) để đối chiếu; tệp mới ký bởi \"CN=Logitech Inc, O=Logitech Inc, L=Newark, S=California, C=US, SERIALNUMBER=1067879, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=California, OID.1.3.6.1.4.1.311.60.2.1.3=US\" (SHA-256 76ceef2c2e1d6f5a7fac12f9b578065b59c766c12f6340acc32c1129f2685fc9, 47.9 MB); winget-pkgs chưa có bản mới hơn 3.0.1033034"
+      "reason_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới): chưa có chữ ký tham chiếu của gói (bản tốt đã ghim) để đối chiếu; tệp mới ký bởi \"CN=Logitech Inc, O=Logitech Inc, L=Newark, S=California, C=US, SERIALNUMBER=1067879, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=California, OID.1.3.6.1.4.1.311.60.2.1.3=US\" (SHA-256 76ceef2c2e1d6f5a7fac12f9b578065b59c766c12f6340acc32c1129f2685fc9, 47.9 MB)"
     },
     {
       "vkey": "w:mega.megasync|6.7.1.0",
@@ -2771,13 +2771,13 @@
     },
     {
       "id": "w:microsoft.azd",
-      "version": "1.40.100",
-      "sha256": "d53b2e7adbbe9516f4f36e596f48fa96d9a075112de572f27a6be2af402f8929",
-      "size": 21512192,
+      "version": "1.40.200",
+      "sha256": "92dbd8b7f6d911d7604828d78fc1e164ed2d60242fd05947999b4aa9407b3f55",
+      "size": 21524480,
       "subject": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
       "thumbprint": "AB172913A2960A224809EE8A0C371CD47A079B72",
       "source": "pin",
-      "at": "2026-11-26T10:59:15.2436904Z"
+      "at": "2026-12-04T22:02:13.9651638Z"
     },
     {
       "id": "w:microsoft.directx",

@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "untrusted": true,
-  "generated_at": "2026-12-04T13:43:19.8885596Z",
+  "generated_at": "2026-12-04T22:02:13.9651638Z",
   "catalog_revision": 411,
-  "count": 364,
+  "count": 365,
   "pins": [
     {
       "id": "AdGuard.AdGuardVPN",
@@ -2774,6 +2774,22 @@
         "release-assets.githubusercontent.com"
       ],
       "checked_at": "2026-11-18T10:16:40.654227Z"
+    },
+    {
+      "id": "Microsoft.Azd",
+      "version": "1.40.200",
+      "arch": "neutral",
+      "installer_type": "wix",
+      "installer_arch": "x64",
+      "url": "https://download.microsoft.com/download/cbf19b8b-3dcd-45e6-a6ce-8f0b9063238d/709bd24c-819f-4868-86e0-5bea865c7a63/azd-windows-amd64.msi",
+      "sha256": "92dbd8b7f6d911d7604828d78fc1e164ed2d60242fd05947999b4aa9407b3f55",
+      "size": 21524480,
+      "signer_subject": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "signer_thumbprint": "AB172913A2960A224809EE8A0C371CD47A079B72",
+      "allowed_hosts": [
+        "download.microsoft.com"
+      ],
+      "checked_at": "2026-12-04T22:02:13.9651638Z"
     },
     {
       "id": "Microsoft.DotNet.AspNetCore.8",
