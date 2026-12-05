@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T10:50:59.3225306Z",
+  "updated_at": "2026-12-05T21:56:12.8425701Z",
   "last_run": {
-    "at": "2026-12-05T10:50:59.3225306Z",
-    "seconds": 10,
-    "failing": 16,
+    "at": "2026-12-05T21:56:12.8425701Z",
+    "seconds": 15,
+    "failing": 17,
     "healed": 6,
-    "blocked": 10,
-    "downloads": 7,
-    "downloaded_mb": 185,
+    "blocked": 11,
+    "downloads": 8,
+    "downloaded_mb": 562,
     "harvested": 0,
-    "anchors": 463
+    "anchors": 464
   },
   "heals": [
     {
@@ -93,26 +93,6 @@
       "checked_at": "2026-12-04T13:57:54.9555733Z"
     },
     {
-      "vkey": "w:openvpntechnologies.openvpn|2.7.902",
-      "slug": "openvpntechnologies-openvpn",
-      "winget_id": "OpenVPNTechnologies.OpenVPN",
-      "version": "2.7.902",
-      "kind": "browser_headers",
-      "url": "https://swupdate.openvpn.org/community/releases/OpenVPN-2.7.9-I002-amd64.msi",
-      "sha256": "d050efadc6cabc4e304eb810dd7fedfc54b859d34730ab9cdcb22d61eb86ab7a",
-      "size": 5939200,
-      "signer_subject": "CN=OpenVPN Inc., O=OpenVPN Inc., L=Pleasanton, S=California, C=US, SERIALNUMBER=3761256, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
-      "signer_thumbprint": "32BF9F103192726DAA416FEF348066E5F2D831CF",
-      "final_host": "swupdate.openvpn.net",
-      "hosts": [
-        "swupdate.openvpn.org",
-        "swupdate.openvpn.net"
-      ],
-      "evidence_vi": "máy chủ chặn bot: tải được với User-Agent trình duyệt + Referer trang chủ; Authenticode hợp lệ, ký bởi \"CN=OpenVPN Inc., O=OpenVPN Inc., L=Pleasanton, S=California, C=US, SERIALNUMBER=3761256, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US\"; cùng chứng chỉ với bản tham chiếu 2.7.902 (pin, thumbprint trùng); 5.7 MB (tham chiếu 5.7 MB); cần gửi User-Agent trình duyệt + Referer khi tải",
-      "from_url": "https://swupdate.openvpn.org/community/releases/OpenVPN-2.7.9-I002-amd64.msi",
-      "checked_at": "2026-12-05T10:50:59.3225306Z"
-    },
-    {
       "vkey": "w:paulpacifico.shutterencoder|20.5",
       "slug": "paulpacifico-shutterencoder",
       "winget_id": "PaulPacifico.ShutterEncoder",
@@ -130,6 +110,27 @@
       "evidence_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới); SHA-256 trùng tệp đã duyệt (cùng tệp, chỉ đổi link)",
       "from_url": "https://www.shutterencoder.com/Shutter%20Encoder%2020.5%20Windows%2064bits.exe",
       "checked_at": "2026-12-04T13:57:54.9555733Z"
+    },
+    {
+      "vkey": "w:perplexity.comet|157.0.8103.368",
+      "slug": "perplexity-comet",
+      "winget_id": "Perplexity.Comet",
+      "version": "157.0.8103.368",
+      "kind": "winget_newer",
+      "url": "https://www.perplexity.ai/rest/browser/download?platform=win_x64&channel=stable",
+      "sha256": "ea4b6dda3ae305a4451c9b8a25c4abed46c4ecdcfec37cd27cce24ba802f37f5",
+      "size": 241716368,
+      "signer_subject": "E=dmitryp@perplexity.ai, CN=\"PERPLEXITY AI, INC.\", O=\"PERPLEXITY AI, INC.\", L=San Francisco, S=California, C=US, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US, SERIALNUMBER=6909743, OID.2.5.4.15=Private Organization",
+      "signer_thumbprint": "8CFB9438B9B067F76A972856C1CDD17559808ED7",
+      "final_host": "pplx-browser-binaries.a0adf9b772aecba4fa8883581f3c9180.r2.cloudflarestorage.com",
+      "hosts": [
+        "www.perplexity.ai",
+        "pplx-browser-binaries.a0adf9b772aecba4fa8883581f3c9180.r2.cloudflarestorage.com"
+      ],
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"E=dmitryp@perplexity.ai, CN=\"PERPLEXITY AI, INC.\", O=\"PERPLEXITY AI, INC.\", L=San Francisco, S=California, C=US, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US, SERIALNUMBER=6909743, OID.2.5.4.15=Private Organization\"; SHA-256 trùng manifest winget-pkgs bản 158.0.8127.333; 230.5 MB",
+      "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/Perplexity/Comet/157.0.8103.368/Perplexity.Comet.installer.yaml",
+      "candidate_version": "158.0.8127.333",
+      "checked_at": "2026-12-05T21:56:12.8425701Z"
     }
   ],
   "heal_blocked": [
@@ -162,6 +163,12 @@
       "slug": "nikse-subtitleedit",
       "version": "5.4.0",
       "reason_vi": "không sinh được link thay thế cho lỗi \"winget manifest missing\" (winget-pkgs chưa có bản mới hơn 5.4.0)"
+    },
+    {
+      "vkey": "w:passmark.performancetest|11.1.1014.0",
+      "slug": "passmark-performancetest",
+      "version": "11.1.1014.0",
+      "reason_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới): chưa có chữ ký tham chiếu của gói (bản tốt đã ghim) để đối chiếu; tệp mới ký bởi \"CN=PassMark Software Pty Ltd, O=PassMark Software Pty Ltd, S=New South Wales, C=AU, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=AU, SERIALNUMBER=49 099 321 392\" (SHA-256 6b52fed1e9366c59c405de5a7f11c0ccae944c96e9166e0f0bee22f539c682f0, 151.8 MB); winget-pkgs chưa có bản mới hơn 11.1.1014.0"
     },
     {
       "vkey": "w:pearai.pearai|1.8.9",
@@ -3664,6 +3671,16 @@
       "thumbprint": "729D8DDBA811C22DE02940B10026BA8B9F26E49E",
       "source": "pin",
       "at": "2026-11-19T10:27:50.0698934Z"
+    },
+    {
+      "id": "w:perplexity.comet",
+      "version": "158.0.8127.333",
+      "sha256": "ea4b6dda3ae305a4451c9b8a25c4abed46c4ecdcfec37cd27cce24ba802f37f5",
+      "size": 241716368,
+      "subject": "E=dmitryp@perplexity.ai, CN=\"PERPLEXITY AI, INC.\", O=\"PERPLEXITY AI, INC.\", L=San Francisco, S=California, C=US, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US, SERIALNUMBER=6909743, OID.2.5.4.15=Private Organization",
+      "thumbprint": "8CFB9438B9B067F76A972856C1CDD17559808ED7",
+      "source": "winget",
+      "at": "2026-12-05T21:56:12.8425701Z"
     },
     {
       "id": "w:pidgin.pidgin",
