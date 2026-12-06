@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T21:56:12.8425701Z",
+  "updated_at": "2026-12-06T10:29:42.0349051Z",
   "last_run": {
-    "at": "2026-12-05T21:56:12.8425701Z",
-    "seconds": 15,
+    "at": "2026-12-06T10:29:42.0349051Z",
+    "seconds": 21,
     "failing": 17,
     "healed": 6,
     "blocked": 11,
-    "downloads": 8,
-    "downloaded_mb": 562,
+    "downloads": 13,
+    "downloaded_mb": 916,
     "harvested": 0,
     "anchors": 464
   },
@@ -30,7 +30,7 @@
       ],
       "evidence_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới); Authenticode hợp lệ, ký bởi \"CN=AOMEI International Network Limited, O=AOMEI International Network Limited, L=Kwun Tong, S=Kowloon, C=HK, OID.1.3.6.1.4.1.311.60.2.1.3=HK, SERIALNUMBER=67838642, OID.2.5.4.15=Private Organization\"; cùng chứng chỉ với bản tham chiếu 8.5.1 (pin, thumbprint trùng); 191.0 MB (tham chiếu 191.2 MB)",
       "from_url": "https://www.aomeiget.com/download/adb/AOMEIBackupperStd.exe",
-      "checked_at": "2026-12-04T13:57:54.9555733Z"
+      "checked_at": "2026-12-06T10:29:42.0349051Z"
     },
     {
       "vkey": "w:freeplane.freeplane|1.13.5",
@@ -43,15 +43,15 @@
       "size": 110605856,
       "signer_subject": "CN=Open Source Developer Dmitry Polivaev, O=Open Source Developer, L=Munich, S=Bavaria, C=DE",
       "signer_thumbprint": "A81DBAE0287FECA724BEDC9FEB5797ACA026E6CB",
-      "final_host": "phoenixnap.dl.sourceforge.net",
+      "final_host": "netactuate.dl.sourceforge.net",
       "hosts": [
         "sourceforge.net",
         "downloads.sourceforge.net",
-        "phoenixnap.dl.sourceforge.net"
+        "netactuate.dl.sourceforge.net"
       ],
       "evidence_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới); SHA-256 trùng tệp đã duyệt (cùng tệp, chỉ đổi link)",
       "from_url": "https://sourceforge.net/projects/freeplane/files/freeplane%20stable/Freeplane-Setup-1.13.5.exe/download",
-      "checked_at": "2026-12-04T13:57:54.9555733Z"
+      "checked_at": "2026-12-06T10:29:42.0349051Z"
     },
     {
       "vkey": "w:glarysoft.glaryutilities|6.50.0.54",
@@ -70,7 +70,7 @@
       ],
       "evidence_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới); Authenticode hợp lệ, ký bởi \"CN=Glarysoft Ltd, O=Glarysoft Ltd, S=Beijing, C=CN, SERIALNUMBER=91110108680456115E, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.1=Haidian District, OID.1.3.6.1.4.1.311.60.2.1.2=Beijing, OID.1.3.6.1.4.1.311.60.2.1.3=CN\"; cùng chứng chỉ với bản tham chiếu 6.50.0.54 (pin, thumbprint trùng); 27.3 MB (tham chiếu 27.2 MB)",
       "from_url": "https://download.glarysoft.com/gusetup.exe",
-      "checked_at": "2026-12-04T13:57:54.9555733Z"
+      "checked_at": "2026-12-06T10:29:42.0349051Z"
     },
     {
       "vkey": "w:kde.kate|26.11.80",
@@ -90,7 +90,7 @@
       "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=K Desktop Environment e.V., O=K Desktop Environment e.V., S=Berlin, C=DE, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=DE, SERIALNUMBER=VR 31685\"; cùng chứng chỉ với bản tham chiếu 26.11.80 (pin, thumbprint trùng); 101.8 MB (tham chiếu 101.6 MB)",
       "from_url": "https://cdn.kde.org/ci-builds/utilities/kate/release-26.12/windows/kate-release_26.12-13077-windows-cl-msvc2022-x86_64.exe",
       "candidate_version": "26.12.0",
-      "checked_at": "2026-12-04T13:57:54.9555733Z"
+      "checked_at": "2026-12-06T10:29:42.0349051Z"
     },
     {
       "vkey": "w:paulpacifico.shutterencoder|20.5",
@@ -109,7 +109,7 @@
       ],
       "evidence_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới); SHA-256 trùng tệp đã duyệt (cùng tệp, chỉ đổi link)",
       "from_url": "https://www.shutterencoder.com/Shutter%20Encoder%2020.5%20Windows%2064bits.exe",
-      "checked_at": "2026-12-04T13:57:54.9555733Z"
+      "checked_at": "2026-12-06T10:29:42.0349051Z"
     },
     {
       "vkey": "w:perplexity.comet|157.0.8103.368",
