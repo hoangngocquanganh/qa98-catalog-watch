@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-06T10:29:42.0349051Z",
+  "updated_at": "2026-12-06T21:55:36.2974672Z",
   "last_run": {
-    "at": "2026-12-06T10:29:42.0349051Z",
-    "seconds": 21,
-    "failing": 17,
-    "healed": 6,
-    "blocked": 11,
-    "downloads": 13,
-    "downloaded_mb": 916,
+    "at": "2026-12-06T21:55:36.2974672Z",
+    "seconds": 14,
+    "failing": 19,
+    "healed": 10,
+    "blocked": 9,
+    "downloads": 9,
+    "downloaded_mb": 500,
     "harvested": 0,
-    "anchors": 464
+    "anchors": 468
   },
   "heals": [
     {
@@ -93,6 +93,46 @@
       "checked_at": "2026-12-06T10:29:42.0349051Z"
     },
     {
+      "vkey": "w:logitech.ghub|2026.7.992920",
+      "slug": "logitech-ghub",
+      "winget_id": "Logitech.GHUB",
+      "version": "2026.7.992920",
+      "kind": "winget_newer",
+      "url": "https://download01.logi.com/web/ftp/pub/techsupport/gaming/lghub_installer.exe",
+      "sha256": "474e331fd69c62b04af1aaa931d2d22e82707de96400ee2dd8eae4be3ddd2695",
+      "size": 71348656,
+      "signer_subject": "CN=Logitech Inc, O=Logitech Inc, L=Newark, S=California, C=US, SERIALNUMBER=1067879, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=California, OID.1.3.6.1.4.1.311.60.2.1.3=US",
+      "signer_thumbprint": "BFAB6EF922D0DDE848AE747B2AD58506E17D9ED1",
+      "final_host": "download01.logi.com",
+      "hosts": [
+        "download01.logi.com"
+      ],
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Logitech Inc, O=Logitech Inc, L=Newark, S=California, C=US, SERIALNUMBER=1067879, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=California, OID.1.3.6.1.4.1.311.60.2.1.3=US\"; SHA-256 trùng manifest winget-pkgs bản 2026.8.1032159; 68.0 MB",
+      "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/l/Logitech/GHUB/2026.7.992920/Logitech.GHUB.installer.yaml",
+      "candidate_version": "2026.8.1032159",
+      "checked_at": "2026-12-06T21:55:36.2974672Z"
+    },
+    {
+      "vkey": "w:logitech.optionsplus|3.0.1033034",
+      "slug": "logitech-optionsplus",
+      "winget_id": "Logitech.OptionsPlus",
+      "version": "3.0.1033034",
+      "kind": "winget_newer",
+      "url": "https://download01.logi.com/web/ftp/pub/techsupport/optionsplus/logioptionsplus_installer.exe",
+      "sha256": "76ceef2c2e1d6f5a7fac12f9b578065b59c766c12f6340acc32c1129f2685fc9",
+      "size": 50250904,
+      "signer_subject": "CN=Logitech Inc, O=Logitech Inc, L=Newark, S=California, C=US, SERIALNUMBER=1067879, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=California, OID.1.3.6.1.4.1.311.60.2.1.3=US",
+      "signer_thumbprint": "BFAB6EF922D0DDE848AE747B2AD58506E17D9ED1",
+      "final_host": "download01.logi.com",
+      "hosts": [
+        "download01.logi.com"
+      ],
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Logitech Inc, O=Logitech Inc, L=Newark, S=California, C=US, SERIALNUMBER=1067879, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=California, OID.1.3.6.1.4.1.311.60.2.1.3=US\"; SHA-256 trùng manifest winget-pkgs bản 3.0.1033036; 47.9 MB",
+      "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/l/Logitech/OptionsPlus/3.0.1033034/Logitech.OptionsPlus.installer.yaml",
+      "candidate_version": "3.0.1033036",
+      "checked_at": "2026-12-06T21:55:36.2974672Z"
+    },
+    {
       "vkey": "w:paulpacifico.shutterencoder|20.5",
       "slug": "paulpacifico-shutterencoder",
       "winget_id": "PaulPacifico.ShutterEncoder",
@@ -131,6 +171,46 @@
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/Perplexity/Comet/157.0.8103.368/Perplexity.Comet.installer.yaml",
       "candidate_version": "158.0.8127.333",
       "checked_at": "2026-12-05T21:56:12.8425701Z"
+    },
+    {
+      "vkey": "w:spotify.spotify|1.3.11.2657.gab535a3f4acc",
+      "slug": "spotify-spotify",
+      "winget_id": "Spotify.Spotify",
+      "version": "1.3.11.2657.gab535a3f4acc",
+      "kind": "winget_newer",
+      "url": "https://download.scdn.co/SpotifyFullSetupX64.exe",
+      "sha256": "0f206d72c93d3758c181293e81be27b9d5069e11fe24f47df1620c09c889b10a",
+      "size": 163969552,
+      "signer_subject": "CN=Spotify AB, O=Spotify AB, L=Stockholm, C=SE, SERIALNUMBER=556703-7485, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=SE",
+      "signer_thumbprint": "7287E33F0E02D3E581EE80B647B334653BE171E0",
+      "final_host": "download.scdn.co",
+      "hosts": [
+        "download.scdn.co"
+      ],
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Spotify AB, O=Spotify AB, L=Stockholm, C=SE, SERIALNUMBER=556703-7485, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=SE\"; SHA-256 trùng manifest winget-pkgs bản 1.3.12.2781.g1dd5c2566d12; 156.4 MB",
+      "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/Spotify/Spotify/1.3.11.2657.gab535a3f4acc/Spotify.Spotify.installer.yaml",
+      "candidate_version": "1.3.12.2781.g1dd5c2566d12",
+      "checked_at": "2026-12-06T21:55:36.2974672Z"
+    },
+    {
+      "vkey": "w:tonec.internetdownloadmanager|6.43.19",
+      "slug": "tonec-internetdownloadmanager",
+      "winget_id": "Tonec.InternetDownloadManager",
+      "version": "6.43.19",
+      "kind": "winget_newer",
+      "url": "https://download.internetdownloadmanager.com/idman643build20.exe",
+      "sha256": "7ae9a65a10d26633eda1a4215ef11cb5dcefdca6af6b6ac5cd99831edd34e3bd",
+      "size": 12334264,
+      "signer_subject": "CN=Tonec Inc., O=Tonec Inc., L=New York, S=New York, C=US, SERIALNUMBER=4038361, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
+      "signer_thumbprint": "A981553534E647B89ED7CFA9783E1CF9EEC0C353",
+      "final_host": "download.internetdownloadmanager.com",
+      "hosts": [
+        "download.internetdownloadmanager.com"
+      ],
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Tonec Inc., O=Tonec Inc., L=New York, S=New York, C=US, SERIALNUMBER=4038361, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US\"; SHA-256 trùng manifest winget-pkgs bản 6.43.20; 11.8 MB",
+      "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Tonec/InternetDownloadManager/6.43.19/Tonec.InternetDownloadManager.installer.yaml",
+      "candidate_version": "6.43.20",
+      "checked_at": "2026-12-06T21:55:36.2974672Z"
     }
   ],
   "heal_blocked": [
@@ -139,18 +219,6 @@
       "slug": "delugeteam-deluge",
       "version": "2.2.0",
       "reason_vi": "đổi http sang https: network error: The SSL connection could not be established, see inner exception.; winget-pkgs chưa có bản mới hơn 2.2.0"
-    },
-    {
-      "vkey": "w:logitech.ghub|2026.7.992920",
-      "slug": "logitech-ghub",
-      "version": "2026.7.992920",
-      "reason_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới): chưa có chữ ký tham chiếu của gói (bản tốt đã ghim) để đối chiếu; tệp mới ký bởi \"CN=Logitech Inc, O=Logitech Inc, L=Newark, S=California, C=US, SERIALNUMBER=1067879, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=California, OID.1.3.6.1.4.1.311.60.2.1.3=US\" (SHA-256 474e331fd69c62b04af1aaa931d2d22e82707de96400ee2dd8eae4be3ddd2695, 68.0 MB)"
-    },
-    {
-      "vkey": "w:logitech.optionsplus|3.0.1033034",
-      "slug": "logitech-optionsplus",
-      "version": "3.0.1033034",
-      "reason_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới): chưa có chữ ký tham chiếu của gói (bản tốt đã ghim) để đối chiếu; tệp mới ký bởi \"CN=Logitech Inc, O=Logitech Inc, L=Newark, S=California, C=US, SERIALNUMBER=1067879, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=California, OID.1.3.6.1.4.1.311.60.2.1.3=US\" (SHA-256 76ceef2c2e1d6f5a7fac12f9b578065b59c766c12f6340acc32c1129f2685fc9, 47.9 MB)"
     },
     {
       "vkey": "w:mega.megasync|6.7.1.0",
@@ -2733,6 +2801,16 @@
       "at": "2026-11-24T23:30:10.3372444Z"
     },
     {
+      "id": "w:logitech.ghub",
+      "version": "2026.8.1032159",
+      "sha256": "474e331fd69c62b04af1aaa931d2d22e82707de96400ee2dd8eae4be3ddd2695",
+      "size": 71348656,
+      "subject": "CN=Logitech Inc, O=Logitech Inc, L=Newark, S=California, C=US, SERIALNUMBER=1067879, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=California, OID.1.3.6.1.4.1.311.60.2.1.3=US",
+      "thumbprint": "BFAB6EF922D0DDE848AE747B2AD58506E17D9ED1",
+      "source": "winget",
+      "at": "2026-12-06T21:55:36.2974672Z"
+    },
+    {
       "id": "w:logitech.options",
       "version": "10.26.14",
       "sha256": "37265ae012e9a58b3f2ee426ff33f258551948c97210a9e6738849b737d17ac5",
@@ -2741,6 +2819,16 @@
       "thumbprint": "BFAB6EF922D0DDE848AE747B2AD58506E17D9ED1",
       "source": "pin",
       "at": "2026-11-10T20:55:38.9607764Z"
+    },
+    {
+      "id": "w:logitech.optionsplus",
+      "version": "3.0.1033036",
+      "sha256": "76ceef2c2e1d6f5a7fac12f9b578065b59c766c12f6340acc32c1129f2685fc9",
+      "size": 50250904,
+      "subject": "CN=Logitech Inc, O=Logitech Inc, L=Newark, S=California, C=US, SERIALNUMBER=1067879, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=California, OID.1.3.6.1.4.1.311.60.2.1.3=US",
+      "thumbprint": "BFAB6EF922D0DDE848AE747B2AD58506E17D9ED1",
+      "source": "winget",
+      "at": "2026-12-06T21:55:36.2974672Z"
     },
     {
       "id": "w:logmein.hamachi",
@@ -4263,6 +4351,16 @@
       "at": "2026-11-12T21:30:14.6167696Z"
     },
     {
+      "id": "w:spotify.spotify",
+      "version": "1.3.12.2781.g1dd5c2566d12",
+      "sha256": "0f206d72c93d3758c181293e81be27b9d5069e11fe24f47df1620c09c889b10a",
+      "size": 163969552,
+      "subject": "CN=Spotify AB, O=Spotify AB, L=Stockholm, C=SE, SERIALNUMBER=556703-7485, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=SE",
+      "thumbprint": "7287E33F0E02D3E581EE80B647B334653BE171E0",
+      "source": "winget",
+      "at": "2026-12-06T21:55:36.2974672Z"
+    },
+    {
       "id": "w:stardesk.stardesk",
       "version": "1.0.5",
       "sha256": "ce6fe7d23a78efd3407f3c633741bdaa3323b3d10d4778809e5b09db53c37338",
@@ -4471,6 +4569,16 @@
       "thumbprint": "6B5DA216489DE6C1D7DB498ED672B7ED0F599513",
       "source": "pin",
       "at": "2026-11-13T20:55:58.7181039Z"
+    },
+    {
+      "id": "w:tonec.internetdownloadmanager",
+      "version": "6.43.20",
+      "sha256": "7ae9a65a10d26633eda1a4215ef11cb5dcefdca6af6b6ac5cd99831edd34e3bd",
+      "size": 12334264,
+      "subject": "CN=Tonec Inc., O=Tonec Inc., L=New York, S=New York, C=US, SERIALNUMBER=4038361, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
+      "thumbprint": "A981553534E647B89ED7CFA9783E1CF9EEC0C353",
+      "source": "winget",
+      "at": "2026-12-06T21:55:36.2974672Z"
     },
     {
       "id": "w:topazlabs.topazphotoai",

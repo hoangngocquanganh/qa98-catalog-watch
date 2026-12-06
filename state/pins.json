@@ -1,18 +1,24 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-06T10:29:41.9621249Z",
+  "updated_at": "2026-12-06T21:55:29.239597Z",
   "catalog_revision": 411,
   "last_run": {
-    "at": "2026-12-06T10:29:41.9621249Z",
-    "seconds": 0,
-    "checked": 0,
-    "downloads": 0,
-    "downloaded_mb": 0,
+    "at": "2026-12-06T21:55:29.239597Z",
+    "seconds": 6,
+    "checked": 12,
+    "downloads": 2,
+    "downloaded_mb": 122,
     "pinned": 0,
-    "skipped": 0,
+    "skipped": 12,
     "transient": 0,
     "deferred": 0,
-    "skip_reasons": {}
+    "skip_reasons": {
+      "neutral version but installer differs by arch …; split versions per arch to pin": 8,
+      "authenticode NotSigned": 1,
+      "winget manifest missing": 1,
+      "installer type … not supported by pinned route": 1,
+      "download larger than … MB": 1
+    }
   },
   "entries": [
     {
@@ -304,7 +310,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-29T10:32:23.7937665Z",
+      "checked_at": "2026-12-06T21:55:29.239597Z",
       "silent_check": "ok"
     },
     {
@@ -798,7 +804,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-29T10:32:23.7937665Z",
+      "checked_at": "2026-12-06T21:55:29.239597Z",
       "silent_check": "ok"
     },
     {
@@ -1351,7 +1357,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-29T10:32:23.7937665Z",
+      "checked_at": "2026-12-06T21:55:29.239597Z",
       "silent_check": "exe"
     },
     {
@@ -2632,7 +2638,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-29T10:32:23.7937665Z",
+      "checked_at": "2026-12-06T21:55:29.239597Z",
       "silent_check": "exe"
     },
     {
@@ -5895,7 +5901,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-29T10:32:23.7937665Z",
+      "checked_at": "2026-12-06T21:55:29.239597Z",
       "silent_check": "ok"
     },
     {
@@ -10054,7 +10060,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-29T10:32:23.7937665Z",
+      "checked_at": "2026-12-06T21:55:29.239597Z",
       "silent_check": "ok"
     },
     {
@@ -10072,7 +10078,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-29T10:32:23.7937665Z",
+      "checked_at": "2026-12-06T21:55:29.239597Z",
       "silent_check": "ok"
     },
     {
@@ -12265,7 +12271,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-29T10:32:23.7937665Z",
+      "checked_at": "2026-12-06T21:55:29.239597Z",
       "silent_check": "ok"
     },
     {
@@ -13802,7 +13808,7 @@
     {
       "key": "perplexity.comet|157.0.8103.368|neutral",
       "status": "skipped",
-      "reason": "installer type 'exe' not supported by pinned route",
+      "reason": "winget manifest missing",
       "id": "Perplexity.Comet",
       "version": "157.0.8103.368",
       "arch": "neutral",
@@ -13814,8 +13820,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-29T21:48:30.5110527Z",
-      "silent_check": "exe"
+      "checked_at": "2026-12-06T21:55:29.239597Z"
     },
     {
       "key": "peterpawlowski.foobar2000|2.26.3|neutral",
@@ -15834,7 +15839,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-29T10:32:23.7937665Z",
+      "checked_at": "2026-12-06T21:55:29.239597Z",
       "silent_check": "ok"
     },
     {
@@ -16318,7 +16323,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-29T10:32:23.7937665Z",
+      "checked_at": "2026-12-06T21:55:29.239597Z",
       "silent_check": "ok"
     },
     {
@@ -17771,7 +17776,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-11-29T10:32:23.7937665Z",
+      "checked_at": "2026-12-06T21:55:29.239597Z",
       "silent_check": "ok"
     },
     {
