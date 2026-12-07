@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "tool_version": "1.1.0",
-  "checked_at": "2026-12-07T02:51:48.480936Z",
+  "checked_at": "2026-12-07T12:23:26.1664782Z",
   "enabled": true,
   "config_from_server": true,
   "config": {
@@ -11,12 +11,12 @@
     "concurrency_per_host": 2,
     "run_now_after": ""
   },
-  "ran_probe": false,
-  "last_probe_at": "2026-12-06T21:22:32.1196534Z",
+  "ran_probe": true,
+  "last_probe_at": "2026-12-07T12:23:26.1664782Z",
   "catalog_revision": 411,
-  "total_keys": 0,
-  "hidden": 0,
-  "cycle_position": 0,
+  "total_keys": 1016,
+  "hidden": 18,
+  "cycle_position": 26,
   "error": "",
   "pages": {
     "catalog_revision": 411,
@@ -26,15 +26,15 @@
     "error": ""
   },
   "last_probe": {
-    "at": "2026-12-06T21:22:32.1196534Z",
-    "seconds": 121,
-    "probed": 99,
-    "ok": 80,
-    "hashed": 62,
+    "at": "2026-12-07T12:23:26.1664782Z",
+    "seconds": 130,
+    "probed": 100,
+    "ok": 81,
+    "hashed": 63,
     "transient": 0,
     "broken": 13,
     "hash_mismatch": 6,
-    "skipped": 1,
+    "skipped": 0,
     "wide_outage": false
   },
   "silent_missing": [
@@ -1286,10 +1286,10 @@
         "www.perplexity.ai",
         "pplx-browser-binaries.a0adf9b772aecba4fa8883581f3c9180.r2.cloudflarestorage.com"
       ],
-      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"E=dmitryp@perplexity.ai, CN=\"PERPLEXITY AI, INC.\", O=\"PERPLEXITY AI, INC.\", L=San Francisco, S=California, C=US, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US, SERIALNUMBER=6909743, OID.2.5.4.15=Private Organization\"; SHA-256 trùng manifest winget-pkgs bản 158.0.8127.333; 230.5 MB",
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"E=dmitryp@perplexity.ai, CN=\"PERPLEXITY AI, INC.\", O=\"PERPLEXITY AI, INC.\", L=San Francisco, S=California, C=US, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US, SERIALNUMBER=6909743, OID.2.5.4.15=Private Organization\"; cùng chứng chỉ với bản tham chiếu 158.0.8127.333 (winget, thumbprint trùng); 230.5 MB (tham chiếu 230.5 MB)",
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/Perplexity/Comet/157.0.8103.368/Perplexity.Comet.installer.yaml",
       "candidate_version": "158.0.8127.333",
-      "checked_at": "2026-12-05T21:56:12.8425701Z"
+      "checked_at": "2026-12-07T11:41:16.2851335Z"
     },
     {
       "vkey": "w:spotify.spotify|1.3.11.2657.gab535a3f4acc",
@@ -1337,7 +1337,7 @@
       "vkey": "w:delugeteam.deluge|2.2.0",
       "slug": "delugeteam-deluge",
       "version": "2.2.0",
-      "reason_vi": "đổi http sang https: network error: The SSL connection could not be established, see inner exception.; winget-pkgs chưa có bản mới hơn 2.2.0"
+      "reason_vi": "đổi http sang https: network error: No such host is known. (download.deluge-torrent.org:443); winget-pkgs chưa có bản mới hơn 2.2.0"
     },
     {
       "vkey": "w:mega.megasync|6.7.1.0",
