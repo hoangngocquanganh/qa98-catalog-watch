@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-09T00:22:56.063335Z",
+  "generated_at": "2026-12-09T11:55:53.4182658Z",
   "catalog_revision": 411,
   "hidden": [
     {
@@ -8,8 +8,8 @@
       "slug": "adobe-creativecloud",
       "version": "6.11.0.478.6",
       "reason": "sha256 mismatch",
-      "since": "2026-12-08T02:30:58.092023Z",
-      "fails": 3,
+      "since": "2026-12-09T11:55:53.4182658Z",
+      "fails": 0,
       "note": "https://prod-rel-ffc-ccm.oobesaas.adobe.com/adobe-ffc-external/core/v1/wam/download expected bf7e929294f116077806470c0b0cfb2be0c689db653d56b3d19c14ef878b485c got b42469fa137cdb033385b48a1be303581b5d3b9fce195d88c65e8301a340cfb5"
     },
     {
@@ -18,7 +18,7 @@
       "version": "9.8.4",
       "reason": "winget manifest missing",
       "since": "2026-12-08T02:30:58.092023Z",
-      "fails": 3,
+      "fails": 4,
       "note": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/AnyDesk/AnyDesk/9.8.4/AnyDesk.AnyDesk.installer.yaml"
     },
     {
@@ -27,17 +27,26 @@
       "version": "8.5.1",
       "reason": "sha256 mismatch",
       "since": "2026-11-30T10:31:58.2953206Z",
-      "fails": 16,
+      "fails": 17,
       "note": "https://www.aomeiget.com/download/adb/AOMEIBackupperStd.exe expected 660208acbd0d566823ae0628e9430d903a98d1f322dfdc90f54c2c62d8e49466 got 69d12457a6df03d7c7848bbd0ea1a7456b778b444f9501ce5899be619c71ca32"
     },
     {
       "winget_id": "Argotronic.ArgusMonitor",
       "slug": "argotronic-argusmonitor",
       "version": "7.5.1.3200",
-      "reason": "sha256 mismatch",
+      "reason": "winget manifest missing",
       "since": "2026-12-08T02:30:58.092023Z",
+      "fails": 4,
+      "note": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Argotronic/ArgusMonitor/7.5.1.3200/Argotronic.ArgusMonitor.installer.yaml"
+    },
+    {
+      "winget_id": "BitSum.ProcessLasso",
+      "slug": "bitsum-processlasso",
+      "version": "19.1.0.46",
+      "reason": "winget manifest missing",
+      "since": "2026-12-08T13:39:27.3383767Z",
       "fails": 3,
-      "note": "https://www.argusmonitor.com/downloads/ArgusMonitor_Setup.exe expected 497d16ce59d75952377d8961c2b1241562c5002f6b5f11c125d661d46992b1f5 got 9604feb02356f242c6ccc918f4c2a13d5ada78b62adc0ee69113d0bc9f629d3d"
+      "note": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/b/BitSum/ProcessLasso/19.1.0.46/BitSum.ProcessLasso.installer.yaml"
     },
     {
       "winget_id": "DelugeTeam.Deluge",
@@ -45,7 +54,7 @@
       "version": "2.2.0",
       "reason": "url is not https",
       "since": "2026-11-10T11:35:40.4958045Z",
-      "fails": 66,
+      "fails": 67,
       "note": "http://download.deluge-torrent.org/windows/deluge-2.2.0-win32-setup.exe"
     },
     {
@@ -54,7 +63,7 @@
       "version": "1.13.5",
       "reason": "sha256 mismatch",
       "since": "2026-11-26T14:22:47.949913Z",
-      "fails": 24,
+      "fails": 25,
       "note": "https://sourceforge.net/projects/freeplane/files/freeplane%20stable/Freeplane-Setup-1.13.5.exe/download expected 4261a47714ae3fcff1cf6ce33f4b186a10bc66baed605b60d167c598a0290816 got d4b65a2c9ad12dcfa7ec34e7a9cca6d1a08d6f2e5e023691d726365e24644959"
     },
     {
@@ -63,7 +72,7 @@
       "version": "6.50.0.54",
       "reason": "sha256 mismatch",
       "since": "2026-12-02T11:16:04.2081653Z",
-      "fails": 14,
+      "fails": 15,
       "note": "https://download.glarysoft.com/gusetup.exe expected cd4be96c6b95fff0cc85b476e06129b1194418f2f3466c6e403f13d2be036fb1 got b4473d48f70226f123f8af1d931f451d4d24b9057072cc205e125537b7bbf678"
     },
     {
@@ -72,7 +81,7 @@
       "version": "26.11.80",
       "reason": "HTTP 404",
       "since": "2026-12-04T08:23:06.923997Z",
-      "fails": 12,
+      "fails": 13,
       "note": "https://cdn.kde.org/ci-builds/utilities/kate/release-26.12/windows/kate-release_26.12-13077-windows-cl-msvc2022-x86_64.exe"
     },
     {
@@ -81,7 +90,7 @@
       "version": "2026.7.992920",
       "reason": "winget manifest missing",
       "since": "2026-12-04T08:23:06.923997Z",
-      "fails": 11,
+      "fails": 12,
       "note": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/l/Logitech/GHUB/2026.7.992920/Logitech.GHUB.installer.yaml"
     },
     {
@@ -90,7 +99,7 @@
       "version": "3.0.1033034",
       "reason": "winget manifest missing",
       "since": "2026-12-04T08:23:06.923997Z",
-      "fails": 12,
+      "fails": 13,
       "note": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/l/Logitech/OptionsPlus/3.0.1033034/Logitech.OptionsPlus.installer.yaml"
     },
     {
@@ -99,7 +108,7 @@
       "version": "6.7.1.0",
       "reason": "sha256 mismatch",
       "since": "2026-12-04T08:23:06.923997Z",
-      "fails": 12,
+      "fails": 13,
       "note": "https://mega.nz/MEGAsyncSetup32.exe expected d8c609a73b4ac6b8235ac668f351ed1dd39a7ba773ea10b5dd7a9c1f60780c43 got 01bdd2dacc6c68f6409163b53ce2b425f4da90c525c0f8eecb56e50133ec3f6e"
     },
     {
@@ -108,7 +117,7 @@
       "version": "5.4.0",
       "reason": "winget manifest missing",
       "since": "2026-12-05T08:03:43.7991574Z",
-      "fails": 9,
+      "fails": 10,
       "note": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/n/Nikse/SubtitleEdit/5.4.0/Nikse.SubtitleEdit.installer.yaml"
     },
     {
@@ -117,7 +126,7 @@
       "version": "11.1.1014.0",
       "reason": "sha256 mismatch",
       "since": "2026-12-05T17:07:14.2704752Z",
-      "fails": 8,
+      "fails": 9,
       "note": "https://www.passmark.com/downloads/PerformanceTest_Windows_x86-64.exe expected 963a0cccfa933428ae20c9a08f6a25986d01b57b99c4f26f96c2468f5c6201cd got 6b52fed1e9366c59c405de5a7f11c0ccae944c96e9166e0f0bee22f539c682f0"
     },
     {
@@ -126,7 +135,7 @@
       "version": "20.5",
       "reason": "sha256 mismatch",
       "since": "2026-11-23T02:54:30.2189694Z",
-      "fails": 33,
+      "fails": 34,
       "note": "https://www.shutterencoder.com/Shutter%20Encoder%2020.5%20Windows%2064bits.exe expected 18779ec1472e6ee4712ca7e74d1d03c19baee8add2315d675acc58673f9d8e0b got 888898bf804e80d6d6c320183cfb4d4ace727249ee641f5eb13b919326d12031"
     },
     {
@@ -135,7 +144,7 @@
       "version": "1.8.9",
       "reason": "HTTP 404",
       "since": "2026-11-17T08:34:26.545491Z",
-      "fails": 48,
+      "fails": 49,
       "note": "https://pearai-app.nyc3.digitaloceanspaces.com/PearAI-latest/windows-x64/PearAISetup.exe"
     },
     {
@@ -144,7 +153,7 @@
       "version": "157.0.8103.368",
       "reason": "winget manifest missing",
       "since": "2026-12-05T17:07:14.2704752Z",
-      "fails": 8,
+      "fails": 9,
       "note": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/Perplexity/Comet/157.0.8103.368/Perplexity.Comet.installer.yaml"
     },
     {
@@ -153,7 +162,7 @@
       "version": "1.22.0.737",
       "reason": "HTTP 403 (repeated)",
       "since": "2026-11-12T22:41:19.3102232Z",
-      "fails": 61,
+      "fails": 62,
       "note": "https://dl.razerzone.com/drivers/Synapse3/win/RazerSynapseInstaller_V1.22.0.737.exe"
     },
     {
@@ -162,7 +171,7 @@
       "version": "1.3.11.2657.gab535a3f4acc",
       "reason": "winget manifest missing",
       "since": "2026-12-06T13:16:47.0550508Z",
-      "fails": 6,
+      "fails": 7,
       "note": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/Spotify/Spotify/1.3.11.2657.gab535a3f4acc/Spotify.Spotify.installer.yaml"
     },
     {
@@ -171,7 +180,7 @@
       "version": "2.72.0",
       "reason": "HTTP 404",
       "since": "2026-11-24T00:04:28.1272225Z",
-      "fails": 31,
+      "fails": 32,
       "note": "https://us1-dl.techpowerup.com/files/GPU-Z.2.72.0.exe"
     },
     {
@@ -180,7 +189,7 @@
       "version": "1.19.0",
       "reason": "redirect to non-https",
       "since": "2026-11-13T18:16:16.8621763Z",
-      "fails": 58,
+      "fails": 59,
       "note": "https://closest-dl.techpowerup.com/files/NVCleanstall_1.19.0.exe"
     },
     {
@@ -189,7 +198,7 @@
       "version": "9.7",
       "reason": "HTTP 404",
       "since": "2026-11-13T18:16:16.8621763Z",
-      "fails": 58,
+      "fails": 59,
       "note": "https://uk2-dl.techpowerup.com/files/ThrottleStop_9.7.zip"
     },
     {
@@ -198,7 +207,7 @@
       "version": "6.43.19",
       "reason": "winget manifest missing",
       "since": "2026-12-06T21:22:32.1196534Z",
-      "fails": 5,
+      "fails": 6,
       "note": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Tonec/InternetDownloadManager/6.43.19/Tonec.InternetDownloadManager.installer.yaml"
     }
   ]

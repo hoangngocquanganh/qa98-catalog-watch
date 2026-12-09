@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "tool_version": "1.1.0",
-  "checked_at": "2026-12-09T00:22:56.063335Z",
+  "checked_at": "2026-12-09T11:55:53.4182658Z",
   "enabled": true,
   "config_from_server": true,
   "config": {
@@ -12,28 +12,28 @@
     "run_now_after": ""
   },
   "ran_probe": true,
-  "last_probe_at": "2026-12-09T00:22:56.063335Z",
+  "last_probe_at": "2026-12-09T11:55:53.4182658Z",
   "catalog_revision": 411,
   "total_keys": 1016,
-  "hidden": 22,
-  "cycle_position": 209,
+  "hidden": 23,
+  "cycle_position": 266,
   "error": "",
   "pages": {
     "catalog_revision": 411,
-    "changed": false,
+    "changed": true,
     "freshness": "ok",
     "availability": "ok",
     "error": ""
   },
   "last_probe": {
-    "at": "2026-12-09T00:22:56.063335Z",
-    "seconds": 128,
+    "at": "2026-12-09T11:55:53.4182658Z",
+    "seconds": 123,
     "probed": 100,
     "ok": 75,
-    "hashed": 57,
+    "hashed": 59,
     "transient": 0,
-    "broken": 15,
-    "hash_mismatch": 10,
+    "broken": 18,
+    "hash_mismatch": 7,
     "skipped": 0,
     "wide_outage": false
   },
@@ -1191,6 +1191,45 @@
       "checked_at": "2026-12-08T03:35:26.2835426Z"
     },
     {
+      "vkey": "w:bitsum.processlasso|19.1.0.46",
+      "slug": "bitsum-processlasso",
+      "winget_id": "BitSum.ProcessLasso",
+      "version": "19.1.0.46",
+      "kind": "same_url_new_hash",
+      "url": "https://dl.bitsum.com/files/processlassosetup64.exe",
+      "sha256": "fb0cb4833d9538c0b6f573d574f5cf2028e51156d7e7b978827491edacec00f4",
+      "size": 4322056,
+      "signer_subject": "CN=Bitsum Technologies (Bitsum LLC), O=Bitsum Technologies (Bitsum LLC), L=Morristown, S=Tennessee, C=US, SERIALNUMBER=000681038, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Tennessee, OID.1.3.6.1.4.1.311.60.2.1.3=US",
+      "signer_thumbprint": "06BDE9E0AD698C1A89EA2535FEB447D3260A0527",
+      "final_host": "dl.bitsum.com",
+      "hosts": [
+        "dl.bitsum.com"
+      ],
+      "evidence_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới); Authenticode hợp lệ, ký bởi \"CN=Bitsum Technologies (Bitsum LLC), O=Bitsum Technologies (Bitsum LLC), L=Morristown, S=Tennessee, C=US, SERIALNUMBER=000681038, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Tennessee, OID.1.3.6.1.4.1.311.60.2.1.3=US\"; cùng chứng chỉ với bản tham chiếu 19.0.0.94 (harvest, thumbprint trùng); 4.1 MB (tham chiếu 3.6 MB)",
+      "from_url": "https://dl.bitsum.com/files/processlassosetup64.exe",
+      "checked_at": "2026-12-09T00:49:44.287603Z"
+    },
+    {
+      "vkey": "w:clockify.clockify|2.4.4",
+      "slug": "clockify-clockify",
+      "winget_id": "Clockify.Clockify",
+      "version": "2.4.4",
+      "kind": "winget_newer",
+      "url": "https://clockify.me/downloads/clockify-setup.msi",
+      "sha256": "a056a3105accad8aca4d05188e7a645a5dfcfe72fdce23bc91330882ae194499",
+      "size": 130940928,
+      "signer_subject": "OID.1.3.6.1.4.1.311.60.2.1.3=US, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.2.5.4.15=Private Organization, CN=Cake.com Inc., SERIALNUMBER=7501038, O=Cake.com Inc., L=Palo Alto, S=California, C=US",
+      "signer_thumbprint": "07AB59AD4AF0A010AD74CE6D675593098BCAE3E7",
+      "final_host": "clockify.me",
+      "hosts": [
+        "clockify.me"
+      ],
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"OID.1.3.6.1.4.1.311.60.2.1.3=US, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.2.5.4.15=Private Organization, CN=Cake.com Inc., SERIALNUMBER=7501038, O=Cake.com Inc., L=Palo Alto, S=California, C=US\"; cùng chứng chỉ với bản tham chiếu 2.4.4 (pin, thumbprint trùng); 124.9 MB (tham chiếu 124.9 MB)",
+      "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/Clockify/Clockify/2.4.4/Clockify.Clockify.installer.yaml",
+      "candidate_version": "2.4.5",
+      "checked_at": "2026-12-09T00:49:44.287603Z"
+    },
+    {
       "vkey": "w:freeplane.freeplane|1.13.5",
       "slug": "freeplane-freeplane",
       "winget_id": "Freeplane.Freeplane",
@@ -1231,6 +1270,25 @@
       "checked_at": "2026-12-08T03:35:26.2835426Z"
     },
     {
+      "vkey": "w:google.chrome|158.0.8127.108",
+      "slug": "chrome",
+      "winget_id": "Google.Chrome",
+      "version": "158.0.8127.108",
+      "kind": "same_url_new_hash",
+      "url": "https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise_arm64.msi",
+      "sha256": "6bda3b2918a912d4b87ba92c38d331cbdee946ba9402f4598f09fef854d9a5fe",
+      "size": 179105792,
+      "signer_subject": "CN=Google LLC, O=Google LLC, L=Mountain View, S=California, C=US, SERIALNUMBER=3582691, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
+      "signer_thumbprint": "607A3EDAA64933E94422FC8F0C80388E0590986C",
+      "final_host": "dl.google.com",
+      "hosts": [
+        "dl.google.com"
+      ],
+      "evidence_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới); Authenticode hợp lệ, ký bởi \"CN=Google LLC, O=Google LLC, L=Mountain View, S=California, C=US, SERIALNUMBER=3582691, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US\"; cùng chứng chỉ với bản tham chiếu 157.0.8103.51 (harvest, thumbprint trùng); 170.8 MB (tham chiếu 164.0 MB)",
+      "from_url": "https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise_arm64.msi",
+      "checked_at": "2026-12-09T00:49:44.287603Z"
+    },
+    {
       "vkey": "w:kde.kate|26.11.80",
       "slug": "kde-kate",
       "winget_id": "KDE.Kate",
@@ -1265,10 +1323,10 @@
       "hosts": [
         "download01.logi.com"
       ],
-      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Logitech Inc, O=Logitech Inc, L=Newark, S=California, C=US, SERIALNUMBER=1067879, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=California, OID.1.3.6.1.4.1.311.60.2.1.3=US\"; SHA-256 trùng manifest winget-pkgs bản 2026.8.1032159; 68.0 MB",
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Logitech Inc, O=Logitech Inc, L=Newark, S=California, C=US, SERIALNUMBER=1067879, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=California, OID.1.3.6.1.4.1.311.60.2.1.3=US\"; cùng chứng chỉ với bản tham chiếu 2026.8.1032159 (winget, thumbprint trùng); 68.0 MB (tham chiếu 68.0 MB)",
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/l/Logitech/GHUB/2026.7.992920/Logitech.GHUB.installer.yaml",
       "candidate_version": "2026.8.1032159",
-      "checked_at": "2026-12-06T21:55:36.2974672Z"
+      "checked_at": "2026-12-09T00:49:44.287603Z"
     },
     {
       "vkey": "w:logitech.optionsplus|3.0.1033034",
@@ -1285,10 +1343,10 @@
       "hosts": [
         "download01.logi.com"
       ],
-      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Logitech Inc, O=Logitech Inc, L=Newark, S=California, C=US, SERIALNUMBER=1067879, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=California, OID.1.3.6.1.4.1.311.60.2.1.3=US\"; SHA-256 trùng manifest winget-pkgs bản 3.0.1033036; 47.9 MB",
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Logitech Inc, O=Logitech Inc, L=Newark, S=California, C=US, SERIALNUMBER=1067879, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=California, OID.1.3.6.1.4.1.311.60.2.1.3=US\"; cùng chứng chỉ với bản tham chiếu 3.0.1033036 (winget, thumbprint trùng); 47.9 MB (tham chiếu 47.9 MB)",
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/l/Logitech/OptionsPlus/3.0.1033034/Logitech.OptionsPlus.installer.yaml",
       "candidate_version": "3.0.1033036",
-      "checked_at": "2026-12-06T21:55:36.2974672Z"
+      "checked_at": "2026-12-09T00:49:44.287603Z"
     },
     {
       "vkey": "w:paulpacifico.shutterencoder|20.5",
@@ -1328,7 +1386,7 @@
       "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"E=dmitryp@perplexity.ai, CN=\"PERPLEXITY AI, INC.\", O=\"PERPLEXITY AI, INC.\", L=San Francisco, S=California, C=US, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US, SERIALNUMBER=6909743, OID.2.5.4.15=Private Organization\"; cùng chứng chỉ với bản tham chiếu 158.0.8127.333 (winget, thumbprint trùng); 230.5 MB (tham chiếu 230.5 MB)",
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/Perplexity/Comet/157.0.8103.368/Perplexity.Comet.installer.yaml",
       "candidate_version": "158.0.8127.333",
-      "checked_at": "2026-12-07T11:41:16.2851335Z"
+      "checked_at": "2026-12-09T00:49:44.287603Z"
     },
     {
       "vkey": "w:spotify.spotify|1.3.11.2657.gab535a3f4acc",
@@ -1345,10 +1403,10 @@
       "hosts": [
         "download.scdn.co"
       ],
-      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Spotify AB, O=Spotify AB, L=Stockholm, C=SE, SERIALNUMBER=556703-7485, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=SE\"; SHA-256 trùng manifest winget-pkgs bản 1.3.12.2781.g1dd5c2566d12; 156.4 MB",
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Spotify AB, O=Spotify AB, L=Stockholm, C=SE, SERIALNUMBER=556703-7485, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=SE\"; cùng chứng chỉ với bản tham chiếu 1.3.12.2781.g1dd5c2566d12 (winget, thumbprint trùng); 156.4 MB (tham chiếu 156.4 MB)",
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/Spotify/Spotify/1.3.11.2657.gab535a3f4acc/Spotify.Spotify.installer.yaml",
       "candidate_version": "1.3.12.2781.g1dd5c2566d12",
-      "checked_at": "2026-12-06T21:55:36.2974672Z"
+      "checked_at": "2026-12-09T00:49:44.287603Z"
     },
     {
       "vkey": "w:tonec.internetdownloadmanager|6.43.19",
@@ -1365,10 +1423,10 @@
       "hosts": [
         "download.internetdownloadmanager.com"
       ],
-      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Tonec Inc., O=Tonec Inc., L=New York, S=New York, C=US, SERIALNUMBER=4038361, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US\"; SHA-256 trùng manifest winget-pkgs bản 6.43.20; 11.8 MB",
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Tonec Inc., O=Tonec Inc., L=New York, S=New York, C=US, SERIALNUMBER=4038361, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US\"; cùng chứng chỉ với bản tham chiếu 6.43.20 (winget, thumbprint trùng); 11.8 MB (tham chiếu 11.8 MB)",
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Tonec/InternetDownloadManager/6.43.19/Tonec.InternetDownloadManager.installer.yaml",
       "candidate_version": "6.43.20",
-      "checked_at": "2026-12-06T21:55:36.2974672Z"
+      "checked_at": "2026-12-09T00:49:44.287603Z"
     }
   ],
   "heal_blocked": [
