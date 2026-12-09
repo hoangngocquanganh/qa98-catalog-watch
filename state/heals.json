@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-09T00:49:44.287603Z",
+  "updated_at": "2026-12-09T14:59:21.4219324Z",
   "last_run": {
-    "at": "2026-12-09T00:49:44.287603Z",
-    "seconds": 18,
-    "failing": 25,
+    "at": "2026-12-09T14:59:21.4219324Z",
+    "seconds": 10,
+    "failing": 26,
     "healed": 15,
-    "blocked": 10,
-    "downloads": 14,
-    "downloaded_mb": 1030,
+    "blocked": 11,
+    "downloads": 7,
+    "downloaded_mb": 302,
     "harvested": 0,
     "anchors": 468
   },
@@ -322,6 +322,12 @@
       "slug": "delugeteam-deluge",
       "version": "2.2.0",
       "reason_vi": "đổi http sang https: network error: No such host is known. (download.deluge-torrent.org:443); winget-pkgs chưa có bản mới hơn 2.2.0"
+    },
+    {
+      "vkey": "w:dotpdn.paintdotnet|5.2",
+      "slug": "paint-net",
+      "version": "5.2",
+      "reason_vi": "installer của manifest winget-pkgs bản mới hơn: tệp không có chữ ký Authenticode hợp lệ (UnknownError) (SHA-256 8ea8fd2b72cd658cfe1b1e4702cc462bb90121c48247724e836143c8bdb4dfbd, 86.3 MB)"
     },
     {
       "vkey": "w:mega.megasync|6.7.1.0",
