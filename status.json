@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "tool_version": "1.1.0",
-  "checked_at": "2026-12-11T09:08:11.3986444Z",
+  "checked_at": "2026-12-12T02:37:13.0511564Z",
   "enabled": true,
   "config_from_server": true,
   "config": {
@@ -12,27 +12,27 @@
     "run_now_after": ""
   },
   "ran_probe": true,
-  "last_probe_at": "2026-12-11T09:08:11.3986444Z",
+  "last_probe_at": "2026-12-12T02:37:13.0511564Z",
   "catalog_revision": 411,
   "total_keys": 1016,
-  "hidden": 25,
-  "cycle_position": 437,
+  "hidden": 27,
+  "cycle_position": 496,
   "error": "",
   "pages": {
     "catalog_revision": 411,
-    "changed": true,
+    "changed": false,
     "freshness": "ok",
     "availability": "ok",
     "error": ""
   },
   "last_probe": {
-    "at": "2026-12-11T09:08:11.3986444Z",
-    "seconds": 89,
+    "at": "2026-12-12T02:37:13.0511564Z",
+    "seconds": 44,
     "probed": 100,
-    "ok": 73,
-    "hashed": 57,
-    "transient": 0,
-    "broken": 20,
+    "ok": 71,
+    "hashed": 56,
+    "transient": 1,
+    "broken": 21,
     "hash_mismatch": 7,
     "skipped": 0,
     "wide_outage": false
@@ -942,13 +942,6 @@
       "silent_switch": true
     },
     {
-      "slug": "rockstargames-launcher",
-      "winget_id": "RockstarGames.Launcher",
-      "version": "1.0.110.3150",
-      "installer_type": "exe",
-      "silent_switch": true
-    },
-    {
       "slug": "rustlang-rustup",
       "winget_id": "Rustlang.Rustup",
       "version": "1.29.3",
@@ -1258,6 +1251,26 @@
       "checked_at": "2026-12-10T16:57:38.1993387Z"
     },
     {
+      "vkey": "w:google.chrome.dev|160.0.8171.0",
+      "slug": "google-chrome-dev",
+      "winget_id": "Google.Chrome.Dev",
+      "version": "160.0.8171.0",
+      "kind": "winget_newer",
+      "url": "https://dl.google.com/dl/chrome/install/dev/googlechromedevstandaloneenterprise.msi",
+      "sha256": "4b6a0c6419e9c09334b627d9fd97529c9d29bc911aa091e7a2782f54546b06d1",
+      "size": 220069888,
+      "signer_subject": "CN=Google LLC, O=Google LLC, L=Mountain View, S=California, C=US, SERIALNUMBER=3582691, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
+      "signer_thumbprint": "607A3EDAA64933E94422FC8F0C80388E0590986C",
+      "final_host": "dl.google.com",
+      "hosts": [
+        "dl.google.com"
+      ],
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Google LLC, O=Google LLC, L=Mountain View, S=California, C=US, SERIALNUMBER=3582691, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US\"; SHA-256 trùng manifest winget-pkgs bản 161.0.8198.0; 209.9 MB",
+      "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Google/Chrome/Dev/160.0.8171.0/Google.Chrome.Dev.installer.yaml",
+      "candidate_version": "161.0.8198.0",
+      "checked_at": "2026-12-11T18:21:46.3599542Z"
+    },
+    {
       "vkey": "w:google.chrome|158.0.8127.108",
       "slug": "chrome",
       "winget_id": "Google.Chrome",
@@ -1275,6 +1288,26 @@
       "evidence_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới); Authenticode hợp lệ, ký bởi \"CN=Google LLC, O=Google LLC, L=Mountain View, S=California, C=US, SERIALNUMBER=3582691, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US\"; cùng chứng chỉ với bản tham chiếu 157.0.8103.51 (harvest, thumbprint trùng); 170.8 MB (tham chiếu 164.0 MB)",
       "from_url": "https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise_arm64.msi",
       "checked_at": "2026-12-10T16:57:38.1993387Z"
+    },
+    {
+      "vkey": "w:google.cloudsdk|594.0.1",
+      "slug": "google-cloudsdk",
+      "winget_id": "Google.CloudSDK",
+      "version": "594.0.1",
+      "kind": "winget_newer",
+      "url": "https://dl.google.com/dl/cloudsdk/channels/rapid/GoogleCloudSDKInstaller.exe",
+      "sha256": "b4f156dafac3a316f625759570cba4e866abb0862faaa9b0db9f1ef69c4e5414",
+      "size": 267040,
+      "signer_subject": "CN=Google LLC, O=Google LLC, L=Mountain View, S=California, C=US, SERIALNUMBER=3582691, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
+      "signer_thumbprint": "607A3EDAA64933E94422FC8F0C80388E0590986C",
+      "final_host": "dl.google.com",
+      "hosts": [
+        "dl.google.com"
+      ],
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; SHA-256 trùng tệp đã duyệt (cùng tệp, chỉ đổi link)",
+      "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Google/CloudSDK/594.0.1/Google.CloudSDK.installer.yaml",
+      "candidate_version": "595.0.0",
+      "checked_at": "2026-12-11T18:21:46.3599542Z"
     },
     {
       "vkey": "w:kde.kate|26.11.80",
