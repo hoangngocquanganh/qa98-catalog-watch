@@ -1,23 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-14T17:33:46.8869805Z",
-  "catalog_revision": 411,
+  "updated_at": "2026-12-15T21:47:07.9550159Z",
+  "catalog_revision": 414,
   "last_run": {
-    "at": "2026-12-14T17:33:46.8869805Z",
-    "seconds": 6,
-    "checked": 12,
+    "at": "2026-12-15T21:47:07.9550159Z",
+    "seconds": 5,
+    "checked": 4,
     "downloads": 2,
-    "downloaded_mb": 122,
+    "downloaded_mb": 190,
     "pinned": 0,
-    "skipped": 12,
+    "skipped": 4,
     "transient": 0,
     "deferred": 0,
     "skip_reasons": {
-      "neutral version but installer differs by arch …; split versions per arch to pin": 8,
-      "authenticode NotSigned": 1,
-      "winget manifest missing": 1,
-      "installer type … not supported by pinned route": 1,
-      "download larger than … MB": 1
+      "authenticode NotSigned": 2,
+      "neutral version but installer differs by arch …; split versions per arch to pin": 1,
+      "installer type … not supported by pinned route": 1
     }
   },
   "entries": [
@@ -4359,7 +4357,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-08T03:35:21.0521266Z",
+      "checked_at": "2026-12-15T21:47:07.9550159Z",
       "silent_check": "ok"
     },
     {
@@ -4921,7 +4919,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-08T03:35:21.0521266Z",
+      "checked_at": "2026-12-15T21:47:07.9550159Z",
       "silent_check": "ok"
     },
     {
@@ -5107,7 +5105,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-08T03:35:21.0521266Z",
+      "checked_at": "2026-12-15T21:47:07.9550159Z",
       "silent_check": "ok"
     },
     {
@@ -5953,24 +5951,6 @@
         "dl.google.com"
       ],
       "checked_at": "2026-11-10T14:32:28.4341544Z",
-      "silent_check": "ok"
-    },
-    {
-      "key": "google.chrome|158.0.8127.108|neutral",
-      "status": "skipped",
-      "reason": "neutral version but installer differs by arch (arm64,x64,x86); split versions per arch to pin",
-      "id": "Google.Chrome",
-      "version": "158.0.8127.108",
-      "arch": "neutral",
-      "installer_type": "",
-      "installer_arch": "",
-      "url": "",
-      "sha256": "",
-      "size": 0,
-      "signer_subject": "",
-      "signer_thumbprint": "",
-      "allowed_hosts": [],
-      "checked_at": "2026-12-09T14:58:40.9448584Z",
       "silent_check": "ok"
     },
     {
@@ -19324,7 +19304,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-08T03:35:21.0521266Z",
+      "checked_at": "2026-12-15T21:47:07.9550159Z",
       "silent_check": "ok"
     },
     {

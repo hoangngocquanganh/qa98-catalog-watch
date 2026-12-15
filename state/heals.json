@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-14T17:33:53.8274307Z",
+  "updated_at": "2026-12-15T21:47:13.2254082Z",
   "last_run": {
-    "at": "2026-12-14T17:33:53.8274307Z",
-    "seconds": 29,
-    "failing": 35,
-    "healed": 17,
+    "at": "2026-12-15T21:47:13.2254082Z",
+    "seconds": 23,
+    "failing": 34,
+    "healed": 16,
     "blocked": 18,
-    "downloads": 27,
-    "downloaded_mb": 1611,
+    "downloads": 15,
+    "downloaded_mb": 1199,
     "harvested": 0,
-    "anchors": 469
+    "anchors": 468
   },
   "heals": [
     {
@@ -170,27 +170,7 @@
       "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Google LLC, O=Google LLC, L=Mountain View, S=California, C=US, SERIALNUMBER=3582691, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US\"; cùng chứng chỉ với bản tham chiếu 161.0.8198.0 (winget, thumbprint trùng); 213.5 MB (tham chiếu 209.9 MB)",
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Google/Chrome/Dev/160.0.8171.0/Google.Chrome.Dev.installer.yaml",
       "candidate_version": "161.0.8212.0",
-      "checked_at": "2026-12-13T16:06:52.1277355Z"
-    },
-    {
-      "vkey": "w:google.chrome|158.0.8127.108",
-      "slug": "chrome",
-      "winget_id": "Google.Chrome",
-      "version": "158.0.8127.108",
-      "kind": "winget_newer",
-      "url": "https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise.msi",
-      "sha256": "565694d66868c0a0aeda4b34fb6aba783d820f8b33ad46999324a715ddbff9bd",
-      "size": 160034816,
-      "signer_subject": "CN=Google LLC, O=Google LLC, L=Mountain View, S=California, C=US, SERIALNUMBER=3582691, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
-      "signer_thumbprint": "607A3EDAA64933E94422FC8F0C80388E0590986C",
-      "final_host": "dl.google.com",
-      "hosts": [
-        "dl.google.com"
-      ],
-      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Google LLC, O=Google LLC, L=Mountain View, S=California, C=US, SERIALNUMBER=3582691, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US\"; cùng chứng chỉ với bản tham chiếu 157.0.8103.51 (harvest, thumbprint trùng); 152.6 MB (tham chiếu 164.0 MB)",
-      "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Google/Chrome/158.0.8127.108/Google.Chrome.installer.yaml",
-      "candidate_version": "159.0.8154.59",
-      "checked_at": "2026-12-14T17:33:53.8274307Z"
+      "checked_at": "2026-12-15T21:47:13.2254082Z"
     },
     {
       "vkey": "w:google.cloudsdk|594.0.1",
@@ -209,8 +189,8 @@
       ],
       "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; SHA-256 trùng tệp đã duyệt (cùng tệp, chỉ đổi link)",
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Google/CloudSDK/594.0.1/Google.CloudSDK.installer.yaml",
-      "candidate_version": "595.0.0",
-      "checked_at": "2026-12-13T16:06:52.1277355Z"
+      "candidate_version": "596.0.0",
+      "checked_at": "2026-12-15T21:47:13.2254082Z"
     },
     {
       "vkey": "w:kde.kate|26.11.80",
@@ -278,19 +258,19 @@
       "winget_id": "Microsoft.PowerBI",
       "version": "2.160.1151.0",
       "kind": "winget_newer",
-      "url": "https://download.microsoft.com/download/8/8/0/880BCA75-79DD-466A-927D-1ABF1F5454B0/PBIDesktopSetup-2026-11_x64.exe",
-      "sha256": "4d1086913bf1ba515d0208b4694f643e86bb2dbbe2765ecf4b5a189fc4ad1871",
-      "size": 720272112,
+      "url": "https://download.microsoft.com/download/8/8/0/880BCA75-79DD-466A-927D-1ABF1F5454B0/PBIDesktopSetup-2026-12_x64.exe",
+      "sha256": "bead7c4e7a3228b919be43c30100dd9d6c58c20ad3518a268d4cfacb4cc2a09c",
+      "size": 653453112,
       "signer_subject": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
       "signer_thumbprint": "AB172913A2960A224809EE8A0C371CD47A079B72",
       "final_host": "download.microsoft.com",
       "hosts": [
         "download.microsoft.com"
       ],
-      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US\"; cùng người ký với bản tham chiếu 2.160.1151.0 (pin), chứng chỉ đã gia hạn; 686.9 MB (tham chiếu 686.9 MB)",
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US\"; cùng người ký với bản tham chiếu 2.160.1151.0 (pin), chứng chỉ đã gia hạn; 623.2 MB (tham chiếu 686.9 MB)",
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/PowerBI/2.160.1151.0/Microsoft.PowerBI.installer.yaml",
-      "candidate_version": "2.160.1233.0",
-      "checked_at": "2026-12-13T16:06:52.1277355Z"
+      "candidate_version": "2.161.732.0",
+      "checked_at": "2026-12-15T21:47:13.2254082Z"
     },
     {
       "vkey": "w:perplexity.comet|157.0.8103.368",
@@ -2504,16 +2484,6 @@
       "thumbprint": "3BB0E4A0B8370BF703050CB4719D5BB2CACAC60E",
       "source": "pin",
       "at": "2026-11-10T14:32:28.4341544Z"
-    },
-    {
-      "id": "w:google.chrome",
-      "version": "157.0.8103.51",
-      "sha256": "095a5a77926f40a81ab4d27b7072be27db2a15d4566759f585abf71c57a0e3aa",
-      "size": 171978752,
-      "subject": "CN=Google LLC, O=Google LLC, L=Mountain View, S=California, C=US, SERIALNUMBER=3582691, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
-      "thumbprint": "607A3EDAA64933E94422FC8F0C80388E0590986C",
-      "source": "harvest",
-      "at": "2026-11-10T14:22:58.7160037Z"
     },
     {
       "id": "w:google.chrome.dev",
