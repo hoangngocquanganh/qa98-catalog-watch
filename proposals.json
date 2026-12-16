@@ -2,7 +2,7 @@
   "schema": 1,
   "untrusted": true,
   "baseRevision": 414,
-  "generated_at": "2026-12-16T03:14:59.8027886Z",
+  "generated_at": "2026-12-16T14:37:20.8627217Z",
   "items": [
     {
       "key": "w:anydesk.anydesk|9.8.4",
@@ -409,25 +409,6 @@
       "candidate_url": "",
       "candidate_sha256": "",
       "evidence": "approved version missing from winget-pkgs, no newer version"
-    },
-    {
-      "key": "w:microsoft.vcredist.2015+.arm64|14.52.37029.0",
-      "winget_id": "Microsoft.VCRedist.2015+.arm64",
-      "slug": "microsoft-vcredist-2015-arm64",
-      "version": "14.52.37029.0",
-      "arch": "arm64",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/VCRedist/2015+/arm64/14.52.37029.0/Microsoft.VCRedist.2015+.arm64.installer.yaml",
-        "https://download.visualstudio.microsoft.com/download/pr/78d061c5-9ef3-42ab-98ed-3309d1095dc4/3C81BCF5B06156858362400D7066F65ECE38E8ACCB5E687FC65BEF5735F31FFC/VC_redist.arm64.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
     },
     {
       "key": "w:nikse.subtitleedit|5.4.0",
@@ -1029,18 +1010,18 @@
       "evidence": ""
     },
     {
-      "key": "w:projectjupyter.jupyterlab|4.6.3-1",
-      "winget_id": "ProjectJupyter.JupyterLab",
-      "slug": "projectjupyter-jupyterlab",
-      "version": "4.6.3-1",
+      "key": "w:rime.weasel|0.17.4",
+      "winget_id": "Rime.Weasel",
+      "slug": "rime-weasel",
+      "version": "0.17.4",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/ProjectJupyter/JupyterLab/4.6.3-1/ProjectJupyter.JupyterLab.installer.yaml",
-        "https://github.com/jupyterlab/jupyterlab-desktop/releases/download/v4.6.3-1/JupyterLab-Setup-Windows-x64.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/Rime/Weasel/0.17.4/Rime.Weasel.installer.yaml",
+        "https://github.com/rime/weasel/releases/download/0.17.4/weasel-0.17.4.0-installer.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1048,18 +1029,18 @@
       "evidence": ""
     },
     {
-      "key": "w:projectlibre.projectlibre|1.9.8",
-      "winget_id": "ProjectLibre.ProjectLibre",
-      "slug": "projectlibre-projectlibre",
-      "version": "1.9.8",
+      "key": "w:riotgames.leagueoflegends.na|143.0.0.2321459",
+      "winget_id": "RiotGames.LeagueOfLegends.NA",
+      "slug": "riotgames-leagueoflegends-na",
+      "version": "143.0.0.2321459",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/ProjectLibre/ProjectLibre/1.9.8/ProjectLibre.ProjectLibre.installer.yaml",
-        "https://sourceforge.net/projects/projectlibre/files/ProjectLibre/1.9.8/ProjectLibre-1.9.8.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RiotGames/LeagueOfLegends/NA/143.0.0.2321459/RiotGames.LeagueOfLegends.NA.installer.yaml",
+        "https://lol.secure.dyn.riotcdn.net/channels/public/x/installer/current/live.na.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1067,18 +1048,18 @@
       "evidence": ""
     },
     {
-      "key": "w:proton.protonauthenticator|1.1.6",
-      "winget_id": "Proton.ProtonAuthenticator",
-      "slug": "proton-protonauthenticator",
-      "version": "1.1.6",
+      "key": "w:riotgames.valorant.ap|143.0.0.2321459",
+      "winget_id": "RiotGames.Valorant.AP",
+      "slug": "riotgames-valorant-ap",
+      "version": "143.0.0.2321459",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/Proton/ProtonAuthenticator/1.1.6/Proton.ProtonAuthenticator.installer.yaml",
-        "https://proton.me/download/authenticator/windows/ProtonAuthenticator_1.1.6_x64_en-US.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RiotGames/Valorant/AP/143.0.0.2321459/RiotGames.Valorant.AP.installer.yaml",
+        "https://valorant.secure.dyn.riotcdn.net/channels/public/x/installer/current/live.live.ap.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1086,19 +1067,19 @@
       "evidence": ""
     },
     {
-      "key": "w:proton.protondrive|3.1.0",
-      "winget_id": "Proton.ProtonDrive",
-      "slug": "proton-protondrive",
-      "version": "3.1.0",
+      "key": "w:rizonesoft.notepad3|7.26.602.1",
+      "winget_id": "Rizonesoft.Notepad3",
+      "slug": "rizonesoft-notepad3",
+      "version": "7.26.602.1",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/Proton/ProtonDrive/3.1.0/Proton.ProtonDrive.installer.yaml",
-        "https://proton.me/download/drive/windows/3.1.0/x64/Proton%20Drive%20Setup%203.1.0.exe",
-        "https://proton.me/download/drive/windows/3.1.0/arm64/Proton%20Drive%20Setup%203.1.0.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/Rizonesoft/Notepad3/7.26.602.1/Rizonesoft.Notepad3.installer.yaml",
+        "https://github.com/rizonesoft/Notepad3/releases/download/RELEASE_7.26.602.1/Notepad3_7.26.602.1_x86_Setup.exe",
+        "https://github.com/rizonesoft/Notepad3/releases/download/RELEASE_7.26.602.1/Notepad3_7.26.602.1_x64_Setup.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1106,18 +1087,20 @@
       "evidence": ""
     },
     {
-      "key": "w:proton.protonmail|1.16.1",
-      "winget_id": "Proton.ProtonMail",
-      "slug": "proton-protonmail",
-      "version": "1.16.1",
+      "key": "w:rocketchat.rocketchat|4.19.3",
+      "winget_id": "RocketChat.RocketChat",
+      "slug": "rocketchat-rocketchat",
+      "version": "4.19.3",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/Proton/ProtonMail/1.16.1/Proton.ProtonMail.installer.yaml",
-        "https://proton.me/download/mail/windows/1.16.1/ProtonMail-desktop.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RocketChat/RocketChat/4.19.3/RocketChat.RocketChat.installer.yaml",
+        "https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.19.3/rocketchat-4.19.3-win-ia32.exe",
+        "https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.19.3/rocketchat-4.19.3-win-x64.exe",
+        "https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.19.3/rocketchat-4.19.3-win-arm64.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1125,18 +1108,18 @@
       "evidence": ""
     },
     {
-      "key": "w:proton.protonpass|1.45.0",
-      "winget_id": "Proton.ProtonPass",
-      "slug": "proton-protonpass",
-      "version": "1.45.0",
+      "key": "w:rocksdanister.livelywallpaper|2.2.1.0",
+      "winget_id": "rocksdanister.LivelyWallpaper",
+      "slug": "rocksdanister-livelywallpaper",
+      "version": "2.2.1.0",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/Proton/ProtonPass/1.45.0/Proton.ProtonPass.installer.yaml",
-        "https://proton.me/download/pass/windows/ProtonPass_1.45.0.msix"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/rocksdanister/LivelyWallpaper/2.2.1.0/rocksdanister.LivelyWallpaper.installer.yaml",
+        "https://github.com/rocksdanister/lively/releases/download/v2.2.1.0/lively_setup_x86_full_v2210.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1144,19 +1127,138 @@
       "evidence": ""
     },
     {
-      "key": "w:proton.protonvpn|5.1.10",
-      "winget_id": "Proton.ProtonVPN",
-      "slug": "proton-protonvpn",
-      "version": "5.1.10",
+      "key": "w:rockstargames.launcher|1.0.110.3150",
+      "winget_id": "RockstarGames.Launcher",
+      "slug": "rockstargames-launcher",
+      "version": "1.0.110.3150",
+      "arch": "neutral",
+      "kind": "new_artifact",
+      "outcome": "Broken",
+      "reason": "winget manifest missing",
+      "note": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RockstarGames/Launcher/1.0.110.3150/RockstarGames.Launcher.installer.yaml",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RockstarGames/Launcher/1.0.110.3150/RockstarGames.Launcher.installer.yaml"
+      ],
+      "candidate_version": "1.0.111.3202",
+      "candidate_url": "https://gamedownloads.rockstargames.com/public/installer/Rockstar-Games-Launcher.exe",
+      "candidate_sha256": "4d032c062ed5374ac203a490ee17e3c60d90a29e67493dfde15499aa3998453f",
+      "evidence": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RockstarGames/Launcher/1.0.111.3202/RockstarGames.Launcher.installer.yaml manifests/r/RockstarGames/Launcher/1.0.111.3202@b104b5dc6c53e1b38f02f7860c91c76f8a515990 approved version missing from winget-pkgs; newer manifest found (needs review, not downloaded)"
+    },
+    {
+      "key": "w:rproject.rtools|4.5.6768",
+      "winget_id": "RProject.Rtools",
+      "slug": "rproject-rtools",
+      "version": "4.5.6768",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RProject/Rtools/4.5.6768/RProject.Rtools.installer.yaml",
+        "https://cloud.r-project.org/bin/windows/Rtools/rtools45/files/rtools45-6768-6492.exe",
+        "https://cloud.r-project.org/bin/windows/Rtools/rtools45/files/rtools45-aarch64-6768-6492.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:rproject.r|4.6.2",
+      "winget_id": "RProject.R",
+      "slug": "rproject-r",
+      "version": "4.6.2",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RProject/R/4.6.2/RProject.R.installer.yaml",
+        "https://cloud.r-project.org/bin/windows/base/old/4.6.2/R-4.6.2-win.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:rubyinstallerteam.ruby.3.3|3.3.14-1",
+      "winget_id": "RubyInstallerTeam.Ruby.3.3",
+      "slug": "rubyinstallerteam-ruby-3-3",
+      "version": "3.3.14-1",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RubyInstallerTeam/Ruby/3/3/3.3.14-1/RubyInstallerTeam.Ruby.3.3.installer.yaml",
+        "https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-3.3.14-1/rubyinstaller-3.3.14-1-x86.exe",
+        "https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-3.3.14-1/rubyinstaller-3.3.14-1-x64.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:rubyinstallerteam.ruby.3.4|3.4.13-1",
+      "winget_id": "RubyInstallerTeam.Ruby.3.4",
+      "slug": "rubyinstallerteam-ruby-3-4",
+      "version": "3.4.13-1",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RubyInstallerTeam/Ruby/3/4/3.4.13-1/RubyInstallerTeam.Ruby.3.4.installer.yaml",
+        "https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-3.4.13-1/rubyinstaller-3.4.13-1-x86.exe",
+        "https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-3.4.13-1/rubyinstaller-3.4.13-1-x64.exe",
+        "https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-3.4.13-1/rubyinstaller-3.4.13-1-arm.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:rubyinstallerteam.rubywithdevkit.3.3|3.3.13-1",
+      "winget_id": "RubyInstallerTeam.RubyWithDevKit.3.3",
+      "slug": "rubyinstallerteam-rubywithdevkit-3-3",
+      "version": "3.3.13-1",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RubyInstallerTeam/RubyWithDevKit/3/3/3.3.13-1/RubyInstallerTeam.RubyWithDevKit.3.3.installer.yaml",
+        "https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-3.3.13-1/rubyinstaller-devkit-3.3.13-1-x86.exe",
+        "https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-3.3.13-1/rubyinstaller-devkit-3.3.13-1-x64.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:rufus.rufus|4.16",
+      "winget_id": "Rufus.Rufus",
+      "slug": "rufus",
+      "version": "4.16",
       "arch": "neutral,x64",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/Proton/ProtonVPN/5.1.10/Proton.ProtonVPN.installer.yaml",
-        "https://vpn.protondownload.com/download/ProtonVPN_v5.1.10_x64.exe",
-        "https://vpn.protondownload.com/download/ProtonVPN_v5.1.10_arm64.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/Rufus/Rufus/4.16/Rufus.Rufus.installer.yaml",
+        "https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16_x86.exe",
+        "https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16.exe",
+        "https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16_arm64.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1164,18 +1266,38 @@
       "evidence": ""
     },
     {
-      "key": "w:proxyman.proxyman|26.3.0",
-      "winget_id": "Proxyman.Proxyman",
-      "slug": "proxyman-proxyman",
-      "version": "26.3.0",
+      "key": "w:rustdesk.rustdesk|1.5.1",
+      "winget_id": "RustDesk.RustDesk",
+      "slug": "rustdesk",
+      "version": "1.5.1",
+      "arch": "x64,arm64",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://github.com/rustdesk/rustdesk/releases/download/1.5.1/rustdesk-1.5.1-x86_64.msi",
+        "https://github.com/rustdesk/rustdesk/releases/download/1.5.1/rustdesk-1.5.1-aarch64.msi"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:rustlang.rust.msvc|1.100.1",
+      "winget_id": "Rustlang.Rust.MSVC",
+      "slug": "rustlang-rust-msvc",
+      "version": "1.100.1",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/Proxyman/Proxyman/26.3.0/Proxyman.Proxyman.installer.yaml",
-        "https://assets.proxyman.com/windows/26.3.0/build/Proxyman%20Setup%2026.3.0.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/Rustlang/Rust/MSVC/1.100.1/Rustlang.Rust.MSVC.installer.yaml",
+        "https://static.rust-lang.org/dist/rust-1.100.1-x86_64-pc-windows-msvc.msi",
+        "https://static.rust-lang.org/dist/rust-1.100.1-aarch64-pc-windows-msvc.msi"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1183,18 +1305,20 @@
       "evidence": ""
     },
     {
-      "key": "w:prusa3d.prusaslicer|2.9.7",
-      "winget_id": "Prusa3D.PrusaSlicer",
-      "slug": "prusa3d-prusaslicer",
-      "version": "2.9.7",
+      "key": "w:rustlang.rustup|1.29.3",
+      "winget_id": "Rustlang.Rustup",
+      "slug": "rustlang-rustup",
+      "version": "1.29.3",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/Prusa3D/PrusaSlicer/2.9.7/Prusa3D.PrusaSlicer.installer.yaml",
-        "https://github.com/prusa3d/PrusaSlicer/releases/download/version_2.9.7/PrusaSlicer-2.9.7-setup.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/Rustlang/Rustup/1.29.3/Rustlang.Rustup.installer.yaml",
+        "https://static.rust-lang.org/rustup/archive/1.29.3/i686-pc-windows-msvc/rustup-init.exe",
+        "https://static.rust-lang.org/rustup/archive/1.29.3/x86_64-pc-windows-msvc/rustup-init.exe",
+        "https://static.rust-lang.org/rustup/archive/1.29.3/aarch64-pc-windows-msvc/rustup-init.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1202,18 +1326,19 @@
       "evidence": ""
     },
     {
-      "key": "w:pulsar-edit.pulsar|1.133.1",
-      "winget_id": "Pulsar-Edit.Pulsar",
-      "slug": "pulsar-edit-pulsar",
-      "version": "1.133.1",
+      "key": "w:saerasoft.caesiumimagecompressor|2.8.5",
+      "winget_id": "SaeraSoft.CaesiumImageCompressor",
+      "slug": "saerasoft-caesiumimagecompressor",
+      "version": "2.8.5",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/Pulsar-Edit/Pulsar/1.133.1/Pulsar-Edit.Pulsar.installer.yaml",
-        "https://github.com/pulsar-edit/pulsar/releases/download/v1.133.1/Windows.Pulsar.Setup.1.133.1.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/SaeraSoft/CaesiumImageCompressor/2.8.5/SaeraSoft.CaesiumImageCompressor.installer.yaml",
+        "https://github.com/Lymphatus/caesium-image-compressor/releases/download/v2.8.5/caesium-image-compressor-2.8.5-win-setup.exe",
+        "https://github.com/Lymphatus/caesium-image-compressor/releases/download/v2.8.5/caesium-image-compressor-2.8.5-win-portable.zip"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1221,19 +1346,18 @@
       "evidence": ""
     },
     {
-      "key": "w:pulumi.pulumi|3.279.0",
-      "winget_id": "Pulumi.Pulumi",
-      "slug": "pulumi-pulumi",
-      "version": "3.279.0",
+      "key": "w:safernetworking.spybotantibeacon|3.9",
+      "winget_id": "SaferNetworking.SpybotAntiBeacon",
+      "slug": "safernetworking-spybotantibeacon",
+      "version": "3.9",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/Pulumi/Pulumi/3.279.0/Pulumi.Pulumi.installer.yaml",
-        "https://github.com/pulumi/pulumi-winget/releases/download/v3.279.0/pulumi-3.279.0-windows-x64.msi",
-        "https://github.com/pulumi/pulumi-winget/releases/download/v3.279.0/pulumi-3.279.0-windows-arm64.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/SaferNetworking/SpybotAntiBeacon/3.9/SaferNetworking.SpybotAntiBeacon.installer.yaml",
+        "https://download.spybot.info/AntiBeacon/SpybotAntiBeacon-3.9-setup.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1241,23 +1365,18 @@
       "evidence": ""
     },
     {
-      "key": "w:putty.putty|0.85",
-      "winget_id": "PuTTY.PuTTY",
-      "slug": "putty",
-      "version": "0.85",
-      "arch": "x64,arm64,x86",
+      "key": "w:safing.portmaster|2.2.9",
+      "winget_id": "Safing.Portmaster",
+      "slug": "safing-portmaster",
+      "version": "2.2.9",
+      "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://the.earth.li/~sgtatham/putty/latest/w64/putty-64bit-0.85-installer.msi",
-        "https://the.earth.li/~sgtatham/putty/0.85/w64/putty-64bit-0.85-installer.msi",
-        "https://dl.hoangngocquanganh.com/putty/0.85.0.0/putty-64bit-0.85-installer.msi",
-        "https://the.earth.li/~sgtatham/putty/latest/wa64/putty-arm64-0.85-installer.msi",
-        "https://the.earth.li/~sgtatham/putty/0.85/wa64/putty-arm64-0.85-installer.msi",
-        "https://the.earth.li/~sgtatham/putty/latest/w32/putty-0.85-installer.msi",
-        "https://the.earth.li/~sgtatham/putty/0.85/w32/putty-0.85-installer.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/Safing/Portmaster/2.2.9/Safing.Portmaster.installer.yaml",
+        "https://updates.safing.io/latest/windows_amd64/packages/Portmaster_2.2.9_x64-setup.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1265,23 +1384,76 @@
       "evidence": ""
     },
     {
-      "key": "w:putty.putty|0.85.0.0",
-      "winget_id": "PuTTY.PuTTY",
-      "slug": "putty",
-      "version": "0.85.0.0",
+      "key": "w:samsung.dex|2.4.1.22",
+      "winget_id": "Samsung.DeX",
+      "slug": "samsung-dex",
+      "version": "2.4.1.22",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/Samsung/DeX/2.4.1.22/Samsung.DeX.installer.yaml",
+        "https://downloadcenter.samsung.com/content/SW/202310/20231026121542224/SamsungDeXSetupWin.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:samsung.smartswitch|4.3.24062.1",
+      "winget_id": "Samsung.SmartSwitch",
+      "slug": "samsung-smartswitch",
+      "version": "4.3.24062.1",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/Samsung/SmartSwitch/4.3.24062.1/Samsung.SmartSwitch.installer.yaml",
+        "https://downloadcenter.samsung.com/content/SW/202406/20240626140001115/Smart.Switch.PC_Setup.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:sandboxie.classic|5.74.1",
+      "winget_id": "Sandboxie.Classic",
+      "slug": "sandboxie-classic",
+      "version": "5.74.1",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/Sandboxie/Classic/5.74.1/Sandboxie.Classic.installer.yaml",
+        "https://github.com/sandboxie-plus/Sandboxie/releases/download/v1.19.1/Sandboxie-Classic-x64-v5.74.1.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:sandboxie.plus|1.19.1",
+      "winget_id": "Sandboxie.Plus",
+      "slug": "sandboxie-plus",
+      "version": "1.19.1",
       "arch": "neutral,x64",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/PuTTY/PuTTY/0.85.0.0/PuTTY.PuTTY.installer.yaml",
-        "https://the.earth.li/~sgtatham/putty/0.85/w32/putty-0.85-installer.msi",
-        "https://the.earth.li/~sgtatham/putty/0.85/w64/putty-64bit-0.85-installer.msi",
-        "https://the.earth.li/~sgtatham/putty/0.85/wa64/putty-arm64-0.85-installer.msi",
-        "https://the.earth.li/~sgtatham/putty/0.85/w32/putty.zip",
-        "https://the.earth.li/~sgtatham/putty/0.85/w64/putty.zip",
-        "https://the.earth.li/~sgtatham/putty/0.85/wa64/putty.zip"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/Sandboxie/Plus/1.19.1/Sandboxie.Plus.installer.yaml",
+        "https://github.com/sandboxie-plus/Sandboxie/releases/download/v1.19.1/Sandboxie-Plus-x64-v1.19.1.exe",
+        "https://github.com/sandboxie-plus/Sandboxie/releases/download/v1.19.1/Sandboxie-Plus-ARM64-v1.19.1.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1289,18 +1461,18 @@
       "evidence": ""
     },
     {
-      "key": "w:python.launcher|3.15.2",
-      "winget_id": "Python.Launcher",
-      "slug": "python-launcher",
-      "version": "3.15.2",
+      "key": "w:schniz.fnm|1.39.0",
+      "winget_id": "Schniz.fnm",
+      "slug": "schniz-fnm",
+      "version": "1.39.0",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/Python/Launcher/3.15.2/Python.Launcher.installer.yaml",
-        "https://www.python.org/ftp/python/3.15.2/win32/launcher.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/Schniz/fnm/1.39.0/Schniz.fnm.installer.yaml",
+        "https://github.com/Schniz/fnm/releases/download/v1.39.0/fnm-windows.zip"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1308,126 +1480,20 @@
       "evidence": ""
     },
     {
-      "key": "w:python.python.3.10|3.10.11",
-      "winget_id": "Python.Python.3.10",
-      "slug": "python-python-3-10",
-      "version": "3.10.11",
-      "arch": "neutral,x64",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/Python/Python/3/10/3.10.11/Python.Python.3.10.installer.yaml",
-        "https://www.python.org/ftp/python/3.10.11/python-3.10.11.exe",
-        "https://www.python.org/ftp/python/3.10.11/python-3.10.11-amd64.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:python.python.3.11|3.11.9",
-      "winget_id": "Python.Python.3.11",
-      "slug": "python-python-3-11",
-      "version": "3.11.9",
-      "arch": "neutral,x64",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/Python/Python/3/11/3.11.9/Python.Python.3.11.installer.yaml",
-        "https://www.python.org/ftp/python/3.11.9/python-3.11.9.exe",
-        "https://www.python.org/ftp/python/3.11.9/python-3.11.9-amd64.exe",
-        "https://www.python.org/ftp/python/3.11.9/python-3.11.9-arm64.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:python.python.3.12|3.12.10",
-      "winget_id": "Python.Python.3.12",
-      "slug": "python-python-3-12",
-      "version": "3.12.10",
-      "arch": "neutral,x64",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/Python/Python/3/12/3.12.10/Python.Python.3.12.installer.yaml",
-        "https://www.python.org/ftp/python/3.12.10/python-3.12.10.exe",
-        "https://www.python.org/ftp/python/3.12.10/python-3.12.10-amd64.exe",
-        "https://www.python.org/ftp/python/3.12.10/python-3.12.10-arm64.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:python.python.3.13|3.13.17",
-      "winget_id": "Python.Python.3.13",
-      "slug": "python-python-3-13",
-      "version": "3.13.17",
-      "arch": "neutral,x64",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/Python/Python/3/13/3.13.17/Python.Python.3.13.installer.yaml",
-        "https://www.python.org/ftp/python/3.13.17/python-3.13.17.exe",
-        "https://www.python.org/ftp/python/3.13.17/python-3.13.17-amd64.exe",
-        "https://www.python.org/ftp/python/3.13.17/python-3.13.17-arm64.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:python.python.3.14|3.14.10",
-      "winget_id": "Python.Python.3.14",
-      "slug": "python-python-3-14",
-      "version": "3.14.10",
-      "arch": "neutral,x64",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/Python/Python/3/14/3.14.10/Python.Python.3.14.installer.yaml",
-        "https://www.python.org/ftp/python/3.14.10/python-3.14.10.exe",
-        "https://www.python.org/ftp/python/3.14.10/python-3.14.10-amd64.exe",
-        "https://www.python.org/ftp/python/3.14.10/python-3.14.10-arm64.exe",
-        "https://www.python.org/ftp/python/3.14.10/python-3.14.10-win32.zip",
-        "https://www.python.org/ftp/python/3.14.10/python-3.14.10-amd64.zip",
-        "https://www.python.org/ftp/python/3.14.10/python-3.14.10-arm64.zip"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:python.python.3.9|3.9.13",
-      "winget_id": "Python.Python.3.9",
-      "slug": "python-python-3-9",
-      "version": "3.9.13",
+      "key": "w:schollz.croc|11.6.0",
+      "winget_id": "schollz.croc",
+      "slug": "schollz-croc",
+      "version": "11.6.0",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/Python/Python/3/9/3.9.13/Python.Python.3.9.installer.yaml",
-        "https://www.python.org/ftp/python/3.9.13/python-3.9.13.exe",
-        "https://www.python.org/ftp/python/3.9.13/python-3.9.13-amd64.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/schollz/croc/11.6.0/schollz.croc.installer.yaml",
+        "https://github.com/schollz/croc/releases/download/v11.6.0/croc_v11.6.0_Windows-32bit.zip",
+        "https://github.com/schollz/croc/releases/download/v11.6.0/croc_v11.6.0_Windows-64bit.zip",
+        "https://github.com/schollz/croc/releases/download/v11.6.0/croc_v11.6.0_Windows-ARM64.zip"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1435,18 +1501,18 @@
       "evidence": ""
     },
     {
-      "key": "w:qarmin.czkawka.gui|12.0.2",
-      "winget_id": "qarmin.czkawka.gui",
-      "slug": "qarmin-czkawka-gui",
-      "version": "12.0.2",
+      "key": "w:scilab.scilab|2027.0.0",
+      "winget_id": "Scilab.Scilab",
+      "slug": "scilab-scilab",
+      "version": "2027.0.0",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://github.com/qarmin/czkawka/releases/download/12.0.2/windows_czkawka_gui_gtk_412.zip",
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/q/qarmin/czkawka/gui/12.0.2/qarmin.czkawka.gui.installer.yaml"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/Scilab/Scilab/2027.0.0/Scilab.Scilab.installer.yaml",
+        "https://www.scilab.org/download/2027.0.0/scilab-2027.0.0.bin.x64.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1454,9 +1520,98 @@
       "evidence": ""
     },
     {
-      "key": "w:qbittorrent.qbittorrent|5.3.1",
-      "winget_id": "qBittorrent.qBittorrent",
-      "slug": "qbittorrent",
+      "key": "w:scootersoftware.beyondcompare.5|5.2.8.33052",
+      "winget_id": "ScooterSoftware.BeyondCompare.5",
+      "slug": "scootersoftware-beyondcompare-5",
+      "version": "5.2.8.33052",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/ScooterSoftware/BeyondCompare/5/5.2.8.33052/ScooterSoftware.BeyondCompare.5.installer.yaml",
+        "https://www.scootersoftware.com/files/BCompare-5.2.8.33052.exe",
+        "https://www.scootersoftware.com/files/BCompare-de-5.2.8.33052.exe",
+        "https://www.scootersoftware.com/files/BCompare-fr-5.2.8.33052.exe",
+        "https://www.scootersoftware.com/files/BCompare-jp-5.2.8.33052.exe",
+        "https://www.scootersoftware.com/files/BCompare-zh-5.2.8.33052.exe",
+        "https://www.scootersoftware.com/files/BCompare-cs-5.2.8.33052.exe",
+        "https://www.scootersoftware.com/files/BCompare-es-5.2.8.33052.exe",
+        "https://www.scootersoftware.com/files/BCompare-ga-5.2.8.33052.exe",
+        "https://www.scootersoftware.com/files/BCompare-id-5.2.8.33052.exe",
+        "https://www.scootersoftware.com/files/BCompare-it-5.2.8.33052.exe",
+        "https://www.scootersoftware.com/files/BCompare-kr-5.2.8.33052.exe",
+        "https://www.scootersoftware.com/files/BCompare-nl-5.2.8.33052.exe",
+        "https://www.scootersoftware.com/files/BCompare-cn-5.2.8.33052.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:scribus.scribus|1.6.6",
+      "winget_id": "Scribus.Scribus",
+      "slug": "scribus-scribus",
+      "version": "1.6.6",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/Scribus/Scribus/1.6.6/Scribus.Scribus.installer.yaml",
+        "https://sourceforge.net/projects/scribus/files/scribus/1.6.6/scribus-1.6.6-windows.exe/download",
+        "https://sourceforge.net/projects/scribus/files/scribus/1.6.6/scribus-1.6.6-windows-x64.exe/download"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:scummvm.scummvm|2026.4.0",
+      "winget_id": "ScummVM.ScummVM",
+      "slug": "scummvm-scummvm",
+      "version": "2026.4.0",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/ScummVM/ScummVM/2026.4.0/ScummVM.ScummVM.installer.yaml",
+        "https://downloads.scummvm.org/frs/scummvm/2026.4.0/scummvm-2026.4.0-win32.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:seafile.seafile|9.0.22",
+      "winget_id": "Seafile.Seafile",
+      "slug": "seafile-seafile",
+      "version": "9.0.22",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/Seafile/Seafile/9.0.22/Seafile.Seafile.installer.yaml",
+        "https://sos-ch-dk-2.exo.io/seafile-downloads/seafile-9.0.22-en.msi"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:seagate.seatools|5.3.1",
+      "winget_id": "Seagate.SeaTools",
+      "slug": "seagate-seatools",
       "version": "5.3.1",
       "arch": "neutral",
       "kind": "healthy",
@@ -1464,8 +1619,8 @@
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/q/qBittorrent/qBittorrent/5.3.1/qBittorrent.qBittorrent.installer.yaml",
-        "https://sourceforge.net/projects/qbittorrent/files/qbittorrent-win32/qbittorrent-5.3.1/qbittorrent_5.3.1_x64_setup.exe/download"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/Seagate/SeaTools/5.3.1/Seagate.SeaTools.installer.yaml",
+        "https://www.seagate.com/content/dam/seagate/migrated-assets/www-content/support-content/downloads/seatools/_shared/downloads/SeaToolsWindowsInstaller.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1473,18 +1628,19 @@
       "evidence": ""
     },
     {
-      "key": "w:ql-win.quicklook|4.6.0",
-      "winget_id": "QL-Win.QuickLook",
-      "slug": "ql-win-quicklook",
-      "version": "4.6.0",
+      "key": "w:sergeyserkov.tagscanner|6.1.20",
+      "winget_id": "SergeySerkov.TagScanner",
+      "slug": "sergeyserkov-tagscanner",
+      "version": "6.1.20",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/q/QL-Win/QuickLook/4.6.0/QL-Win.QuickLook.installer.yaml",
-        "https://github.com/QL-Win/QuickLook/releases/download/4.6.0/QuickLook-4.6.0.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/SergeySerkov/TagScanner/6.1.20/SergeySerkov.TagScanner.installer.yaml",
+        "https://www.xdlab.ru/files/tagscan-6.1.20-setup.exe",
+        "https://www.xdlab.ru/files/tagscan-6.1.20_x64-setup.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1492,19 +1648,18 @@
       "evidence": ""
     },
     {
-      "key": "w:qnap.qfinderpro|7.14.1.0727",
-      "winget_id": "QNAP.QfinderPro",
-      "slug": "qnap-qfinderpro",
-      "version": "7.14.1.0727",
+      "key": "w:session.session|1.18.5",
+      "winget_id": "Session.Session",
+      "slug": "session-session",
+      "version": "1.18.5",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/q/QNAP/QfinderPro/7.14.1.0727/QNAP.QfinderPro.installer.yaml",
-        "https://download.qnap.com/Storage/Utility/QNAPQfinderProWindows-7.14.1.0727.exe",
-        "https://download.qnap.com.cn/Storage/Utility/QNAPQfinderProWindows-7.14.1.0727.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/Session/Session/1.18.5/Session.Session.installer.yaml",
+        "https://github.com/session-foundation/session-desktop/releases/download/v1.18.5/session-desktop-win-x64-1.18.5.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1512,18 +1667,18 @@
       "evidence": ""
     },
     {
-      "key": "w:quora.poe|1.1.40",
-      "winget_id": "Quora.Poe",
-      "slug": "quora-poe",
-      "version": "1.1.40",
+      "key": "w:sflinux.jami|1.0.9197.28092",
+      "winget_id": "SFLinux.Jami",
+      "slug": "sflinux-jami",
+      "version": "1.0.9197.28092",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/q/Quora/Poe/1.1.40/Quora.Poe.installer.yaml",
-        "https://desktop-app.poecdn.net/downloads/PoeSetup.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/SFLinux/Jami/1.0.9197.28092/SFLinux.Jami.installer.yaml",
+        "https://dl.jami.net/windows/archive/jami_x86_64-202503061740.msi"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1531,18 +1686,40 @@
       "evidence": ""
     },
     {
-      "key": "w:rainmeter.rainmeter|4.5.28.3936",
-      "winget_id": "Rainmeter.Rainmeter",
-      "slug": "rainmeter-rainmeter",
-      "version": "4.5.28.3936",
+      "key": "w:sharex.sharex|22.5.0",
+      "winget_id": "ShareX.ShareX",
+      "slug": "sharex",
+      "version": "22.5.0",
+      "arch": "x64,neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://github.com/ShareX/ShareX/releases/download/v22.5.0/ShareX-22.5.0-setup-x64.exe",
+        "https://dl.hoangngocquanganh.com/sharex/22.5.0/ShareX-22.5.0-setup-x64.exe",
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/ShareX/ShareX/22.5.0/ShareX.ShareX.installer.yaml"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:sharkdp.bat|0.26.1",
+      "winget_id": "sharkdp.bat",
+      "slug": "sharkdp-bat",
+      "version": "0.26.1",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/Rainmeter/Rainmeter/4.5.28.3936/Rainmeter.Rainmeter.installer.yaml",
-        "https://github.com/rainmeter/rainmeter/releases/download/v4.5.28.3936/Rainmeter-4.5.28.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/sharkdp/bat/0.26.1/sharkdp.bat.installer.yaml",
+        "https://github.com/sharkdp/bat/releases/download/v0.26.1/bat-v0.26.1-i686-pc-windows-msvc.zip",
+        "https://github.com/sharkdp/bat/releases/download/v0.26.1/bat-v0.26.1-x86_64-pc-windows-msvc.zip",
+        "https://github.com/sharkdp/bat/releases/download/v0.26.1/bat-v0.26.1-aarch64-pc-windows-msvc.zip"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1550,18 +1727,20 @@
       "evidence": ""
     },
     {
-      "key": "w:rakuten.viber|29.7.0.0",
-      "winget_id": "Rakuten.Viber",
-      "slug": "rakuten-viber",
-      "version": "29.7.0.0",
+      "key": "w:sharkdp.fd|10.5.2",
+      "winget_id": "sharkdp.fd",
+      "slug": "sharkdp-fd",
+      "version": "10.5.2",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/Rakuten/Viber/29.7.0.0/Rakuten.Viber.installer.yaml",
-        "https://download.cdn.viber.com/desktop/windows/29.7.0/ViberSetup.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/sharkdp/fd/10.5.2/sharkdp.fd.installer.yaml",
+        "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-i686-pc-windows-msvc.zip",
+        "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-x86_64-pc-windows-msvc.zip",
+        "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-aarch64-pc-windows-msvc.zip"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1569,18 +1748,18 @@
       "evidence": ""
     },
     {
-      "key": "w:rambox.rambox|3.2.0",
-      "winget_id": "Rambox.Rambox",
-      "slug": "rambox-rambox",
-      "version": "3.2.0",
+      "key": "w:shinchiro.mpv|0.42.0",
+      "winget_id": "shinchiro.mpv",
+      "slug": "shinchiro-mpv",
+      "version": "0.42.0",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/Rambox/Rambox/3.2.0/Rambox.Rambox.installer.yaml",
-        "https://github.com/ramboxapp/download/releases/download/v3.2.0/Rambox-3.2.0-win-x64.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/shinchiro/mpv/0.42.0/shinchiro.mpv.installer.yaml",
+        "https://github.com/0GMou/mpv2winget/releases/download/v0.42.0/mpv_installer_x64.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1588,18 +1767,38 @@
       "evidence": ""
     },
     {
-      "key": "w:ramensoftware.windhawk|1.7.3",
-      "winget_id": "RamenSoftware.Windhawk",
-      "slug": "ramensoftware-windhawk",
-      "version": "1.7.3",
+      "key": "w:sibersystems.goodsync|12.11.14.4",
+      "winget_id": "SiberSystems.GoodSync",
+      "slug": "sibersystems-goodsync",
+      "version": "12.11.14.4",
+      "arch": "neutral",
+      "kind": "needs_review",
+      "outcome": "HashMismatch",
+      "reason": "sha256 mismatch",
+      "note": "https://www.goodsync.com/download/GoodSync-vsub-Setup.exe expected b087f8c462d624068bbad64387609e9b31f0106524f70a389cef900a8c9746f3 got d32922bf0acf12055f533b79f2956d779eaba241bf7fb85464201e6e268d3e19",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/SiberSystems/GoodSync/12.11.14.4/SiberSystems.GoodSync.installer.yaml",
+        "https://www.goodsync.com/download/GoodSync-vsub-Setup.msi",
+        "https://www.goodsync.com/download/GoodSync-vsub-Setup.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/SiberSystems/GoodSync/12.11.14.4/SiberSystems.GoodSync.installer.yaml winget manifest exists but installer does not serve the expected file"
+    },
+    {
+      "key": "w:sidequestvr.sidequest|0.10.42",
+      "winget_id": "SideQuestVR.SideQuest",
+      "slug": "sidequestvr-sidequest",
+      "version": "0.10.42",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RamenSoftware/Windhawk/1.7.3/RamenSoftware.Windhawk.installer.yaml",
-        "https://github.com/ramensoftware/windhawk/releases/download/v1.7.3/windhawk_setup.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/SideQuestVR/SideQuest/0.10.42/SideQuestVR.SideQuest.installer.yaml",
+        "https://github.com/SideQuestVR/SideQuest/releases/download/v0.10.42/SideQuest-Setup-0.10.42-x64-win.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1607,18 +1806,18 @@
       "evidence": ""
     },
     {
-      "key": "w:randomengy.vidcoder|12.23.0",
-      "winget_id": "RandomEngy.VidCoder",
-      "slug": "randomengy-vidcoder",
-      "version": "12.23.0",
+      "key": "w:sigil-ebook.sigil|2.8.6",
+      "winget_id": "Sigil-Ebook.Sigil",
+      "slug": "sigil-ebook-sigil",
+      "version": "2.8.6",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RandomEngy/VidCoder/12.23.0/RandomEngy.VidCoder.installer.yaml",
-        "https://github.com/RandomEngy/VidCoder/releases/download/v12.23/VidCoder-12.23.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/Sigil-Ebook/Sigil/2.8.6/Sigil-Ebook.Sigil.installer.yaml",
+        "https://github.com/Sigil-Ebook/Sigil/releases/download/2.8.6/Sigil-2.8.6-Windows-x64-Setup.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1626,56 +1825,18 @@
       "evidence": ""
     },
     {
-      "key": "w:rarlab.winrar|7.23.0",
-      "winget_id": "RARLab.WinRAR",
-      "slug": "winrar",
-      "version": "7.23.0",
+      "key": "w:skillbrains.lightshot|5.5.0.7",
+      "winget_id": "Skillbrains.Lightshot",
+      "slug": "skillbrains-lightshot",
+      "version": "5.5.0.7",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RARLab/WinRAR/7.23.0/RARLab.WinRAR.installer.yaml",
-        "https://www.rarlab.com/rar/winrar-x64-723.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723ar.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723am.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723az.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723bg.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723ca.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723sc.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723tc.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723cro.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723cz.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723dk.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723nl.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723eu.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723fi.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723fr.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723gl.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723d.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723el.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723hu.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723id.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723it.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723jp.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723kr.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723lt.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723mn.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723pl.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723pt.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723br.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723ro.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723ru.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723srbcyr.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723sk.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723slv.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723es.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723sw.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723th.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723tr.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723uk.exe",
-        "https://www.rarlab.com/rar/winrar-x64-723vn.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/Skillbrains/Lightshot/5.5.0.7/Skillbrains.Lightshot.installer.yaml",
+        "https://updater.prntscr.com/builds/setup-lightshot-5.5.0.7.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1683,18 +1844,20 @@
       "evidence": ""
     },
     {
-      "key": "w:raspberrypifoundation.raspberrypiimager|2.0.8",
-      "winget_id": "RaspberryPiFoundation.RaspberryPiImager",
-      "slug": "raspberrypifoundation-raspberrypiimager",
-      "version": "2.0.8",
+      "key": "w:slacktechnologies.slack|4.53.292",
+      "winget_id": "SlackTechnologies.Slack",
+      "slug": "slacktechnologies-slack",
+      "version": "4.53.292",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RaspberryPiFoundation/RaspberryPiImager/2.0.8/RaspberryPiFoundation.RaspberryPiImager.installer.yaml",
-        "https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.8/imager-v2.0.8.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/SlackTechnologies/Slack/4.53.292/SlackTechnologies.Slack.installer.yaml",
+        "https://downloads.slack-edge.com/desktop-releases/windows/x64/4.53.292/SlackSetup.exe",
+        "https://downloads.slack-edge.com/desktop-releases/windows/x64/4.53.292/Slack.msix",
+        "https://downloads.slack-edge.com/desktop-releases/windows/arm64/4.53.292/Slack.msix"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1702,19 +1865,38 @@
       "evidence": ""
     },
     {
-      "key": "w:rawtherapee.rawtherapee|5.13",
-      "winget_id": "RawTherapee.RawTherapee",
-      "slug": "rawtherapee-rawtherapee",
-      "version": "5.13",
+      "key": "w:smartbear.soapui|5.10.1",
+      "winget_id": "SmartBear.SoapUI",
+      "slug": "smartbear-soapui",
+      "version": "5.10.1",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/SmartBear/SoapUI/5.10.1/SmartBear.SoapUI.installer.yaml",
+        "https://dl.eviware.com/soapuios/5.10.1/SoapUI-x64-5.10.1.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:smplayer.smplayer|26.8.29",
+      "winget_id": "SMPlayer.SMPlayer",
+      "slug": "smplayer-smplayer",
+      "version": "26.8.29",
       "arch": "neutral,x64",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RawTherapee/RawTherapee/5.13/RawTherapee.RawTherapee.installer.yaml",
-        "https://github.com/RawTherapee/RawTherapee/releases/download/5.13/RawTherapee_5.13_win64_x86_64_release.exe",
-        "https://github.com/RawTherapee/RawTherapee/releases/download/5.13/RawTherapee_5.13_win64_arm64_release.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/SMPlayer/SMPlayer/26.8.29/SMPlayer.SMPlayer.installer.yaml",
+        "https://github.com/smplayer-dev/smplayer/releases/download/v26.8.29/smplayer-26.8.29-win32-qt5.6-unsigned.exe",
+        "https://github.com/smplayer-dev/smplayer/releases/download/v26.8.29/smplayer-26.8.29-x64-unsigned.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1722,18 +1904,37 @@
       "evidence": ""
     },
     {
-      "key": "w:razerinc.razerinstaller.synapse4|2.6.0.890",
-      "winget_id": "RazerInc.RazerInstaller.Synapse4",
-      "slug": "razerinc-razerinstaller-synapse4",
-      "version": "2.6.0.890",
+      "key": "w:softdeluxe.freedownloadmanager|6.36.0.7128",
+      "winget_id": "SoftDeluxe.FreeDownloadManager",
+      "slug": "softdeluxe-freedownloadmanager",
+      "version": "6.36.0.7128",
+      "arch": "neutral",
+      "kind": "new_artifact",
+      "outcome": "Broken",
+      "reason": "winget manifest missing",
+      "note": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/SoftDeluxe/FreeDownloadManager/6.36.0.7128/SoftDeluxe.FreeDownloadManager.installer.yaml",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/SoftDeluxe/FreeDownloadManager/6.36.0.7128/SoftDeluxe.FreeDownloadManager.installer.yaml"
+      ],
+      "candidate_version": "6.37.0.7199",
+      "candidate_url": "https://files2.freedownloadmanager.org/6/latest/fdm_x64_setup.exe",
+      "candidate_sha256": "e786c3c17a2c8af5abe15fa91c80661b30d7e5b9cb740f6b8c437ed5e2bfc240",
+      "evidence": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/SoftDeluxe/FreeDownloadManager/6.37.0.7199/SoftDeluxe.FreeDownloadManager.installer.yaml manifests/s/SoftDeluxe/FreeDownloadManager/6.37.0.7199@abc5b956d245c926ca87265eda3922f739e0285d approved version missing from winget-pkgs; newer manifest found (needs review, not downloaded)"
+    },
+    {
+      "key": "w:softfever.orcaslicer|2.5.3",
+      "winget_id": "SoftFever.OrcaSlicer",
+      "slug": "softfever-orcaslicer",
+      "version": "2.5.3",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RazerInc/RazerInstaller/Synapse4/2.6.0.890/RazerInc.RazerInstaller.Synapse4.installer.yaml",
-        "https://dl.razerzone.com/drivers/Synapse4/RazerSynapseInstaller.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/SoftFever/OrcaSlicer/2.5.3/SoftFever.OrcaSlicer.installer.yaml",
+        "https://github.com/OrcaSlicer/OrcaSlicer/releases/download/v2.5.3/OrcaSlicer_Windows_Installer_V2.5.3_x64.exe",
+        "https://github.com/OrcaSlicer/OrcaSlicer/releases/download/v2.5.3/OrcaSlicer_Windows_Installer_V2.5.3_arm64.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1741,252 +1942,18 @@
       "evidence": ""
     },
     {
-      "key": "w:rclone.rclone|1.76.0",
-      "winget_id": "Rclone.Rclone",
-      "slug": "rclone-rclone",
-      "version": "1.76.0",
+      "key": "w:softmaker.freeoffice.2024|1.0.6190",
+      "winget_id": "SoftMaker.FreeOffice.2024",
+      "slug": "softmaker-freeoffice-2024",
+      "version": "1.0.6190",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/Rclone/Rclone/1.76.0/Rclone.Rclone.installer.yaml",
-        "https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-windows-386.zip",
-        "https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-windows-amd64.zip",
-        "https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-windows-arm64.zip"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:rcmaehl.msedgeredirect|0.8.0.0",
-      "winget_id": "rcmaehl.MSEdgeRedirect",
-      "slug": "rcmaehl-msedgeredirect",
-      "version": "0.8.0.0",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/rcmaehl/MSEdgeRedirect/0.8.0.0/rcmaehl.MSEdgeRedirect.installer.yaml",
-        "https://github.com/rcmaehl/MSEdgeRedirect/releases/download/0.8.0.0/MSEdgeRedirect.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:readdle.spark|3.33.1",
-      "winget_id": "Readdle.Spark",
-      "slug": "readdle-spark",
-      "version": "3.33.1",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/Readdle/Spark/3.33.1/Readdle.Spark.installer.yaml",
-        "https://downloads.sparkmailapp.com/Spark3/win/dist/3.33.1.141803/Spark.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:realvnc.vncserver|7.19.0.13",
-      "winget_id": "RealVNC.VNCServer",
-      "slug": "realvnc-vncserver",
-      "version": "7.19.0.13",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RealVNC/VNCServer/7.19.0.13/RealVNC.VNCServer.installer.yaml",
-        "https://downloads.realvnc.com/download/file/vnc.files/VNC-Server-7.19.0-Windows-msi.zip"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:redhat.podman-desktop|1.31.0",
-      "winget_id": "RedHat.Podman-Desktop",
-      "slug": "redhat-podman-desktop",
-      "version": "1.31.0",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RedHat/Podman-Desktop/1.31.0/RedHat.Podman-Desktop.installer.yaml",
-        "https://github.com/containers/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0-setup-x64.exe",
-        "https://github.com/containers/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0-setup-arm64.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:redhat.podman|5.8.10",
-      "winget_id": "RedHat.Podman",
-      "slug": "redhat-podman",
-      "version": "5.8.10",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RedHat/Podman/5.8.10/RedHat.Podman.installer.yaml",
-        "https://github.com/podman-container-tools/podman/releases/download/v5.8.10/podman-installer-windows-amd64.exe",
-        "https://github.com/podman-container-tools/podman/releases/download/v5.8.10/podman-installer-windows-arm64.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:redis.redis|3.0.504",
-      "winget_id": "Redis.Redis",
-      "slug": "redis-redis",
-      "version": "3.0.504",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/Redis/Redis/3.0.504/Redis.Redis.installer.yaml",
-        "https://github.com/microsoftarchive/redis/releases/download/win-3.0.504/Redis-x64-3.0.504.msi"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:redisinsight.redisinsight|3.4.2",
-      "winget_id": "RedisInsight.RedisInsight",
-      "slug": "redisinsight-redisinsight",
-      "version": "3.4.2",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RedisInsight/RedisInsight/3.4.2/RedisInsight.RedisInsight.installer.yaml",
-        "https://github.com/redis/RedisInsight/releases/download/3.4.2/Redis-Insight-win-installer.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:rem0o.fancontrol|287",
-      "winget_id": "Rem0o.FanControl",
-      "slug": "fancontrol",
-      "version": "287",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/Rem0o/FanControl/287/Rem0o.FanControl.installer.yaml",
-        "https://github.com/Rem0o/FanControl.Releases/releases/download/V287/FanControl_287_net_10_0_Installer.exe",
-        "https://github.com/Rem0o/FanControl.Releases/releases/download/V287/FanControl_287_net_10_0.zip"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:reshade.setup|6.6.2",
-      "winget_id": "Reshade.Setup",
-      "slug": "reshade-setup",
-      "version": "6.6.2",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/Reshade/Setup/6.6.2/Reshade.Setup.installer.yaml",
-        "https://reshade.me/downloads/ReShade_Setup_6.6.2.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:resplendence.whocrashed|7.10",
-      "winget_id": "Resplendence.WhoCrashed",
-      "slug": "resplendence-whocrashed",
-      "version": "7.10",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/Resplendence/WhoCrashed/7.10/Resplendence.WhoCrashed.installer.yaml",
-        "https://www.resplendence.com/download/whocrashedSetup.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:restic.restic|0.20.0",
-      "winget_id": "restic.restic",
-      "slug": "restic-restic",
-      "version": "0.20.0",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/restic/restic/0.20.0/restic.restic.installer.yaml",
-        "https://github.com/restic/restic/releases/download/v0.20.0/restic_0.20.0_windows_386.zip",
-        "https://github.com/restic/restic/releases/download/v0.20.0/restic_0.20.0_windows_amd64.zip"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:revouninstaller.revouninstaller|2.7.5",
-      "winget_id": "RevoUninstaller.RevoUninstaller",
-      "slug": "revouninstaller-revouninstaller",
-      "version": "2.7.5",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RevoUninstaller/RevoUninstaller/2.7.5/RevoUninstaller.RevoUninstaller.installer.yaml",
-        "https://revouninstaller.b-cdn.net/ruf275/revosetup.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/SoftMaker/FreeOffice/2024/1.0.6190/SoftMaker.FreeOffice.2024.installer.yaml",
+        "https://www.softmaker.net/down/freeoffice2024.msi"
       ],
       "candidate_version": "",
       "candidate_url": "",
