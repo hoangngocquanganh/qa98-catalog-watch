@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T13:32:34.6405732Z",
+  "updated_at": "2026-12-16T22:15:28.515244Z",
   "last_run": {
-    "at": "2026-12-16T13:32:34.6405732Z",
-    "seconds": 31,
-    "failing": 33,
-    "healed": 16,
+    "at": "2026-12-16T22:15:28.515244Z",
+    "seconds": 41,
+    "failing": 36,
+    "healed": 19,
     "blocked": 17,
-    "downloads": 26,
-    "downloaded_mb": 1458,
+    "downloads": 15,
+    "downloaded_mb": 599,
     "harvested": 0,
-    "anchors": 468
+    "anchors": 469
   },
   "heals": [
     {
@@ -292,6 +292,66 @@
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/Perplexity/Comet/157.0.8103.368/Perplexity.Comet.installer.yaml",
       "candidate_version": "158.0.8127.333",
       "checked_at": "2026-12-16T13:32:34.6405732Z"
+    },
+    {
+      "vkey": "w:rockstargames.launcher|1.0.110.3150",
+      "slug": "rockstargames-launcher",
+      "winget_id": "RockstarGames.Launcher",
+      "version": "1.0.110.3150",
+      "kind": "winget_newer",
+      "url": "https://gamedownloads.rockstargames.com/public/installer/Rockstar-Games-Launcher.exe",
+      "sha256": "4d032c062ed5374ac203a490ee17e3c60d90a29e67493dfde15499aa3998453f",
+      "size": 110667384,
+      "signer_subject": "CN=\"Rockstar Games, Inc.\", OU=Rockstar Partners, O=\"Rockstar Games, Inc.\", L=New York, S=New York, C=US",
+      "signer_thumbprint": "AD00A9C3007FD1450A559D0634547B075AD3E688",
+      "final_host": "gamedownloads.rockstargames.com",
+      "hosts": [
+        "gamedownloads.rockstargames.com"
+      ],
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=\"Rockstar Games, Inc.\", OU=Rockstar Partners, O=\"Rockstar Games, Inc.\", L=New York, S=New York, C=US\"; SHA-256 trùng manifest winget-pkgs bản 1.0.111.3202; 105.5 MB",
+      "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RockstarGames/Launcher/1.0.110.3150/RockstarGames.Launcher.installer.yaml",
+      "candidate_version": "1.0.111.3202",
+      "checked_at": "2026-12-16T22:15:28.515244Z"
+    },
+    {
+      "vkey": "w:sibersystems.goodsync|12.11.14.4",
+      "slug": "sibersystems-goodsync",
+      "winget_id": "SiberSystems.GoodSync",
+      "version": "12.11.14.4",
+      "kind": "same_url_new_hash",
+      "url": "https://www.goodsync.com/download/GoodSync-vsub-Setup.exe",
+      "sha256": "d32922bf0acf12055f533b79f2956d779eaba241bf7fb85464201e6e268d3e19",
+      "size": 83738152,
+      "signer_subject": "CN=Siber Systems, O=Siber Systems, S=Virginia, C=US",
+      "signer_thumbprint": "B745796BD3492350C170EFF5691813F3C2FC298E",
+      "final_host": "services.goodsync.com",
+      "hosts": [
+        "www.goodsync.com",
+        "services.goodsync.com"
+      ],
+      "evidence_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới); Authenticode hợp lệ, ký bởi \"CN=Siber Systems, O=Siber Systems, S=Virginia, C=US\"; cùng chứng chỉ với bản tham chiếu 12.11.14.4 (pin, thumbprint trùng); 79.9 MB (tham chiếu 79.7 MB)",
+      "from_url": "https://www.goodsync.com/download/GoodSync-vsub-Setup.exe",
+      "checked_at": "2026-12-16T22:15:28.515244Z"
+    },
+    {
+      "vkey": "w:softdeluxe.freedownloadmanager|6.36.0.7128",
+      "slug": "softdeluxe-freedownloadmanager",
+      "winget_id": "SoftDeluxe.FreeDownloadManager",
+      "version": "6.36.0.7128",
+      "kind": "winget_newer",
+      "url": "https://files2.freedownloadmanager.org/6/latest/fdm_x64_setup.exe",
+      "sha256": "e786c3c17a2c8af5abe15fa91c80661b30d7e5b9cb740f6b8c437ed5e2bfc240",
+      "size": 54109400,
+      "signer_subject": "E=administrator@softdeluxe.com, CN=Softdeluxe LLC, O=Softdeluxe LLC, L=Minsk, S=Minsk, C=BY",
+      "signer_thumbprint": "BE0D55314F859BE0341756C1853F01F67EDBEFB8",
+      "final_host": "files2.freedownloadmanager.org",
+      "hosts": [
+        "files2.freedownloadmanager.org"
+      ],
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"E=administrator@softdeluxe.com, CN=Softdeluxe LLC, O=Softdeluxe LLC, L=Minsk, S=Minsk, C=BY\"; cùng chứng chỉ với bản tham chiếu 6.36.0.7128 (pin, thumbprint trùng); 51.6 MB (tham chiếu 49.8 MB)",
+      "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/SoftDeluxe/FreeDownloadManager/6.36.0.7128/SoftDeluxe.FreeDownloadManager.installer.yaml",
+      "candidate_version": "6.37.0.7199",
+      "checked_at": "2026-12-16T22:15:28.515244Z"
     },
     {
       "vkey": "w:spotify.spotify|1.3.11.2657.gab535a3f4acc",
@@ -4328,6 +4388,16 @@
       "thumbprint": "47FFEC5C7C4B6688DC1923D7863183C6B2F651B7",
       "source": "pin",
       "at": "2026-12-03T16:38:58.1776546Z"
+    },
+    {
+      "id": "w:rockstargames.launcher",
+      "version": "1.0.111.3202",
+      "sha256": "4d032c062ed5374ac203a490ee17e3c60d90a29e67493dfde15499aa3998453f",
+      "size": 110667384,
+      "subject": "CN=\"Rockstar Games, Inc.\", OU=Rockstar Partners, O=\"Rockstar Games, Inc.\", L=New York, S=New York, C=US",
+      "thumbprint": "AD00A9C3007FD1450A559D0634547B075AD3E688",
+      "source": "winget",
+      "at": "2026-12-16T22:15:28.515244Z"
     },
     {
       "id": "w:rproject.r",
