@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "tool_version": "1.1.0",
-  "checked_at": "2026-12-17T15:45:48.6620433Z",
+  "checked_at": "2026-12-17T20:03:01.5797837Z",
   "enabled": true,
   "config_from_server": true,
   "config": {
@@ -11,12 +11,12 @@
     "concurrency_per_host": 2,
     "run_now_after": ""
   },
-  "ran_probe": true,
+  "ran_probe": false,
   "last_probe_at": "2026-12-17T15:45:48.6620433Z",
   "catalog_revision": 414,
-  "total_keys": 1016,
-  "hidden": 37,
-  "cycle_position": 995,
+  "total_keys": 0,
+  "hidden": 0,
+  "cycle_position": 0,
   "error": "",
   "pages": {
     "catalog_revision": 414,
@@ -1012,13 +1012,6 @@
       "silent_switch": true
     },
     {
-      "slug": "toggl-toggltrack",
-      "winget_id": "Toggl.TogglTrack",
-      "version": "10.18.1",
-      "installer_type": "exe",
-      "silent_switch": true
-    },
-    {
       "slug": "trimble-sketchup-2026",
       "winget_id": "Trimble.SketchUp.2026",
       "version": "26.2.243",
@@ -1254,7 +1247,7 @@
       "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Google LLC, O=Google LLC, L=Mountain View, S=California, C=US, SERIALNUMBER=3582691, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US\"; cùng chứng chỉ với bản tham chiếu 161.0.8198.0 (winget, thumbprint trùng); 213.5 MB (tham chiếu 209.9 MB)",
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Google/Chrome/Dev/160.0.8171.0/Google.Chrome.Dev.installer.yaml",
       "candidate_version": "161.0.8212.0",
-      "checked_at": "2026-12-15T21:47:13.2254082Z"
+      "checked_at": "2026-12-17T19:05:28.758948Z"
     },
     {
       "vkey": "w:google.cloudsdk|594.0.1",
@@ -1274,7 +1267,7 @@
       "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; SHA-256 trùng tệp đã duyệt (cùng tệp, chỉ đổi link)",
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Google/CloudSDK/594.0.1/Google.CloudSDK.installer.yaml",
       "candidate_version": "596.0.0",
-      "checked_at": "2026-12-15T21:47:13.2254082Z"
+      "checked_at": "2026-12-17T19:05:28.758948Z"
     },
     {
       "vkey": "w:kde.kate|26.11.80",
@@ -1342,19 +1335,19 @@
       "winget_id": "Microsoft.PowerBI",
       "version": "2.160.1151.0",
       "kind": "winget_newer",
-      "url": "https://download.microsoft.com/download/8/8/0/880BCA75-79DD-466A-927D-1ABF1F5454B0/PBIDesktopSetup-2026-12_x64.exe",
-      "sha256": "bead7c4e7a3228b919be43c30100dd9d6c58c20ad3518a268d4cfacb4cc2a09c",
-      "size": 653453112,
+      "url": "https://download.microsoft.com/download/8/8/0/880BCA75-79DD-466A-927D-1ABF1F5454B0/PBIDesktopSetup-2026-11_x64.exe",
+      "sha256": "4d1086913bf1ba515d0208b4694f643e86bb2dbbe2765ecf4b5a189fc4ad1871",
+      "size": 720272112,
       "signer_subject": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
       "signer_thumbprint": "AB172913A2960A224809EE8A0C371CD47A079B72",
       "final_host": "download.microsoft.com",
       "hosts": [
         "download.microsoft.com"
       ],
-      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US\"; cùng người ký với bản tham chiếu 2.160.1151.0 (pin), chứng chỉ đã gia hạn; 623.2 MB (tham chiếu 686.9 MB)",
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US\"; cùng người ký với bản tham chiếu 2.160.1151.0 (pin), chứng chỉ đã gia hạn; 686.9 MB (tham chiếu 686.9 MB)",
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/PowerBI/2.160.1151.0/Microsoft.PowerBI.installer.yaml",
-      "candidate_version": "2.161.732.0",
-      "checked_at": "2026-12-15T21:47:13.2254082Z"
+      "candidate_version": "2.160.1233.0",
+      "checked_at": "2026-12-17T19:05:28.758948Z"
     },
     {
       "vkey": "w:perplexity.comet|157.0.8103.368",
@@ -1478,6 +1471,26 @@
       "checked_at": "2026-12-16T13:32:34.6405732Z"
     },
     {
+      "vkey": "w:toggl.toggltrack|10.18.1",
+      "slug": "toggl-toggltrack",
+      "winget_id": "Toggl.TogglTrack",
+      "version": "10.18.1",
+      "kind": "winget_newer",
+      "url": "https://toggl.com/track/toggl-desktop/downloads/windows/stable/TogglTrack-windows64.exe",
+      "sha256": "3c6f233cf4daa600b37df262dac09f1763730234fcf667c58e5d47c3b59fed95",
+      "size": 122779168,
+      "signer_subject": "CN=Toggl OÜ, O=Toggl OÜ, S=Harjumaa, C=EE",
+      "signer_thumbprint": "31F0AD4067783EC887401620D5D34B8770497599",
+      "final_host": "toggl.com",
+      "hosts": [
+        "toggl.com"
+      ],
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Toggl OÜ, O=Toggl OÜ, S=Harjumaa, C=EE\"; SHA-256 trùng manifest winget-pkgs bản 10.18.2; 117.1 MB",
+      "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Toggl/TogglTrack/10.18.1/Toggl.TogglTrack.installer.yaml",
+      "candidate_version": "10.18.2",
+      "checked_at": "2026-12-17T19:05:28.758948Z"
+    },
+    {
       "vkey": "w:tonec.internetdownloadmanager|6.43.19",
       "slug": "tonec-internetdownloadmanager",
       "winget_id": "Tonec.InternetDownloadManager",
@@ -1496,6 +1509,26 @@
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Tonec/InternetDownloadManager/6.43.19/Tonec.InternetDownloadManager.installer.yaml",
       "candidate_version": "6.43.20",
       "checked_at": "2026-12-16T13:32:34.6405732Z"
+    },
+    {
+      "vkey": "w:ubisoft.connect|175.2.0.13423",
+      "slug": "ubisoft-connect",
+      "winget_id": "Ubisoft.Connect",
+      "version": "175.2.0.13423",
+      "kind": "winget_newer",
+      "url": "https://static3.cdn.ubi.com/orbit/launcher_installer/UbisoftConnectInstaller.exe",
+      "sha256": "b8ea1cad19af2d73501d0e6cd808065003d327b99a6adf7496dee787ba6c9ddb",
+      "size": 263106208,
+      "signer_subject": "CN=UBISOFT ENTERTAINMENT INC., O=UBISOFT ENTERTAINMENT INC., L=San Francisco, S=California, C=US",
+      "signer_thumbprint": "4C7B6FA9AB41BE76475AFD62354358C1DF21AB61",
+      "final_host": "static3.cdn.ubi.com",
+      "hosts": [
+        "static3.cdn.ubi.com"
+      ],
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=UBISOFT ENTERTAINMENT INC., O=UBISOFT ENTERTAINMENT INC., L=San Francisco, S=California, C=US\"; cùng người ký với bản tham chiếu 175.2.0.13423 (pin), chứng chỉ đã gia hạn; 250.9 MB (tham chiếu 251.0 MB)",
+      "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/u/Ubisoft/Connect/175.2.0.13423/Ubisoft.Connect.installer.yaml",
+      "candidate_version": "175.4.0.13459",
+      "checked_at": "2026-12-17T19:05:28.758948Z"
     }
   ],
   "heal_blocked": [
@@ -1521,7 +1554,7 @@
       "vkey": "w:mega.megasync|6.7.1.0",
       "slug": "mega-megasync",
       "version": "6.7.1.0",
-      "reason_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới): chưa có chữ ký tham chiếu của gói (bản tốt đã ghim) để đối chiếu; tệp mới ký bởi \"CN=MEGA Privacy LLC, OU=IT, O=MEGA Privacy LLC, STREET=Templom utca 17, L=Csomád, S=Pest, C=HU, OID.1.3.6.1.4.1.311.60.2.1.3=HU, SERIALNUMBER=13-09-239012, OID.2.5.4.15=Private Organization\" (SHA-256 01bdd2dacc6c68f6409163b53ce2b425f4da90c525c0f8eecb56e50133ec3f6e, 64.2 MB); winget-pkgs chưa có bản mới hơn 6.7.1.0"
+      "reason_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới): chưa có chữ ký tham chiếu của gói (bản tốt đã ghim) để đối chiếu; tệp mới ký bởi \"CN=MEGA Privacy LLC, OU=IT, O=MEGA Privacy LLC, STREET=Templom utca 17, L=Csomád, S=Pest, C=HU, OID.1.3.6.1.4.1.311.60.2.1.3=HU, SERIALNUMBER=13-09-239012, OID.2.5.4.15=Private Organization\" (SHA-256 67db42b4532661c79284d3c7ccf51eef5733501b9714b67b29befec71815c54b, 64.2 MB); winget-pkgs chưa có bản mới hơn 6.7.1.0"
     },
     {
       "vkey": "w:microsoft.sysinternals.autoruns|14.3",
@@ -1600,6 +1633,12 @@
       "slug": "techpowerup-throttlestop",
       "version": "9.7",
       "reason_vi": "bộ cài là tệp zip: không có chữ ký Authenticode để kiểm người phát hành, không tự chữa (chủ xem SHA-256 mới rồi duyệt tay)"
+    },
+    {
+      "vkey": "w:tidalmusicas.tidal|2.48.0",
+      "slug": "tidalmusicas-tidal",
+      "version": "2.48.0",
+      "reason_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới): chưa có chữ ký tham chiếu của gói (bản tốt đã ghim) để đối chiếu; tệp mới ký bởi \"CN=TIDAL Music AS, O=TIDAL Music AS, L=Oslo, C=NO\" (SHA-256 ff9ee574c3f6ac13ddb5b54a3e399f72fb9d54c31a06acb0435d022b317fff64, 131.2 MB); winget-pkgs chưa có bản mới hơn 2.48.0"
     }
   ]
 }
