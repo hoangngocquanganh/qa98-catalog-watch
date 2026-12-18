@@ -2,7 +2,7 @@
   "schema": 1,
   "untrusted": true,
   "baseRevision": 414,
-  "generated_at": "2026-12-17T23:33:50.3792504Z",
+  "generated_at": "2026-12-18T08:54:09.9547229Z",
   "items": [
     {
       "key": "w:anydesk.anydesk|9.8.4",
@@ -276,10 +276,10 @@
       "tried": [
         "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/magic-wormhole/magic-wormhole/0.24.0/magic-wormhole.magic-wormhole.installer.yaml"
       ],
-      "candidate_version": "0.25.0.1",
-      "candidate_url": "https://github.com/aquacash5/magic-wormhole-exe/releases/download/0.25.0.1/wormhole.exe",
-      "candidate_sha256": "a08509ff46f7ede69fa8e283ee6d11cd32d8b899ab952a7f0dd35464d62bc412",
-      "evidence": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/magic-wormhole/magic-wormhole/0.25.0.1/magic-wormhole.magic-wormhole.installer.yaml manifests/m/magic-wormhole/magic-wormhole/0.25.0.1@0fb9210a2d4295ea5c6c4546dd5f151cdeb0b350 approved version missing from winget-pkgs; newer manifest found (needs review, not downloaded)"
+      "candidate_version": "0.25.0.2",
+      "candidate_url": "https://github.com/aquacash5/magic-wormhole-exe/releases/download/0.25.0.2/wormhole.exe",
+      "candidate_sha256": "28270f31b56fb91125be99f80ffbaa0ad29064a7bda9ad5f918297e7c1acf11f",
+      "evidence": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/magic-wormhole/magic-wormhole/0.25.0.2/magic-wormhole.magic-wormhole.installer.yaml manifests/m/magic-wormhole/magic-wormhole/0.25.0.2@42f7d7d27bb5a2e977baf5cef1191bc43a70c24e approved version missing from winget-pkgs; newer manifest found (needs review, not downloaded)"
     },
     {
       "key": "w:mega.megasync|6.7.1.0",
@@ -314,10 +314,10 @@
       "tried": [
         "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/PowerBI/2.160.1151.0/Microsoft.PowerBI.installer.yaml"
       ],
-      "candidate_version": "2.161.732.0",
+      "candidate_version": "2.161.851.0",
       "candidate_url": "https://download.microsoft.com/download/8/8/0/880BCA75-79DD-466A-927D-1ABF1F5454B0/PBIDesktopSetup-2026-12_x64.exe",
-      "candidate_sha256": "bead7c4e7a3228b919be43c30100dd9d6c58c20ad3518a268d4cfacb4cc2a09c",
-      "evidence": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/PowerBI/2.161.732.0/Microsoft.PowerBI.installer.yaml manifests/m/Microsoft/PowerBI/2.161.732.0@4f4e96d707cd3e1cc77048d65fe5e8b0276a93dc approved version missing from winget-pkgs; newer manifest found (needs review, not downloaded)"
+      "candidate_sha256": "fdbf92ecb4834a43a1359cea5b7da91ab6ebe677d21f002d4ab5627c01938e8a",
+      "evidence": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/PowerBI/2.161.851.0/Microsoft.PowerBI.installer.yaml manifests/m/Microsoft/PowerBI/2.161.851.0@f6ac0879357640ece94be47eb2d74333dd40a8bb approved version missing from winget-pkgs; newer manifest found (needs review, not downloaded)"
     },
     {
       "key": "w:microsoft.sysinternals.autoruns|14.3",
@@ -325,18 +325,17 @@
       "slug": "microsoft-sysinternals-autoruns",
       "version": "14.3",
       "arch": "neutral",
-      "kind": "needs_review",
-      "outcome": "HashMismatch",
-      "reason": "sha256 mismatch",
-      "note": "https://download.sysinternals.com/files/Autoruns.zip expected 7b3a8eed819f732a3e4c134aecaeaebb8d643a46490ccddb82cc8a1a745c4cf7 got 986a89d58b44018deac4ea960575dc3a2b895b790e2c181219748898543455ad",
+      "kind": "new_artifact",
+      "outcome": "Broken",
+      "reason": "winget manifest missing",
+      "note": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/Sysinternals/Autoruns/14.3/Microsoft.Sysinternals.Autoruns.installer.yaml",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/Sysinternals/Autoruns/14.3/Microsoft.Sysinternals.Autoruns.installer.yaml",
-        "https://download.sysinternals.com/files/Autoruns.zip"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/Sysinternals/Autoruns/14.3/Microsoft.Sysinternals.Autoruns.installer.yaml"
       ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/Sysinternals/Autoruns/14.3/Microsoft.Sysinternals.Autoruns.installer.yaml winget manifest exists but installer does not serve the expected file"
+      "candidate_version": "14.31",
+      "candidate_url": "https://download.sysinternals.com/files/Autoruns.zip",
+      "candidate_sha256": "986a89d58b44018deac4ea960575dc3a2b895b790e2c181219748898543455ad",
+      "evidence": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/Sysinternals/Autoruns/14.31/Microsoft.Sysinternals.Autoruns.installer.yaml manifests/m/Microsoft/Sysinternals/Autoruns/14.31@7397b826c717f2f58d495e160d87337176a46301 approved version missing from winget-pkgs; newer manifest found (needs review, not downloaded)"
     },
     {
       "key": "w:microsoft.sysinternals.processmonitor|4.13",
@@ -751,10 +750,10 @@
       "slug": "vngcorp-zalo",
       "version": "26.11.12",
       "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
+      "kind": "transient",
+      "outcome": "Transient",
+      "reason": "network error: Resource temporarily unavailable (res-zaloapp-aka-jpt.zdn.vn:443)",
+      "note": "https://res-zaloapp-aka-jpt.zdn.vn/win/ZaloSetup-26.11.12.exe",
       "tried": [
         "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/v/VNGCorp/Zalo/26.11.12/VNGCorp.Zalo.installer.yaml",
         "https://res-zaloapp-aka-jpt.zdn.vn/win/ZaloSetup-26.11.12.exe"
@@ -1139,18 +1138,108 @@
       "evidence": ""
     },
     {
-      "key": "w:xmind.xmind|27.1.5089",
-      "winget_id": "Xmind.Xmind",
-      "slug": "xmind-xmind",
-      "version": "27.1.5089",
+      "key": "s:vinacad-2026-9-2|26.9.2",
+      "winget_id": "",
+      "slug": "vinacad-2026-9-2",
+      "version": "26.9.2",
+      "arch": "x64",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://vinacad.s3.ap-northeast-1.amazonaws.com/products/all/VinaCAD_2026.9.2.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "s:vinacad-2026-9-3|26.9.3",
+      "winget_id": "",
+      "slug": "vinacad-2026-9-3",
+      "version": "26.9.3",
+      "arch": "x64",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://vinacad.s3.ap-northeast-1.amazonaws.com/products/all/VinaCAD_2026.9.3.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "s:vinacad-2026-9-4|26.9.4",
+      "winget_id": "",
+      "slug": "vinacad-2026-9-4",
+      "version": "26.9.4",
+      "arch": "x64",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://vinacad.s3.ap-northeast-1.amazonaws.com/products/all/VinaCAD_2026.9.4.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "s:vinacad-2027-1-0|27.1.0",
+      "winget_id": "",
+      "slug": "vinacad-2027-1-0",
+      "version": "27.1.0",
+      "arch": "x64",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://vinacad.s3.ap-northeast-1.amazonaws.com/products/all/VinaCAD_2027.1.0_Setup.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "s:vinacad|27.1.1",
+      "winget_id": "",
+      "slug": "vinacad",
+      "version": "27.1.1",
+      "arch": "x64",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://vinacad.s3.ap-northeast-1.amazonaws.com/products/vi/VinaCAD_2027.1.1_Setup.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:2brightsparks.syncbackfree|12.1.34.0",
+      "winget_id": "2BrightSparks.SyncBackFree",
+      "slug": "2brightsparks-syncbackfree",
+      "version": "12.1.34.0",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/x/Xmind/Xmind/27.1.5089/Xmind.Xmind.installer.yaml",
-        "https://www.xmind.app/xmind/downloads/Xmind-for-Windows-x64bit-27.01.05089-202611160719.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/2/2BrightSparks/SyncBackFree/12.1.34.0/2BrightSparks.SyncBackFree.installer.yaml",
+        "https://www.2brightsparks.com/assets/software/SyncBack/SyncBack_Setup.12.1.34.0.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1158,18 +1247,18 @@
       "evidence": ""
     },
     {
-      "key": "w:xnsoft.xnconvert|1.118.0.0",
-      "winget_id": "XnSoft.XnConvert",
-      "slug": "xnsoft-xnconvert",
-      "version": "1.118.0.0",
+      "key": "w:360.palminput|3.3.0.1030",
+      "winget_id": "360.PalmInput",
+      "slug": "360-palminput",
+      "version": "3.3.0.1030",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/x/XnSoft/XnConvert/1.118.0.0/XnSoft.XnConvert.installer.yaml",
-        "https://download.xnview.com/old_versions/XnConvert/XnConvert-1.118.0-win-x64.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/3/360/PalmInput/3.3.0.1030/360.PalmInput.installer.yaml",
+        "https://dl.360safe.com/installer/web/PalmInputSetup.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1177,18 +1266,18 @@
       "evidence": ""
     },
     {
-      "key": "w:xnsoft.xnview.classic|2.52.7",
-      "winget_id": "XnSoft.XnView.Classic",
-      "slug": "xnsoft-xnview-classic",
-      "version": "2.52.7",
+      "key": "w:abdelrhman-ak.winpaletter|1.1.0.0",
+      "winget_id": "Abdelrhman-AK.WinPaletter",
+      "slug": "abdelrhman-ak-winpaletter",
+      "version": "1.1.0.0",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/x/XnSoft/XnView/Classic/2.52.7/XnSoft.XnView.Classic.installer.yaml",
-        "https://download.xnview.com/old_versions/XnView_Classic/XnView_Classic-2.52.7-win-full.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Abdelrhman-AK/WinPaletter/1.1.0.0/Abdelrhman-AK.WinPaletter.installer.yaml",
+        "https://github.com/Abdelrhman-AK/WinPaletter/releases/download/v1.1.0.0/WinPaletter.zip"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1196,19 +1285,18 @@
       "evidence": ""
     },
     {
-      "key": "w:xnsoft.xnviewmp|1.12.3.0",
-      "winget_id": "XnSoft.XnViewMP",
-      "slug": "xnsoft-xnviewmp",
-      "version": "1.12.3.0",
+      "key": "w:ablaze.floorp|latest",
+      "winget_id": "Ablaze.Floorp",
+      "slug": "ablaze-floorp",
+      "version": "latest",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/x/XnSoft/XnViewMP/1.12.3.0/XnSoft.XnViewMP.installer.yaml",
-        "https://download.xnview.com/old_versions/XnView_MP/XnView_MP-1.12.3-win-x64.exe",
-        "https://download.xnview.com/old_versions/XnView_MP/XnView_MP-1.12.3-win-x64.zip"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Ablaze/Floorp/12.21.6%40162.0.1/Ablaze.Floorp.installer.yaml",
+        "https://github.com/Floorp-Projects/Floorp/releases/download/v12.21.6/floorp-windows-x86_64.installer.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1216,39 +1304,18 @@
       "evidence": ""
     },
     {
-      "key": "w:xournal++.xournal++|1.3.8",
-      "winget_id": "Xournal++.Xournal++",
-      "slug": "xournalpp-xournalpp",
-      "version": "1.3.8",
-      "arch": "neutral,x64",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/x/Xournal++/Xournal++/1.3.8/Xournal++.Xournal++.installer.yaml",
-        "https://github.com/xournalpp/xournalpp/releases/download/v1.3.8/xournalpp-1.3.8-windows-setup-AMD64.exe",
-        "https://github.com/xournalpp/xournalpp/releases/download/v1.3.8/xournalpp-1.3.8-windows-setup-ARM64.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:xpipe-io.xpipe|24.13",
-      "winget_id": "xpipe-io.xpipe",
-      "slug": "xpipe-io-xpipe",
-      "version": "24.13",
+      "key": "w:acronis.cyberprotecthomeoffice|28.3.1.41126",
+      "winget_id": "Acronis.CyberProtectHomeOffice",
+      "slug": "acronis-cyberprotecthomeoffice",
+      "version": "28.3.1.41126",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/x/xpipe-io/xpipe/24.13/xpipe-io.xpipe.installer.yaml",
-        "https://github.com/xpipe-io/xpipe/releases/download/24.13/xpipe-installer-windows-x86_64.msi",
-        "https://github.com/xpipe-io/xpipe/releases/download/24.13/xpipe-installer-windows-arm64.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Acronis/CyberProtectHomeOffice/28.3.1.41126/Acronis.CyberProtectHomeOffice.installer.yaml",
+        "https://dl.acronis.com/u/AcronisCyberProtectHomeOffice.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1256,18 +1323,18 @@
       "evidence": ""
     },
     {
-      "key": "w:yandex.browser|26.11.2.1267",
-      "winget_id": "Yandex.Browser",
-      "slug": "yandex-browser",
-      "version": "26.11.2.1267",
+      "key": "w:adguard.adguardvpn|2.9.2004.0",
+      "winget_id": "AdGuard.AdGuardVPN",
+      "slug": "adguard-adguardvpn",
+      "version": "2.9.2004.0",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/y/Yandex/Browser/26.11.2.1267/Yandex.Browser.installer.yaml",
-        "https://download.cdn.yandex.net/browser/int/26_11_2_1267_123288/en/Yandex.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/AdGuard/AdGuardVPN/2.9.2004.0/AdGuard.AdGuardVPN.installer.yaml",
+        "https://github.com/AdguardTeam/AdGuardVPNForWindows/releases/download/v2.9.0/AdGuardVpn-2.9.0-.2004.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1275,18 +1342,18 @@
       "evidence": ""
     },
     {
-      "key": "w:yarn.yarn|1.22.22",
-      "winget_id": "Yarn.Yarn",
-      "slug": "yarn-yarn",
-      "version": "1.22.22",
+      "key": "w:adguard.adguard|8.0.5604",
+      "winget_id": "AdGuard.AdGuard",
+      "slug": "adguard-adguard",
+      "version": "8.0.5604",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/y/Yarn/Yarn/1.22.22/Yarn.Yarn.installer.yaml",
-        "https://github.com/yarnpkg/yarn/releases/download/v1.22.22/yarn-1.22.22.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/AdGuard/AdGuard/8.0.5604/AdGuard.AdGuard.installer.yaml",
+        "https://static.adtidy.org/windows/setup-8.0.5604.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1294,18 +1361,18 @@
       "evidence": ""
     },
     {
-      "key": "w:yubico.authenticator|7.5.1",
-      "winget_id": "Yubico.Authenticator",
-      "slug": "yubico-authenticator",
-      "version": "7.5.1",
+      "key": "w:adobe.acrobat.reader.32-bit|26.003.22110",
+      "winget_id": "Adobe.Acrobat.Reader.32-bit",
+      "slug": "adobe-acrobat-reader-32-bit",
+      "version": "26.003.22110",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/y/Yubico/Authenticator/7.5.1/Yubico.Authenticator.installer.yaml",
-        "https://github.com/Yubico/yubioath-flutter/releases/download/7.5.1/yubico-authenticator-7.5.1-win-x64.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Adobe/Acrobat/Reader/32-bit/26.003.22110/Adobe.Acrobat.Reader.32-bit.installer.yaml",
+        "https://ardownload3.adobe.com/pub/adobe/reader/win/AcrobatDC/2600322110/AcroRdrDC2600322110_MUI.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1313,39 +1380,18 @@
       "evidence": ""
     },
     {
-      "key": "w:yubico.yubikeymanager|1.2.6",
-      "winget_id": "Yubico.YubikeyManager",
-      "slug": "yubico-yubikeymanager",
-      "version": "1.2.6",
-      "arch": "neutral,x64",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/y/Yubico/YubikeyManager/1.2.6/Yubico.YubikeyManager.installer.yaml",
-        "https://developers.yubico.com/yubikey-manager-qt/Releases/yubikey-manager-qt-1.2.6-win32.exe",
-        "https://developers.yubico.com/yubikey-manager-qt/Releases/yubikey-manager-qt-1.2.6-win64.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:zedindustries.zed|1.31.0",
-      "winget_id": "ZedIndustries.Zed",
-      "slug": "zedindustries-zed",
-      "version": "1.31.0",
+      "key": "w:adobe.brackets|1.14.17770",
+      "winget_id": "Adobe.Brackets",
+      "slug": "adobe-brackets",
+      "version": "1.14.17770",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/z/ZedIndustries/Zed/1.31.0/ZedIndustries.Zed.installer.yaml",
-        "https://github.com/zed-industries/zed/releases/download/v1.31.0/Zed-x86_64.exe",
-        "https://github.com/zed-industries/zed/releases/download/v1.31.0/Zed-aarch64.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Adobe/Brackets/1.14.17770/Adobe.Brackets.installer.yaml",
+        "https://github.com/adobe/brackets/releases/download/release-1.14.2/Brackets.Release.1.14.2.msi"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1353,19 +1399,36 @@
       "evidence": ""
     },
     {
-      "key": "w:zen-team.zen-browser|1.25b",
-      "winget_id": "Zen-Team.Zen-Browser",
-      "slug": "zen-team-zen-browser",
-      "version": "1.25b",
+      "key": "w:adobe.creativecloud|6.11.0.478.6",
+      "winget_id": "Adobe.CreativeCloud",
+      "slug": "adobe-creativecloud",
+      "version": "6.11.0.478.6",
+      "arch": "neutral",
+      "kind": "new_artifact",
+      "outcome": "Broken",
+      "reason": "winget manifest missing",
+      "note": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Adobe/CreativeCloud/6.11.0.478.6/Adobe.CreativeCloud.installer.yaml",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Adobe/CreativeCloud/6.11.0.478.6/Adobe.CreativeCloud.installer.yaml"
+      ],
+      "candidate_version": "6.11.1.1.9",
+      "candidate_url": "https://prod-rel-ffc-ccm.oobesaas.adobe.com/adobe-ffc-external/core/v1/wam/download",
+      "candidate_sha256": "b42469fa137cdb033385b48a1be303581b5d3b9fce195d88c65e8301a340cfb5",
+      "evidence": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Adobe/CreativeCloud/6.11.1.1.9/Adobe.CreativeCloud.installer.yaml manifests/a/Adobe/CreativeCloud/6.11.1.1.9@60d4a41c8fcc4abd4665beb4bfffae1f69d9a200 approved version missing from winget-pkgs; newer manifest found (needs review, not downloaded)"
+    },
+    {
+      "key": "w:adrienallard.fileconverter|2.2",
+      "winget_id": "AdrienAllard.FileConverter",
+      "slug": "adrienallard-fileconverter",
+      "version": "2.2",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/z/Zen-Team/Zen-Browser/1.25b/Zen-Team.Zen-Browser.installer.yaml",
-        "https://github.com/zen-browser/desktop/releases/download/1.25b/zen.installer.exe",
-        "https://github.com/zen-browser/desktop/releases/download/1.25b/zen.installer-arm64.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/AdrienAllard/FileConverter/2.2/AdrienAllard.FileConverter.installer.yaml",
+        "https://github.com/Tichau/FileConverter/releases/download/v2.2/FileConverter-2.2-x64-setup.msi"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1373,18 +1436,18 @@
       "evidence": ""
     },
     {
-      "key": "w:zerotier.zerotierone|1.16.2",
-      "winget_id": "ZeroTier.ZeroTierOne",
-      "slug": "zerotier-zerotierone",
-      "version": "1.16.2",
+      "key": "w:aegisub.aegisub|3.5.1",
+      "winget_id": "Aegisub.Aegisub",
+      "slug": "aegisub-aegisub",
+      "version": "3.5.1",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/z/ZeroTier/ZeroTierOne/1.16.2/ZeroTier.ZeroTierOne.installer.yaml",
-        "https://download.zerotier.com/RELEASES/1.16.2/dist/ZeroTierOne.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Aegisub/Aegisub/3.5.1/Aegisub.Aegisub.installer.yaml",
+        "https://github.com/TypesettingTools/Aegisub/releases/download/v3.5.1/Aegisub-3.5.1-x64.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1392,36 +1455,117 @@
       "evidence": ""
     },
     {
-      "key": "w:zettlr.zettlr|4.10.0",
-      "winget_id": "Zettlr.Zettlr",
-      "slug": "zettlr-zettlr",
+      "key": "w:agalwood.motrix|2.4.8",
+      "winget_id": "agalwood.Motrix",
+      "slug": "agalwood-motrix",
+      "version": "2.4.8",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/agalwood/Motrix/2.4.8/agalwood.Motrix.installer.yaml",
+        "https://github.com/agalwood/Motrix/releases/download/v2.4.8/Motrix-Setup-2.4.8.exe",
+        "https://github.com/agalwood/Motrix/releases/download/v2.4.8/Motrix-Setup-2.4.8-arm64.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:agilebits.1password|8.12.48.25",
+      "winget_id": "AgileBits.1Password",
+      "slug": "agilebits-1password",
+      "version": "8.12.48.25",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/AgileBits/1Password/8.12.48.25/AgileBits.1Password.installer.yaml",
+        "https://c.1password.com/dist/1P/win8/1PasswordSetup-8.12.48.msixbundle",
+        "https://c.1password.com/dist/1P/win8/1PasswordSetup-8.12.48.msi"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:aivarannamaa.thonny|5.0.1",
+      "winget_id": "AivarAnnamaa.Thonny",
+      "slug": "aivarannamaa-thonny",
+      "version": "5.0.1",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/AivarAnnamaa/Thonny/5.0.1/AivarAnnamaa.Thonny.installer.yaml",
+        "https://github.com/thonny/thonny/releases/download/v5.0.1/thonny-5.0.1-x64.exe",
+        "https://github.com/thonny/thonny/releases/download/v5.0.1/thonny-5.0.1-arm64.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:ajeetdsouza.zoxide|0.10.0",
+      "winget_id": "ajeetdsouza.zoxide",
+      "slug": "ajeetdsouza-zoxide",
+      "version": "0.10.0",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/ajeetdsouza/zoxide/0.10.0/ajeetdsouza.zoxide.installer.yaml",
+        "https://github.com/ajeetdsouza/zoxide/releases/download/v0.10.0/zoxide-0.10.0-x86_64-pc-windows-msvc.zip",
+        "https://github.com/ajeetdsouza/zoxide/releases/download/v0.10.0/zoxide-0.10.0-aarch64-pc-windows-msvc.zip"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:alacritty.alacritty|0.17.0",
+      "winget_id": "Alacritty.Alacritty",
+      "slug": "alacritty-alacritty",
+      "version": "0.17.0",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Alacritty/Alacritty/0.17.0/Alacritty.Alacritty.installer.yaml",
+        "https://github.com/alacritty/alacritty/releases/download/v0.17.0/Alacritty-v0.17.0-installer.msi"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:alagrede.znote|4.10.0",
+      "winget_id": "alagrede.znote",
+      "slug": "alagrede-znote",
       "version": "4.10.0",
-      "arch": "x64",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://github.com/Zettlr/Zettlr/releases/download/v4.10.0/Zettlr-4.10.0-x64.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:zettlr.zettlr|4.11.0",
-      "winget_id": "Zettlr.Zettlr",
-      "slug": "zettlr-zettlr",
-      "version": "4.11.0",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/z/Zettlr/Zettlr/4.11.0/Zettlr.Zettlr.installer.yaml",
-        "https://github.com/Zettlr/Zettlr/releases/download/v4.11.0/Zettlr-4.11.0-x64.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/alagrede/znote/4.10.0/alagrede.znote.installer.yaml",
+        "https://github.com/alagrede/znote-app/releases/download/v4.10.0/znote-Setup-4.10.0.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1429,18 +1573,18 @@
       "evidence": ""
     },
     {
-      "key": "w:zeussoftware.nglide|2.10",
-      "winget_id": "ZeusSoftware.nGlide",
-      "slug": "zeussoftware-nglide",
-      "version": "2.10",
+      "key": "w:alex313031.thorium.avx2|158.0.8127.41",
+      "winget_id": "Alex313031.Thorium.AVX2",
+      "slug": "alex313031-thorium-avx2",
+      "version": "158.0.8127.41",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/z/ZeusSoftware/nGlide/2.10/ZeusSoftware.nGlide.installer.yaml",
-        "https://www.zeus-software.com/files/nglide/nGlide210_setup.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Alex313031/Thorium/AVX2/158.0.8127.41/Alex313031.Thorium.AVX2.installer.yaml",
+        "https://github.com/gz83/thorium/releases/download/M158.0.8127.41/thorium_AVX2_mini_installer.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1448,20 +1592,18 @@
       "evidence": ""
     },
     {
-      "key": "w:zig.zig|0.17.1",
-      "winget_id": "zig.zig",
-      "slug": "zig-zig",
-      "version": "0.17.1",
+      "key": "w:alexanderkojevnikov.spek|0.8.5",
+      "winget_id": "AlexanderKojevnikov.Spek",
+      "slug": "alexanderkojevnikov-spek",
+      "version": "0.8.5",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/z/zig/zig/0.17.1/zig.zig.installer.yaml",
-        "https://ziglang.org/download/0.17.1/zig-x86-windows-0.17.1.zip",
-        "https://ziglang.org/download/0.17.1/zig-x86_64-windows-0.17.1.zip",
-        "https://ziglang.org/download/0.17.1/zig-aarch64-windows-0.17.1.zip"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/AlexanderKojevnikov/Spek/0.8.5/AlexanderKojevnikov.Spek.installer.yaml",
+        "https://github.com/alexkay/spek/releases/download/v0.8.5/spek-0.8.5-beta.msi"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1469,18 +1611,38 @@
       "evidence": ""
     },
     {
-      "key": "w:zimwiki.zim|0.77.0",
-      "winget_id": "Zimwiki.Zim",
-      "slug": "zimwiki-zim",
-      "version": "0.77.0",
+      "key": "w:alexx2000.doublecommander|1.2.11",
+      "winget_id": "alexx2000.DoubleCommander",
+      "slug": "alexx2000-doublecommander",
+      "version": "1.2.11",
+      "arch": "neutral,x64",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/alexx2000/DoubleCommander/1.2.11/alexx2000.DoubleCommander.installer.yaml",
+        "https://github.com/doublecmd/doublecmd/releases/download/v1.2.11/doublecmd-1.2.11.i386-win32.msi",
+        "https://github.com/doublecmd/doublecmd/releases/download/v1.2.11/doublecmd-1.2.11.x86_64-win64.msi"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:amazon.awscli|2.43.1",
+      "winget_id": "Amazon.AWSCLI",
+      "slug": "amazon-awscli",
+      "version": "2.43.1",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/z/Zimwiki/Zim/0.77.0/Zimwiki.Zim.installer.yaml",
-        "https://zim-wiki.org/downloads/zim-desktop-wiki-0.77.0-setup-w64_x86.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Amazon/AWSCLI/2.43.1/Amazon.AWSCLI.installer.yaml",
+        "https://awscli.amazonaws.com/AWSCLIV2-2.43.1.msi"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1488,18 +1650,19 @@
       "evidence": ""
     },
     {
-      "key": "w:zoom.zoom|7.2.51704",
-      "winget_id": "Zoom.Zoom",
-      "slug": "zoom",
-      "version": "7.2.51704",
+      "key": "w:amazon.corretto.11.jdk|11.0.33.1",
+      "winget_id": "Amazon.Corretto.11.JDK",
+      "slug": "amazon-corretto-11-jdk",
+      "version": "11.0.33.1",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/z/Zoom/Zoom/7.2.51704/Zoom.Zoom.installer.yaml",
-        "https://zoom.us/client/7.2.5.51704/ZoomInstallerFull.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Amazon/Corretto/11/JDK/11.0.33.1/Amazon.Corretto.11.JDK.installer.yaml",
+        "https://corretto.aws/downloads/resources/11.0.33.1.1/amazon-corretto-11.0.33.1.1-windows-x86.msi",
+        "https://corretto.aws/downloads/resources/11.0.33.1.1/amazon-corretto-11.0.33.1.1-windows-x64.msi"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1507,18 +1670,18 @@
       "evidence": ""
     },
     {
-      "key": "w:zulertechnology.deskin|3.3.3.0",
-      "winget_id": "ZulerTechnology.DeskIn",
-      "slug": "zulertechnology-deskin",
-      "version": "3.3.3.0",
+      "key": "w:amazon.corretto.17.jdk|17.0.21.1",
+      "winget_id": "Amazon.Corretto.17.JDK",
+      "slug": "amazon-corretto-17-jdk",
+      "version": "17.0.21.1",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/z/ZulerTechnology/DeskIn/3.3.3.0/ZulerTechnology.DeskIn.installer.yaml",
-        "https://dl.deskin.io/windows/DeskIn_Setup_v3.3.3.0_x64.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Amazon/Corretto/17/JDK/17.0.21.1/Amazon.Corretto.17.JDK.installer.yaml",
+        "https://corretto.aws/downloads/resources/17.0.21.1.2/amazon-corretto-17.0.21.1.2-windows-x64.msi"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1526,19 +1689,18 @@
       "evidence": ""
     },
     {
-      "key": "w:zulip.zulip|5.14.3",
-      "winget_id": "Zulip.Zulip",
-      "slug": "zulip-zulip",
-      "version": "5.14.3",
+      "key": "w:amazon.corretto.21.jdk|21.0.13.1",
+      "winget_id": "Amazon.Corretto.21.JDK",
+      "slug": "amazon-corretto-21-jdk",
+      "version": "21.0.13.1",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/z/Zulip/Zulip/5.14.3/Zulip.Zulip.installer.yaml",
-        "https://github.com/zulip/zulip-desktop/releases/download/v5.14.3/Zulip-5.14.3-x64.msi",
-        "https://github.com/zulip/zulip-desktop/releases/download/v5.14.3/Zulip-Web-Setup-5.14.3.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Amazon/Corretto/21/JDK/21.0.13.1/Amazon.Corretto.21.JDK.installer.yaml",
+        "https://corretto.aws/downloads/resources/21.0.13.1.2/amazon-corretto-21.0.13.1.2-windows-x64.msi"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1546,17 +1708,18 @@
       "evidence": ""
     },
     {
-      "key": "s:genspark-genoffice|0.13.886",
-      "winget_id": "",
-      "slug": "genspark-genoffice",
-      "version": "0.13.886",
-      "arch": "x64",
+      "key": "w:amazon.corretto.25.jdk|25.0.5.1",
+      "winget_id": "Amazon.Corretto.25.JDK",
+      "slug": "amazon-corretto-25-jdk",
+      "version": "25.0.5.1",
+      "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://github.com/genspark-ai/genoffice/releases/download/v0.13.886/GenOfficeSetup-v0.13.886-x64.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Amazon/Corretto/25/JDK/25.0.5.1/Amazon.Corretto.25.JDK.installer.yaml",
+        "https://corretto.aws/downloads/resources/25.0.5.1.2/amazon-corretto-25.0.5.1.2-windows-x64.msi"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1564,18 +1727,19 @@
       "evidence": ""
     },
     {
-      "key": "s:mpv|0.42.0",
-      "winget_id": "",
-      "slug": "mpv",
-      "version": "0.42.0",
-      "arch": "x64,arm64",
+      "key": "w:amazon.corretto.8.jdk|1.8.0.514",
+      "winget_id": "Amazon.Corretto.8.JDK",
+      "slug": "amazon-corretto-8-jdk",
+      "version": "1.8.0.514",
+      "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://github.com/mpv-player/mpv/releases/download/v0.42.0/mpv-v0.42.0-x86_64-pc-windows-msvc.zip",
-        "https://github.com/mpv-player/mpv/releases/download/v0.42.0/mpv-v0.42.0-aarch64-pc-windows-msvc.zip"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Amazon/Corretto/8/JDK/1.8.0.514/Amazon.Corretto.8.JDK.installer.yaml",
+        "https://corretto.aws/downloads/resources/8.514.01.1/amazon-corretto-8.514.01.1-windows-x86-jdk.msi",
+        "https://corretto.aws/downloads/resources/8.514.01.1/amazon-corretto-8.514.01.1-windows-x64-jdk.msi"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1583,17 +1747,18 @@
       "evidence": ""
     },
     {
-      "key": "s:storytold-cadcraft|0.20.1",
-      "winget_id": "",
-      "slug": "storytold-cadcraft",
-      "version": "0.20.1",
-      "arch": "x64",
+      "key": "w:amazon.games|3.0.9700.3",
+      "winget_id": "Amazon.Games",
+      "slug": "amazon-games",
+      "version": "3.0.9700.3",
+      "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-windows-x64-portable.zip"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Amazon/Games/3.0.9700.3/Amazon.Games.installer.yaml",
+        "https://download.amazongames.com/AmazonGamesSetup.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1601,17 +1766,21 @@
       "evidence": ""
     },
     {
-      "key": "s:storytold-craft-anything|0.6.1",
-      "winget_id": "",
-      "slug": "storytold-craft-anything",
-      "version": "0.6.1",
-      "arch": "x64",
+      "key": "w:amazon.kiro|1.6.8",
+      "winget_id": "Amazon.Kiro",
+      "slug": "amazon-kiro",
+      "version": "1.6.8",
+      "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://github.com/storytold/craft-anything/releases/download/v0.6.1/craft-anything-0.6.1-windows-x64-portable.zip"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Amazon/Kiro/1.6.8/Amazon.Kiro.installer.yaml",
+        "https://prod.download.desktop.kiro.dev/releases/stable/win32-x64/signed/1.6.8/kiro-ide-1.6.8-stable-win32-x64.exe",
+        "https://prod.download.desktop.kiro.dev/releases/stable/win32-x64/signed/1.6.8/kiro-ide-1.6.8-stable-win32-x64-system.exe",
+        "https://prod.download.desktop.kiro.dev/releases/stable/win32-arm64/signed/1.6.8/kiro-ide-1.6.8-stable-win32-arm64.exe",
+        "https://prod.download.desktop.kiro.dev/releases/stable/win32-arm64/signed/1.6.8/kiro-ide-1.6.8-stable-win32-arm64-system.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1619,17 +1788,18 @@
       "evidence": ""
     },
     {
-      "key": "s:storytold-craft-launcher|0.19.2",
-      "winget_id": "",
-      "slug": "storytold-craft-launcher",
-      "version": "0.19.2",
-      "arch": "x64",
+      "key": "w:amazon.sam-cli|1.174.1",
+      "winget_id": "Amazon.SAM-CLI",
+      "slug": "amazon-sam-cli",
+      "version": "1.174.1",
+      "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://github.com/storytold/craft-launcher/releases/download/v0.19.2/artcraft-launcher-0.19.2-windows-x64-portable.zip"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Amazon/SAM-CLI/1.174.1/Amazon.SAM-CLI.installer.yaml",
+        "https://github.com/aws/aws-sam-cli/releases/download/v1.174.1/AWS_SAM_CLI_64_PY3.msi"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1637,17 +1807,18 @@
       "evidence": ""
     },
     {
-      "key": "s:storytold-deckcraft|0.18.1",
-      "winget_id": "",
-      "slug": "storytold-deckcraft",
-      "version": "0.18.1",
-      "arch": "x64",
+      "key": "w:amd.amdsoftwarecloudedition|23.Q3",
+      "winget_id": "AMD.AMDSoftwareCloudEdition",
+      "slug": "amd-amdsoftwarecloudedition",
+      "version": "23.Q3",
+      "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://github.com/storytold/deckcraft/releases/download/v0.18.1/deckcraft-0.18.1-windows-x64-portable.zip"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/AMD/AMDSoftwareCloudEdition/23.Q3/AMD.AMDSoftwareCloudEdition.installer.yaml",
+        "https://go.microsoft.com/fwlink/"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1655,17 +1826,18 @@
       "evidence": ""
     },
     {
-      "key": "s:storytold-designcraft|0.20.1",
-      "winget_id": "",
-      "slug": "storytold-designcraft",
-      "version": "0.20.1",
-      "arch": "x64",
+      "key": "w:anaconda.anaconda3|2026.07-1",
+      "winget_id": "Anaconda.Anaconda3",
+      "slug": "anaconda-anaconda3",
+      "version": "2026.07-1",
+      "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://github.com/storytold/designcraft/releases/download/v0.20.1/designcraft-0.20.1-windows-x64-portable.zip"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Anaconda/Anaconda3/2026.07-1/Anaconda.Anaconda3.installer.yaml",
+        "https://repo.anaconda.com/archive/Anaconda3-2026.07-1-Windows-x86_64.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1673,17 +1845,18 @@
       "evidence": ""
     },
     {
-      "key": "s:storytold-effectcraft|0.24.1",
-      "winget_id": "",
-      "slug": "storytold-effectcraft",
-      "version": "0.24.1",
-      "arch": "x64",
+      "key": "w:anaconda.miniconda3|latest",
+      "winget_id": "Anaconda.Miniconda3",
+      "slug": "anaconda-miniconda3",
+      "version": "latest",
+      "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://github.com/storytold/effectcraft/releases/download/v0.24.1/effectcraft-0.24.1-windows-x64-portable.zip"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Anaconda/Miniconda3/py314_26.10.0-0/Anaconda.Miniconda3.installer.yaml",
+        "https://repo.anaconda.com/miniconda/Miniconda3-py314_26.10.0-0-Windows-x86_64.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1691,17 +1864,18 @@
       "evidence": ""
     },
     {
-      "key": "s:storytold-figcraft|0.18.1",
-      "winget_id": "",
-      "slug": "storytold-figcraft",
-      "version": "0.18.1",
-      "arch": "x64",
+      "key": "w:andrewiethoff.exactaudiocopy|1.8",
+      "winget_id": "AndreWiethoff.ExactAudioCopy",
+      "slug": "andrewiethoff-exactaudiocopy",
+      "version": "1.8",
+      "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-windows-x64-portable.zip"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/AndreWiethoff/ExactAudioCopy/1.8/AndreWiethoff.ExactAudioCopy.installer.yaml",
+        "https://www.exactaudiocopy.de/eac-1.8.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1709,17 +1883,18 @@
       "evidence": ""
     },
     {
-      "key": "s:storytold-filmcraft|0.20.1",
-      "winget_id": "",
-      "slug": "storytold-filmcraft",
-      "version": "0.20.1",
-      "arch": "x64",
+      "key": "w:angryziber.angryipscanner|3.12.2",
+      "winget_id": "angryziber.AngryIPScanner",
+      "slug": "angryziber-angryipscanner",
+      "version": "3.12.2",
+      "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-windows-x64-portable.zip"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/angryziber/AngryIPScanner/3.12.2/angryziber.AngryIPScanner.installer.yaml",
+        "https://github.com/angryip/ipscan/releases/download/3.12.2/ipscan-3.12.2-setup.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1727,179 +1902,19 @@
       "evidence": ""
     },
     {
-      "key": "s:storytold-gridcraft|0.19.1",
-      "winget_id": "",
-      "slug": "storytold-gridcraft",
-      "version": "0.19.1",
-      "arch": "x64",
+      "key": "w:anki.anki|26.09.5",
+      "winget_id": "Anki.Anki",
+      "slug": "anki-anki",
+      "version": "26.09.5",
+      "arch": "neutral,x64",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://github.com/storytold/gridcraft/releases/download/v0.19.1/gridcraft-0.19.1-windows-x64-portable.zip"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "s:storytold-lightcraft|0.21.1",
-      "winget_id": "",
-      "slug": "storytold-lightcraft",
-      "version": "0.21.1",
-      "arch": "x64",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-windows-x64-portable.zip"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "s:storytold-pdfcraft|0.21.1",
-      "winget_id": "",
-      "slug": "storytold-pdfcraft",
-      "version": "0.21.1",
-      "arch": "x64",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://github.com/storytold/pdfcraft/releases/download/v0.21.1/pdfcraft-0.21.1-windows-x64-portable.zip"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "s:storytold-photocraft|0.23.1",
-      "winget_id": "",
-      "slug": "storytold-photocraft",
-      "version": "0.23.1",
-      "arch": "x64",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://github.com/storytold/photocraft/releases/download/v0.23.1/photocraft-0.23.1-windows-x64-portable.zip"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "s:storytold-soundcraft|0.20.1",
-      "winget_id": "",
-      "slug": "storytold-soundcraft",
-      "version": "0.20.1",
-      "arch": "x64",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://github.com/storytold/soundcraft/releases/download/v0.20.1/soundcraft-0.20.1-windows-x64-portable.zip"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "s:storytold-texturecraft|0.6.1",
-      "winget_id": "",
-      "slug": "storytold-texturecraft",
-      "version": "0.6.1",
-      "arch": "x64",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://github.com/storytold/texturecraft/releases/download/v0.6.1/texturecraft-0.6.1-windows-x64-portable.zip"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "s:storytold-vectorcraft|0.24.1",
-      "winget_id": "",
-      "slug": "storytold-vectorcraft",
-      "version": "0.24.1",
-      "arch": "x64",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://github.com/storytold/vectorcraft/releases/download/v0.24.1/vectorcraft-0.24.1-windows-x64-portable.zip"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "s:storytold-wordcraft|0.18.1",
-      "winget_id": "",
-      "slug": "storytold-wordcraft",
-      "version": "0.18.1",
-      "arch": "x64",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://github.com/storytold/wordcraft/releases/download/v0.18.1/wordcraft-0.18.1-windows-x64-portable.zip"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "s:vinacad-2026-7-4|26.7.4",
-      "winget_id": "",
-      "slug": "vinacad-2026-7-4",
-      "version": "26.7.4",
-      "arch": "x64",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://vinacad.s3.ap-northeast-1.amazonaws.com/products/all/VinaCAD_2026.7.4.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "s:vinacad-2026-9-1|26.9.1",
-      "winget_id": "",
-      "slug": "vinacad-2026-9-1",
-      "version": "26.9.1",
-      "arch": "x64",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://vinacad.s3.ap-northeast-1.amazonaws.com/products/all/VinaCAD_2026.9.1.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Anki/Anki/26.09.5/Anki.Anki.installer.yaml",
+        "https://github.com/ankitects/anki/releases/download/26.09.5/anki-26.09.5-win-x64.msi",
+        "https://github.com/ankitects/anki/releases/download/26.09.5/anki-26.09.5-win-arm64.msi"
       ],
       "candidate_version": "",
       "candidate_url": "",
