@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "tool_version": "1.1.0",
-  "checked_at": "2026-12-18T15:42:32.6013174Z",
+  "checked_at": "2026-12-18T20:11:15.7874106Z",
   "enabled": true,
   "config_from_server": true,
   "config": {
@@ -11,12 +11,12 @@
     "concurrency_per_host": 2,
     "run_now_after": ""
   },
-  "ran_probe": true,
+  "ran_probe": false,
   "last_probe_at": "2026-12-18T15:42:32.6013174Z",
   "catalog_revision": 414,
-  "total_keys": 1016,
-  "hidden": 40,
-  "cycle_position": 106,
+  "total_keys": 0,
+  "hidden": 0,
+  "cycle_position": 0,
   "error": "",
   "pages": {
     "catalog_revision": 414,
@@ -1091,6 +1091,46 @@
   ],
   "heals": [
     {
+      "vkey": "w:adobe.creativecloud|6.11.0.478.6",
+      "slug": "adobe-creativecloud",
+      "winget_id": "Adobe.CreativeCloud",
+      "version": "6.11.0.478.6",
+      "kind": "winget_newer",
+      "url": "https://prod-rel-ffc-ccm.oobesaas.adobe.com/adobe-ffc-external/core/v1/wam/download?sapCode=KCCC&wamFeature=nuj-live",
+      "sha256": "b42469fa137cdb033385b48a1be303581b5d3b9fce195d88c65e8301a340cfb5",
+      "size": 3389608,
+      "signer_subject": "CN=Adobe Inc., OU=AAM 256, O=Adobe Inc., L=San Jose, S=ca, C=US, SERIALNUMBER=2748129, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
+      "signer_thumbprint": "D782F88F1BB6E0ADC3E9E98A0BADA643FD7F1E5D",
+      "final_host": "prod-rel-ffc-ccm.oobesaas.adobe.com",
+      "hosts": [
+        "prod-rel-ffc-ccm.oobesaas.adobe.com"
+      ],
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Adobe Inc., OU=AAM 256, O=Adobe Inc., L=San Jose, S=ca, C=US, SERIALNUMBER=2748129, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US\"; cùng chứng chỉ với bản tham chiếu 6.11.0.478.6 (harvest, thumbprint trùng); 3.2 MB (tham chiếu 3.2 MB)",
+      "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Adobe/CreativeCloud/6.11.0.478.6/Adobe.CreativeCloud.installer.yaml",
+      "candidate_version": "6.11.1.1.9",
+      "checked_at": "2026-12-18T18:59:22.7348118Z"
+    },
+    {
+      "vkey": "w:anthropic.claudecode|2.1.334",
+      "slug": "anthropic-claudecode",
+      "winget_id": "Anthropic.ClaudeCode",
+      "version": "2.1.334",
+      "kind": "winget_newer",
+      "url": "https://downloads.claude.ai/claude-code-releases/2.1.350/win32-x64/claude.exe",
+      "sha256": "e368066772bf3fa0489a586d965cd6317036aed1fea0ac6139b854629b0ba876",
+      "size": 319077536,
+      "signer_subject": "CN=\"Anthropic, PBC\", O=\"Anthropic, PBC\", L=San Francisco, S=California, C=US, SERIALNUMBER=4860621, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
+      "signer_thumbprint": "60C2D9C51F09822FFF4F194DE9EEDB67451292D1",
+      "final_host": "downloads.claude.ai",
+      "hosts": [
+        "downloads.claude.ai"
+      ],
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=\"Anthropic, PBC\", O=\"Anthropic, PBC\", L=San Francisco, S=California, C=US, SERIALNUMBER=4860621, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US\"; cùng chứng chỉ với bản tham chiếu 2.1.351 (winget, thumbprint trùng); 304.3 MB (tham chiếu 304.3 MB)",
+      "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Anthropic/ClaudeCode/2.1.334/Anthropic.ClaudeCode.installer.yaml",
+      "candidate_version": "2.1.350",
+      "checked_at": "2026-12-18T18:59:22.7348118Z"
+    },
+    {
       "vkey": "w:anydesk.anydesk|9.8.4",
       "slug": "anydesk",
       "winget_id": "AnyDesk.AnyDesk",
@@ -1148,6 +1188,25 @@
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Argotronic/ArgusMonitor/7.5.1.3200/Argotronic.ArgusMonitor.installer.yaml",
       "candidate_version": "7.5.1.3202",
       "checked_at": "2026-12-18T08:24:07.2889712Z"
+    },
+    {
+      "vkey": "w:autodesk.fusion|2707.1.23",
+      "slug": "autodesk-fusion",
+      "winget_id": "Autodesk.Fusion",
+      "version": "2707.1.23",
+      "kind": "same_url_new_hash",
+      "url": "https://dl.appstreaming.autodesk.com/production/installers/Fusion%20Client%20Downloader.exe",
+      "sha256": "239b212063320a604d4598ccdb95f2bc509490a9145abff694053dc2fd9a733c",
+      "size": 13652896,
+      "signer_subject": "CN=\"Autodesk, Inc.\", O=\"Autodesk, Inc.\", L=San Francisco, S=California, C=US",
+      "signer_thumbprint": "4A9E6CD4B967ACFF54EC7D3213C061F925682B54",
+      "final_host": "dl.appstreaming.autodesk.com",
+      "hosts": [
+        "dl.appstreaming.autodesk.com"
+      ],
+      "evidence_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới); Authenticode hợp lệ, ký bởi \"CN=\"Autodesk, Inc.\", O=\"Autodesk, Inc.\", L=San Francisco, S=California, C=US\"; cùng chứng chỉ với bản tham chiếu 2706.1.17 (harvest, thumbprint trùng); 13.0 MB (tham chiếu 13.0 MB)",
+      "from_url": "https://dl.appstreaming.autodesk.com/production/installers/Fusion%20Client%20Downloader.exe",
+      "checked_at": "2026-12-18T18:59:22.7348118Z"
     },
     {
       "vkey": "w:bitsum.processlasso|19.1.0.46",
@@ -1365,10 +1424,10 @@
       "hosts": [
         "gamedownloads.rockstargames.com"
       ],
-      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=\"Rockstar Games, Inc.\", OU=Rockstar Partners, O=\"Rockstar Games, Inc.\", L=New York, S=New York, C=US\"; SHA-256 trùng manifest winget-pkgs bản 1.0.111.3202; 105.5 MB",
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=\"Rockstar Games, Inc.\", OU=Rockstar Partners, O=\"Rockstar Games, Inc.\", L=New York, S=New York, C=US\"; cùng chứng chỉ với bản tham chiếu 1.0.111.3202 (winget, thumbprint trùng); 105.5 MB (tham chiếu 105.5 MB)",
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RockstarGames/Launcher/1.0.110.3150/RockstarGames.Launcher.installer.yaml",
       "candidate_version": "1.0.111.3202",
-      "checked_at": "2026-12-16T22:15:28.515244Z"
+      "checked_at": "2026-12-18T18:59:22.7348118Z"
     },
     {
       "vkey": "w:sibersystems.goodsync|12.11.14.4",
@@ -1388,7 +1447,7 @@
       ],
       "evidence_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới); Authenticode hợp lệ, ký bởi \"CN=Siber Systems, O=Siber Systems, S=Virginia, C=US\"; cùng chứng chỉ với bản tham chiếu 12.11.14.4 (pin, thumbprint trùng); 79.9 MB (tham chiếu 79.7 MB)",
       "from_url": "https://www.goodsync.com/download/GoodSync-vsub-Setup.exe",
-      "checked_at": "2026-12-16T22:15:28.515244Z"
+      "checked_at": "2026-12-18T18:59:22.7348118Z"
     },
     {
       "vkey": "w:softdeluxe.freedownloadmanager|6.36.0.7128",
@@ -1408,7 +1467,7 @@
       "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"E=administrator@softdeluxe.com, CN=Softdeluxe LLC, O=Softdeluxe LLC, L=Minsk, S=Minsk, C=BY\"; cùng chứng chỉ với bản tham chiếu 6.36.0.7128 (pin, thumbprint trùng); 51.6 MB (tham chiếu 49.8 MB)",
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/SoftDeluxe/FreeDownloadManager/6.36.0.7128/SoftDeluxe.FreeDownloadManager.installer.yaml",
       "candidate_version": "6.37.0.7199",
-      "checked_at": "2026-12-16T22:15:28.515244Z"
+      "checked_at": "2026-12-18T18:59:22.7348118Z"
     },
     {
       "vkey": "w:softperfect.networkscanner|26.9",
@@ -1513,6 +1572,24 @@
   ],
   "heal_blocked": [
     {
+      "vkey": "w:anytxt.anytxtsearcher|1.3.2477",
+      "slug": "anytxt-anytxtsearcher",
+      "version": "1.3.2477",
+      "reason_vi": "NGUY HIỂM — NGƯỜI KÝ ĐỔI: bản tham chiếu \"CN=CBEWIN TECH LIMITED, O=CBEWIN TECH LIMITED, S=Hong Kong, C=HK, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=HK, SERIALNUMBER=3189800\", tệp mới \"CN=CBEWIN TECH LIMITED, O=CBEWIN TECH LIMITED, S=Hong Kong SAR, C=CN, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Hong Kong SAR, OID.1.3.6.1.4.1.311.60.2.1.3=CN, SERIALNUMBER=74416861\" tại https://sourceforge.net/projects/anytxt/files/Anytxt_1.3.2477_Windows_X86_64.exe/download. Không tự chữa, cần chủ xem."
+    },
+    {
+      "vkey": "w:axcrypt.axcrypt|2.1.1693.0",
+      "slug": "axcrypt-axcrypt",
+      "version": "2.1.1693.0",
+      "reason_vi": "không sinh được link thay thế cho lỗi \"HTTP 404\" (winget-pkgs chưa có bản mới hơn 2.1.1693.0)"
+    },
+    {
+      "vkey": "w:bandisoft.bandizip|7.47",
+      "slug": "bandisoft-bandizip",
+      "version": "7.47",
+      "reason_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới): kích thước bất thường (12.0 MB, bản tham chiếu 7.1 MB, lệch quá ±50 %) (SHA-256 57dd0361b19f3a3ab15a7339cbdcbd77acc5d5c119afe5ec3fcd36ba4df7f026, 12.0 MB)"
+    },
+    {
       "vkey": "w:delugeteam.deluge|2.2.0",
       "slug": "delugeteam-deluge",
       "version": "2.2.0",
@@ -1546,7 +1623,7 @@
       "vkey": "w:microsoft.sysinternals.autoruns|14.3",
       "slug": "microsoft-sysinternals-autoruns",
       "version": "14.3",
-      "reason_vi": "bộ cài là tệp zip: không có chữ ký Authenticode để kiểm người phát hành, không tự chữa (chủ xem SHA-256 mới rồi duyệt tay)"
+      "reason_vi": "installer của manifest winget-pkgs bản mới hơn: tệp không có chữ ký Authenticode hợp lệ (UnknownError) (SHA-256 986a89d58b44018deac4ea960575dc3a2b895b790e2c181219748898543455ad, 3.2 MB)"
     },
     {
       "vkey": "w:microsoft.sysinternals.processmonitor|4.13",
