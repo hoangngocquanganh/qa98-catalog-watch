@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-19T07:59:24.6787032Z",
+  "updated_at": "2026-12-19T18:30:43.0308256Z",
   "last_run": {
-    "at": "2026-12-19T07:59:24.6787032Z",
-    "seconds": 32,
-    "failing": 49,
-    "healed": 27,
+    "at": "2026-12-19T18:30:43.0308256Z",
+    "seconds": 21,
+    "failing": 50,
+    "healed": 28,
     "blocked": 22,
-    "downloads": 27,
-    "downloaded_mb": 2112,
+    "downloads": 20,
+    "downloaded_mb": 805,
     "harvested": 0,
     "anchors": 471
   },
@@ -210,6 +210,26 @@
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/Clockify/Clockify/2.4.4/Clockify.Clockify.installer.yaml",
       "candidate_version": "2.4.5",
       "checked_at": "2026-12-18T08:24:07.2889712Z"
+    },
+    {
+      "vkey": "w:deepl.deepl|26.11.2",
+      "slug": "deepl-deepl",
+      "winget_id": "DeepL.DeepL",
+      "version": "26.11.2",
+      "kind": "winget_newer",
+      "url": "https://appdownload.deepl.com/windows/0install/DeepLSetup.exe",
+      "sha256": "c0a01c1361213d505fda9feb17dadd3b2a534a0a90bc86b62bc80e760da333b6",
+      "size": 4795096,
+      "signer_subject": "E=eric.kruse@deepl.com, CN=DeepL SE, O=DeepL SE, STREET=Maarweg 165, L=Koeln, S=Nordrhein-Westfalen, C=DE, OID.1.3.6.1.4.1.311.60.2.1.1=Koeln, OID.1.3.6.1.4.1.311.60.2.1.2=Nordrhein-Westfalen, OID.1.3.6.1.4.1.311.60.2.1.3=DE, SERIALNUMBER=HRB 104617, OID.2.5.4.15=Private Organization",
+      "signer_thumbprint": "34BF691C9E1D0018F5C59DA02661040C1EAD6BE4",
+      "final_host": "appdownload.deepl.com",
+      "hosts": [
+        "appdownload.deepl.com"
+      ],
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"E=eric.kruse@deepl.com, CN=DeepL SE, O=DeepL SE, STREET=Maarweg 165, L=Koeln, S=Nordrhein-Westfalen, C=DE, OID.1.3.6.1.4.1.311.60.2.1.1=Koeln, OID.1.3.6.1.4.1.311.60.2.1.2=Nordrhein-Westfalen, OID.1.3.6.1.4.1.311.60.2.1.3=DE, SERIALNUMBER=HRB 104617, OID.2.5.4.15=Private Organization\"; cùng chứng chỉ với bản tham chiếu 26.10.1 (harvest, thumbprint trùng); 4.6 MB (tham chiếu 4.6 MB)",
+      "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DeepL/DeepL/26.11.2/DeepL.DeepL.installer.yaml",
+      "candidate_version": "26.12.2",
+      "checked_at": "2026-12-19T18:30:43.0308256Z"
     },
     {
       "vkey": "w:freeplane.freeplane|1.13.5",
@@ -636,7 +656,7 @@
       "vkey": "w:nikse.subtitleedit|5.4.0",
       "slug": "nikse-subtitleedit",
       "version": "5.4.0",
-      "reason_vi": "không sinh được link thay thế cho lỗi \"winget manifest missing\" (winget-pkgs chưa có bản mới hơn 5.4.0)"
+      "reason_vi": "installer của manifest winget-pkgs bản mới hơn: tệp không có chữ ký Authenticode hợp lệ (NotSigned) (SHA-256 1f99f2807df3fa463d458dc937bb92d80740671316bcd08d5c910d319aa7807b, 59.8 MB)"
     },
     {
       "vkey": "w:passmark.performancetest|11.1.1014.0",
