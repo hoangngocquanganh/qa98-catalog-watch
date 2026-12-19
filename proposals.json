@@ -2,7 +2,7 @@
   "schema": 1,
   "untrusted": true,
   "baseRevision": 414,
-  "generated_at": "2026-12-19T08:42:03.7342918Z",
+  "generated_at": "2026-12-19T14:44:32.6403215Z",
   "items": [
     {
       "key": "w:adobe.creativecloud|6.11.0.478.6",
@@ -910,6 +910,174 @@
       "evidence": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/u/Ubisoft/Connect/175.4.0.13459/Ubisoft.Connect.installer.yaml manifests/u/Ubisoft/Connect/175.4.0.13459@282bb6e374361ceea6c2fd701593533671b4bb79 approved version missing from winget-pkgs; newer manifest found (needs review, not downloaded)"
     },
     {
+      "key": "w:microsoft.vcredist.2005.x64|8.0.61000",
+      "winget_id": "Microsoft.VCRedist.2005.x64",
+      "slug": "microsoft-vcredist-2005-x64",
+      "version": "8.0.61000",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/VCRedist/2005/x64/8.0.61000/Microsoft.VCRedist.2005.x64.installer.yaml",
+        "https://download.microsoft.com/download/8/B/4/8B42259F-5D70-43F4-AC2E-4B208FD8D66A/vcredist_x64.EXE",
+        "https://download.microsoft.com/download/1/6/7/167A16B9-61F1-4DCF-8E59-3A60D38507CA/vcredist_x64.EXE",
+        "https://download.microsoft.com/download/5/3/7/5379AA9F-6172-4A56-A968-6FC80C9A201D/vcredist_x64.EXE",
+        "https://download.microsoft.com/download/5/D/A/5DA273D6-C1CB-4F1C-90C0-73B5263E0AC7/vcredist_x64.EXE",
+        "https://download.microsoft.com/download/3/7/5/3755033D-C8D8-4B88-9DC9-B666BEA33349/vcredist_x64.EXE",
+        "https://download.microsoft.com/download/E/A/5/EA5A3F64-0347-404B-8E26-3067207C8FA2/vcredist_x64.EXE",
+        "https://download.microsoft.com/download/1/E/4/1E4D029E-1D34-4CA8-B269-2CFEB91BD066/vcredist_x64.EXE",
+        "https://download.microsoft.com/download/4/A/2/4A22001F-FA3B-4C13-BF4E-42EC249D51C4/vcredist_x64.EXE",
+        "https://download.microsoft.com/download/1/1/3/1131962C-70D7-41B8-B093-7B215D192619/vcredist_x64.EXE"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:microsoft.vcredist.2005.x86|8.0.61001",
+      "winget_id": "Microsoft.VCRedist.2005.x86",
+      "slug": "microsoft-vcredist-2005-x86",
+      "version": "8.0.61001",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/VCRedist/2005/x86/8.0.61001/Microsoft.VCRedist.2005.x86.installer.yaml",
+        "https://download.microsoft.com/download/8/B/4/8B42259F-5D70-43F4-AC2E-4B208FD8D66A/vcredist_x86.EXE",
+        "https://download.microsoft.com/download/1/6/7/167A16B9-61F1-4DCF-8E59-3A60D38507CA/vcredist_x86.EXE",
+        "https://download.microsoft.com/download/5/3/7/5379AA9F-6172-4A56-A968-6FC80C9A201D/vcredist_x86.EXE",
+        "https://download.microsoft.com/download/5/D/A/5DA273D6-C1CB-4F1C-90C0-73B5263E0AC7/vcredist_x86.EXE",
+        "https://download.microsoft.com/download/3/7/5/3755033D-C8D8-4B88-9DC9-B666BEA33349/vcredist_x86.EXE",
+        "https://download.microsoft.com/download/E/A/5/EA5A3F64-0347-404B-8E26-3067207C8FA2/vcredist_x86.EXE",
+        "https://download.microsoft.com/download/1/E/4/1E4D029E-1D34-4CA8-B269-2CFEB91BD066/vcredist_x86.EXE",
+        "https://download.microsoft.com/download/4/A/2/4A22001F-FA3B-4C13-BF4E-42EC249D51C4/vcredist_x86.EXE",
+        "https://download.microsoft.com/download/1/1/3/1131962C-70D7-41B8-B093-7B215D192619/vcredist_x86.EXE"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:microsoft.vcredist.2008.x64|9.0.30729.6161",
+      "winget_id": "Microsoft.VCRedist.2008.x64",
+      "slug": "microsoft-vcredist-2008-x64",
+      "version": "9.0.30729.6161",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/VCRedist/2008/x64/9.0.30729.6161/Microsoft.VCRedist.2008.x64.installer.yaml",
+        "https://download.microsoft.com/download/5/D/8/5D8C65CB-C849-4025-8E95-C3966CAFD8AE/vcredist_x64.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:microsoft.vcredist.2008.x86|9.0.30729.6161",
+      "winget_id": "Microsoft.VCRedist.2008.x86",
+      "slug": "microsoft-vcredist-2008-x86",
+      "version": "9.0.30729.6161",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/VCRedist/2008/x86/9.0.30729.6161/Microsoft.VCRedist.2008.x86.installer.yaml",
+        "https://download.microsoft.com/download/5/D/8/5D8C65CB-C849-4025-8E95-C3966CAFD8AE/vcredist_x86.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:microsoft.vcredist.2010.x64|10.0.40219",
+      "winget_id": "Microsoft.VCRedist.2010.x64",
+      "slug": "microsoft-vcredist-2010-x64",
+      "version": "10.0.40219",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/VCRedist/2010/x64/10.0.40219/Microsoft.VCRedist.2010.x64.installer.yaml",
+        "https://download.microsoft.com/download/1/6/5/165255E7-1014-4D0A-B094-B6A430A6BFFC/vcredist_x64.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:microsoft.vcredist.2010.x86|10.0.40219",
+      "winget_id": "Microsoft.VCRedist.2010.x86",
+      "slug": "microsoft-vcredist-2010-x86",
+      "version": "10.0.40219",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/VCRedist/2010/x86/10.0.40219/Microsoft.VCRedist.2010.x86.installer.yaml",
+        "https://download.microsoft.com/download/1/6/5/165255E7-1014-4D0A-B094-B6A430A6BFFC/vcredist_x86.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:microsoft.vcredist.2012.x64|11.0.61030.0",
+      "winget_id": "Microsoft.VCRedist.2012.x64",
+      "slug": "microsoft-vcredist-2012-x64",
+      "version": "11.0.61030.0",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/VCRedist/2012/x64/11.0.61030.0/Microsoft.VCRedist.2012.x64.installer.yaml",
+        "https://download.microsoft.com/download/1/6/B/16B06F60-3B20-4FF2-B699-5E9B7962F9AE/VSU_4/vcredist_x64.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:microsoft.vcredist.2012.x86|11.0.61030.0",
+      "winget_id": "Microsoft.VCRedist.2012.x86",
+      "slug": "microsoft-vcredist-2012-x86",
+      "version": "11.0.61030.0",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/VCRedist/2012/x86/11.0.61030.0/Microsoft.VCRedist.2012.x86.installer.yaml",
+        "https://download.microsoft.com/download/1/6/B/16B06F60-3B20-4FF2-B699-5E9B7962F9AE/VSU_4/vcredist_x86.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
       "key": "w:microsoft.vcredist.2013.x64|12.0.40664.0",
       "winget_id": "Microsoft.VCRedist.2013.x64",
       "slug": "microsoft-vcredist-2013-x64",
@@ -967,45 +1135,21 @@
       "evidence": ""
     },
     {
-      "key": "w:microsoft.vcredist.2015+.x86|14.52.37029.0",
-      "winget_id": "Microsoft.VCRedist.2015+.x86",
-      "slug": "microsoft-vcredist-2015-x86",
-      "version": "14.52.37029.0",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/VCRedist/2015+/x86/14.52.37029.0/Microsoft.VCRedist.2015+.x86.installer.yaml",
-        "https://download.visualstudio.microsoft.com/download/pr/78d061c5-9ef3-42ab-98ed-3309d1095dc4/7B0117E6E20E9E349029C000A8A2715A52CF37C15B6BB697B2908E8BC7066CDF/VC_redist.x86.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:videolan.vlc|3.0.24",
-      "winget_id": "VideoLAN.VLC",
-      "slug": "vlc",
-      "version": "3.0.24",
+      "key": "w:cyanfish.naps2|8.6.1",
+      "winget_id": "Cyanfish.NAPS2",
+      "slug": "cyanfish-naps2",
+      "version": "8.6.1",
       "arch": "neutral,x64",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/v/VideoLAN/VLC/3.0.24/VideoLAN.VLC.installer.yaml",
-        "https://download.videolan.org/pub/videolan/vlc/3.0.24/win32/vlc-3.0.24-win32.exe",
-        "https://download.videolan.org/pub/videolan/vlc/3.0.24/win32/vlc-3.0.24-win32.msi",
-        "https://download.videolan.org/pub/videolan/vlc/3.0.24/win32/vlc-3.0.24-win32.zip",
-        "https://download.videolan.org/pub/videolan/vlc/3.0.24/win64/vlc-3.0.24-win64.exe",
-        "https://download.videolan.org/pub/videolan/vlc/3.0.24/win64/vlc-3.0.24-win64.msi",
-        "https://download.videolan.org/pub/videolan/vlc/3.0.24/win64/vlc-3.0.24-win64.zip",
-        "https://download.videolan.org/pub/videolan/vlc/3.0.24/winarm64/vlc-3.0.24-winarm64.exe",
-        "https://download.videolan.org/pub/videolan/vlc/3.0.24/winarm64/vlc-3.0.24-winarm64.msi",
-        "https://download.videolan.org/pub/videolan/vlc/3.0.24/winarm64/vlc-3.0.24-winarm64.zip"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/Cyanfish/NAPS2/8.6.1/Cyanfish.NAPS2.installer.yaml",
+        "https://github.com/cyanfish/naps2/releases/download/v8.6.1/naps2-8.6.1-win-x64.exe",
+        "https://github.com/cyanfish/naps2/releases/download/v8.6.1/naps2-8.6.1-win-arm64.exe",
+        "https://github.com/cyanfish/naps2/releases/download/v8.6.1/naps2-8.6.1-win-x64.msi",
+        "https://github.com/cyanfish/naps2/releases/download/v8.6.1/naps2-8.6.1-win-x64.msix"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1013,18 +1157,18 @@
       "evidence": ""
     },
     {
-      "key": "w:vngcorp.zalo|26.11.12",
-      "winget_id": "VNGCorp.Zalo",
-      "slug": "vngcorp-zalo",
-      "version": "26.11.12",
+      "key": "w:cyberghost.cyberghost|8.4.15.14706",
+      "winget_id": "CyberGhost.CyberGhost",
+      "slug": "cyberghost-cyberghost",
+      "version": "8.4.15.14706",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/v/VNGCorp/Zalo/26.11.12/VNGCorp.Zalo.installer.yaml",
-        "https://res-zaloapp-aka-jpt.zdn.vn/win/ZaloSetup-26.11.12.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/CyberGhost/CyberGhost/8.4.15.14706/CyberGhost.CyberGhost.installer.yaml",
+        "https://download.cyberghostvpn.com/windows/webinstaller/8/WebInstaller.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1032,23 +1176,138 @@
       "evidence": ""
     },
     {
-      "key": "w:7zip.7zip|26.06",
-      "winget_id": "7zip.7zip",
-      "slug": "7zip",
-      "version": "26.06",
+      "key": "w:cygwin.cygwin|3.7.0-0.590.gdae171e433cd",
+      "winget_id": "Cygwin.Cygwin",
+      "slug": "cygwin-cygwin",
+      "version": "3.7.0-0.590.gdae171e433cd",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/Cygwin/Cygwin/3.7.0-0.590.gdae171e433cd/Cygwin.Cygwin.installer.yaml",
+        "https://cygwin.com/setup/setup-2.937.x86.exe",
+        "https://cygwin.com/setup/setup-2.937.x86_64.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:darktable.darktable|5.6.2",
+      "winget_id": "darktable.darktable",
+      "slug": "darktable-darktable",
+      "version": "5.6.2",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/darktable/darktable/5.6.2/darktable.darktable.installer.yaml",
+        "https://github.com/darktable-org/darktable/releases/download/release-5.6.2/darktable-5.6.2-win64.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:dashlane.dashlane|6.2148.0.52031",
+      "winget_id": "Dashlane.Dashlane",
+      "slug": "dashlane-dashlane",
+      "version": "6.2148.0.52031",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Dashlane/Dashlane/6.2148.0.52031/Dashlane.Dashlane.installer.yaml",
+        "https://d3qm0vl2sdkrc.cloudfront.net/releases/6.2148.0/6.2148.0.52031/release/DashlaneInst.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:daum.potplayer|26.10.21.0",
+      "winget_id": "Daum.PotPlayer",
+      "slug": "daum-potplayer",
+      "version": "26.10.21.0",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Daum/PotPlayer/26.10.21.0/Daum.PotPlayer.installer.yaml",
+        "https://t1.daumcdn.net/potplayer/PotPlayer/Version/Latest/PotPlayerSetup.exe",
+        "https://t1.daumcdn.net/potplayer/PotPlayer/Version/Latest/PotPlayerSetup64.exe",
+        "https://t1.daumcdn.net/potplayer/PotPlayer/Version/Latest/PotPlayerSetupARM64.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:daxstudio.daxstudio|3.6.2",
+      "winget_id": "DaxStudio.DaxStudio",
+      "slug": "daxstudio-daxstudio",
+      "version": "3.6.2",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DaxStudio/DaxStudio/3.6.2/DaxStudio.DaxStudio.installer.yaml",
+        "https://github.com/DaxStudio/DaxStudio/releases/download/v3.6.2/DaxStudio_3_6_2_setup.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:dbbrowserforsqlite.dbbrowserforsqlite|3.13.1",
+      "winget_id": "DBBrowserForSQLite.DBBrowserForSQLite",
+      "slug": "dbbrowserforsqlite-dbbrowserforsqlite",
+      "version": "3.13.1",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DBBrowserForSQLite/DBBrowserForSQLite/3.13.1/DBBrowserForSQLite.DBBrowserForSQLite.installer.yaml",
+        "https://github.com/sqlitebrowser/sqlitebrowser/releases/download/v3.13.1/DB.Browser.for.SQLite-v3.13.1-win32.msi",
+        "https://github.com/sqlitebrowser/sqlitebrowser/releases/download/v3.13.1/DB.Browser.for.SQLite-v3.13.1-win64.msi",
+        "https://github.com/sqlitebrowser/sqlitebrowser/releases/download/v3.13.1/DB.Browser.for.SQLite-v3.13.1-arm64.msi"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:dbeaver.dbeaver.community|26.3.0",
+      "winget_id": "DBeaver.DBeaver.Community",
+      "slug": "dbeaver-dbeaver-community",
+      "version": "26.3.0",
       "arch": "neutral,x64",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/7/7zip/7zip/26.06/7zip.7zip.installer.yaml",
-        "https://github.com/ip7z/7zip/releases/download/26.06/7z2606.exe",
-        "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe",
-        "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-arm.exe",
-        "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-arm64.exe",
-        "https://github.com/ip7z/7zip/releases/download/26.06/7z2606.msi",
-        "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DBeaver/DBeaver/Community/26.3.0/DBeaver.DBeaver.Community.installer.yaml",
+        "https://github.com/dbeaver/dbeaver/releases/download/26.3.0/dbeaver-ce-26.3.0-windows-x86_64.exe",
+        "https://github.com/dbeaver/dbeaver/releases/download/26.3.0/dbeaver-ce-26.3.0-windows-aarch64.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1056,18 +1315,18 @@
       "evidence": ""
     },
     {
-      "key": "w:adobe.acrobat.reader.64-bit|26.003.22182",
-      "winget_id": "Adobe.Acrobat.Reader.64-bit",
-      "slug": "adobe-acrobat-reader-64-bit",
-      "version": "26.003.22182",
+      "key": "w:debaucheeopensourcegroup.barrier|2.4.0",
+      "winget_id": "DebaucheeOpenSourceGroup.Barrier",
+      "slug": "debaucheeopensourcegroup-barrier",
+      "version": "2.4.0",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Adobe/Acrobat/Reader/64-bit/26.003.22182/Adobe.Acrobat.Reader.64-bit.installer.yaml",
-        "https://ardownload2.adobe.com/pub/adobe/acrobat/win/AcrobatDC/2600322182/AcroRdrDCx642600322182_MUI.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DebaucheeOpenSourceGroup/Barrier/2.4.0/DebaucheeOpenSourceGroup.Barrier.installer.yaml",
+        "https://github.com/debauchee/barrier/releases/download/v2.4.0/BarrierSetup-2.4.0-release.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1075,17 +1334,36 @@
       "evidence": ""
     },
     {
-      "key": "w:lamquangminh.evkey|6.0.5",
-      "winget_id": "lamquangminh.EVKey",
-      "slug": "evkey",
-      "version": "6.0.5",
+      "key": "w:deepl.deepl|26.11.2",
+      "winget_id": "DeepL.DeepL",
+      "slug": "deepl-deepl",
+      "version": "26.11.2",
+      "arch": "neutral",
+      "kind": "new_artifact",
+      "outcome": "Broken",
+      "reason": "winget manifest missing",
+      "note": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DeepL/DeepL/26.11.2/DeepL.DeepL.installer.yaml",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DeepL/DeepL/26.11.2/DeepL.DeepL.installer.yaml"
+      ],
+      "candidate_version": "26.12.2",
+      "candidate_url": "https://appdownload.deepl.com/windows/0install/DeepLSetup.exe",
+      "candidate_sha256": "c0a01c1361213d505fda9feb17dadd3b2a534a0a90bc86b62bc80e760da333b6",
+      "evidence": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DeepL/DeepL/26.12.2/DeepL.DeepL.installer.yaml manifests/d/DeepL/DeepL/26.12.2@63cb72c30b0da0deb198f4ea78d45f2fd59b8464 approved version missing from winget-pkgs; newer manifest found (needs review, not downloaded)"
+    },
+    {
+      "key": "w:deezer.deezer|8.0.10",
+      "winget_id": "Deezer.Deezer",
+      "slug": "deezer-deezer",
+      "version": "8.0.10",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://dl.hoangngocquanganh.com/evkey/6.0.5/EVKey.zip"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Deezer/Deezer/8.0.10/Deezer.Deezer.installer.yaml",
+        "https://www.deezer.com/desktop/update/artifact-win32-x86-8.0.10"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1093,20 +1371,18 @@
       "evidence": ""
     },
     {
-      "key": "w:microsoft.directx|9.29.1974.0",
-      "winget_id": "Microsoft.DirectX",
-      "slug": "microsoft-directx",
-      "version": "9.29.1974.0",
+      "key": "w:dell.commandupdate.universal|5.7.0",
+      "winget_id": "Dell.CommandUpdate.Universal",
+      "slug": "dell-commandupdate-universal",
+      "version": "5.7.0",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/DirectX/9.29.1974.0/Microsoft.DirectX.installer.yaml",
-        "https://download.microsoft.com/download/c/c/2/cc291a37-2ebd-4ac2-ba5f-4c9124733bf1/UAPSignedBinary_Microsoft.DirectX.x64.appx",
-        "https://download.microsoft.com/download/c/c/2/cc291a37-2ebd-4ac2-ba5f-4c9124733bf1/UAPSignedBinary_Microsoft.DirectX.x86.appx",
-        "https://download.microsoft.com/download/1/7/1/1718ccc4-6315-4d8e-9543-8e28a4e18c4c/dxwebsetup.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Dell/CommandUpdate/Universal/5.7.0/Dell.CommandUpdate.Universal.installer.yaml",
+        "https://dl.dell.com/FOLDER14424601M/1/Dell-Command-Update-Windows-Universal-Application_FGK9X_WIN64_5.7.0_A00.EXE"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1114,20 +1390,195 @@
       "evidence": ""
     },
     {
-      "key": "w:microsoft.dotnet.desktopruntime.8|8.0.34",
-      "winget_id": "Microsoft.DotNet.DesktopRuntime.8",
-      "slug": "microsoft-dotnet-desktopruntime-8",
-      "version": "8.0.34",
+      "key": "w:dell.commandupdate|5.7.2",
+      "winget_id": "Dell.CommandUpdate",
+      "slug": "dell-commandupdate",
+      "version": "5.7.2",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Dell/CommandUpdate/5.7.2/Dell.CommandUpdate.installer.yaml",
+        "https://downloads.dell.com/FOLDER15013494M/2/Dell-Command-Update-for-Win32_WYJ59_WIN64_5.7.2_A00.EXE"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:dell.displayandperipheralmanager|2.2.2.8",
+      "winget_id": "Dell.DisplayAndPeripheralManager",
+      "slug": "dell-displayandperipheralmanager",
+      "version": "2.2.2.8",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Dell/DisplayAndPeripheralManager/2.2.2.8/Dell.DisplayAndPeripheralManager.installer.yaml",
+        "https://dl.dell.com/FOLDER14474164M/1/DDPM-Setup_2.2.2.8.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:dell.systemupdate|2.3.0.2",
+      "winget_id": "Dell.SystemUpdate",
+      "slug": "dell-systemupdate",
+      "version": "2.3.0.2",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Dell/SystemUpdate/2.3.0.2/Dell.SystemUpdate.installer.yaml",
+        "https://downloads.dell.com/FOLDER15213121M/1/Systems-Management_Application_RDVR3_WN64_2.3.0.2_A00.EXE"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:denoland.deno|2.9.8",
+      "winget_id": "DenoLand.Deno",
+      "slug": "denoland-deno",
+      "version": "2.9.8",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DenoLand/Deno/2.9.8/DenoLand.Deno.installer.yaml",
+        "https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-pc-windows-msvc.zip",
+        "https://github.com/denoland/deno/releases/download/v2.9.8/deno-aarch64-pc-windows-msvc.zip"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:derailed.k9s|0.51.0",
+      "winget_id": "Derailed.k9s",
+      "slug": "derailed-k9s",
+      "version": "0.51.0",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Derailed/k9s/0.51.0/Derailed.k9s.installer.yaml",
+        "https://github.com/derailed/k9s/releases/download/v0.51.0/k9s_Windows_amd64.zip",
+        "https://github.com/derailed/k9s/releases/download/v0.51.0/k9s_Windows_arm64.zip"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:derceg.explorer++|1.4.0",
+      "winget_id": "derceg.Explorer++",
+      "slug": "derceg-explorerpp",
+      "version": "1.4.0",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/derceg/Explorer++/1.4.0/derceg.Explorer++.installer.yaml",
+        "https://github.com/derceg/explorerplusplus/releases/download/version-1.4.0/explorerpp_x86.zip",
+        "https://github.com/derceg/explorerplusplus/releases/download/version-1.4.0/explorerpp_x64.zip"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:descript.descript|2.22.1",
+      "winget_id": "Descript.Descript",
+      "slug": "descript-descript",
+      "version": "2.22.1",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Descript/Descript/2.22.1/Descript.Descript.installer.yaml",
+        "https://static-cdn.descript.com/desktop/win32/x64/Descript%20Setup%202.22.1.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:devcom.lua|5.4.6",
+      "winget_id": "DEVCOM.Lua",
+      "slug": "devcom-lua",
+      "version": "5.4.6",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DEVCOM/Lua/5.4.6/DEVCOM.Lua.installer.yaml",
+        "https://github.com/DevelopersCommunity/cmake-lua/releases/download/v5.4.6/Lua-5.4.6-win64.msi"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:devolutions.remotedesktopmanager|2026.3.19.0",
+      "winget_id": "Devolutions.RemoteDesktopManager",
+      "slug": "devolutions-remotedesktopmanager",
+      "version": "2026.3.19.0",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Devolutions/RemoteDesktopManager/2026.3.19.0/Devolutions.RemoteDesktopManager.installer.yaml",
+        "https://cdn.devolutions.net/download/Setup.RemoteDesktopManager.2026.3.19.0.msi",
+        "https://cdn.devolutions.net/download/Setup.RemoteDesktopManager.win-x64.2026.3.19.0.msi",
+        "https://cdn.devolutions.net/download/Setup.RemoteDesktopManager.win-arm64.2026.3.19.0.msi"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:devolutions.unigetui|2026.3.6",
+      "winget_id": "Devolutions.UniGetUI",
+      "slug": "devolutions-unigetui",
+      "version": "2026.3.6",
       "arch": "neutral,x64",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/DotNet/DesktopRuntime/8/8.0.34/Microsoft.DotNet.DesktopRuntime.8.installer.yaml",
-        "https://download.microsoft.com/download/f5126c7f-c450-4883-a6ac-db5a8625bd16/6002b91f-5647-4e8e-a004-400bbca00cf0/windowsdesktop-runtime-8.0.34-win-arm64.exe",
-        "https://download.microsoft.com/download/f5126c7f-c450-4883-a6ac-db5a8625bd16/3a6bc153-80ae-4859-80d1-3f251d2485e0/windowsdesktop-runtime-8.0.34-win-x64.exe",
-        "https://download.microsoft.com/download/f5126c7f-c450-4883-a6ac-db5a8625bd16/46384efe-3075-4e8b-a593-32d224605bd5/windowsdesktop-runtime-8.0.34-win-x86.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Devolutions/UniGetUI/2026.3.6/Devolutions.UniGetUI.installer.yaml",
+        "https://cdn.devolutions.net/download/Devolutions.UniGetUI.win-x64.2026.3.6.0.exe",
+        "https://cdn.devolutions.net/download/Devolutions.UniGetUI.win-arm64.2026.3.6.0.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1135,37 +1586,20 @@
       "evidence": ""
     },
     {
-      "key": "w:ch.losslesscut|3.70.2",
-      "winget_id": "ch.LosslessCut",
-      "slug": "ch-losslesscut",
-      "version": "3.70.2",
-      "arch": "x64,neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://github.com/chrishuan9/LosslessCut-winget-rls/releases/download/losslesscut-v3.70.2/losslesscut-v3.70.2.zip",
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/ch/LosslessCut/3.70.2/ch.LosslessCut.installer.yaml"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:charlesmilette.translucenttb|2026.4.0.0",
-      "winget_id": "CharlesMilette.TranslucentTB",
-      "slug": "charlesmilette-translucenttb",
-      "version": "2026.4.0.0",
+      "key": "w:devtoys-app.devtoys|2.0-preview.9",
+      "winget_id": "DevToys-app.DevToys",
+      "slug": "devtoys-app-devtoys",
+      "version": "2.0-preview.9",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/CharlesMilette/TranslucentTB/2026.4.0.0/CharlesMilette.TranslucentTB.installer.yaml",
-        "https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.4/bundle.msixbundle"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DevToys-app/DevToys/2.0-preview.9/DevToys-app.DevToys.installer.yaml",
+        "https://github.com/DevToys-app/DevToys/releases/download/v2.0.9.0/devtoys_win_x86.exe",
+        "https://github.com/DevToys-app/DevToys/releases/download/v2.0.9.0/devtoys_win_x64.exe",
+        "https://github.com/DevToys-app/DevToys/releases/download/v2.0.9.0/devtoys_win_arm64.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1173,18 +1607,19 @@
       "evidence": ""
     },
     {
-      "key": "w:chatterinoteam.chatterino|2.5.6",
-      "winget_id": "ChatterinoTeam.Chatterino",
-      "slug": "chatterinoteam-chatterino",
-      "version": "2.5.6",
+      "key": "w:dialpad.dialpad|2611.4.0",
+      "winget_id": "Dialpad.Dialpad",
+      "slug": "dialpad-dialpad",
+      "version": "2611.4.0",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/ChatterinoTeam/Chatterino/2.5.6/ChatterinoTeam.Chatterino.installer.yaml",
-        "https://github.com/Chatterino/chatterino2/releases/download/v2.5.6/Chatterino.Installer.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Dialpad/Dialpad/2611.4.0/Dialpad.Dialpad.installer.yaml",
+        "https://download.dialpad.com/win32/ia32/DialpadSetup-2611.4.0.exe",
+        "https://download.dialpad.com/win32/x64/DialpadSetup-2611.4.0_x64.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1192,18 +1627,20 @@
       "evidence": ""
     },
     {
-      "key": "w:cherubicsoftware.sagethumbs|2.0.0.23",
-      "winget_id": "CherubicSoftware.SageThumbs",
-      "slug": "cherubicsoftware-sagethumbs",
-      "version": "2.0.0.23",
+      "key": "w:digitalocean.doctl|2.12.2",
+      "winget_id": "DigitalOcean.Doctl",
+      "slug": "digitalocean-doctl",
+      "version": "2.12.2",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/CherubicSoftware/SageThumbs/2.0.0.23/CherubicSoftware.SageThumbs.installer.yaml",
-        "https://sourceforge.net/projects/sagethumbs/files/sagethumbs_2.0.0.23_setup.exe/download"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DigitalOcean/Doctl/2.12.2/DigitalOcean.Doctl.installer.yaml",
+        "https://github.com/digitalocean/doctl/releases/download/v2.12.2/doctl-2.12.2-windows-386.zip",
+        "https://github.com/digitalocean/doctl/releases/download/v2.12.2/doctl-2.12.2-windows-amd64.zip",
+        "https://github.com/digitalocean/doctl/releases/download/v2.12.2/doctl-2.12.2-windows-arm64.zip"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1211,39 +1648,20 @@
       "evidence": ""
     },
     {
-      "key": "w:chrisant996.clink|1.9.37",
-      "winget_id": "chrisant996.Clink",
-      "slug": "chrisant996-clink",
-      "version": "1.9.37",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/chrisant996/Clink/1.9.37/chrisant996.Clink.installer.yaml",
-        "https://github.com/chrisant996/clink/releases/download/v1.9.37/clink.1.9.37.7ac257_setup.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:cisco.clamav|1.5.5",
-      "winget_id": "Cisco.ClamAV",
-      "slug": "cisco-clamav",
-      "version": "1.5.5",
+      "key": "w:digitalscholar.zotero|10.0.8",
+      "winget_id": "DigitalScholar.Zotero",
+      "slug": "digitalscholar-zotero",
+      "version": "10.0.8",
       "arch": "neutral,x64",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/Cisco/ClamAV/1.5.5/Cisco.ClamAV.installer.yaml",
-        "https://github.com/Cisco-Talos/clamav/releases/download/clamav-1.5.5/clamav-1.5.5.win.win32.msi",
-        "https://github.com/Cisco-Talos/clamav/releases/download/clamav-1.5.5/clamav-1.5.5.win.x64.msi",
-        "https://github.com/Cisco-Talos/clamav/releases/download/clamav-1.5.5/clamav-1.5.5.win.arm64.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DigitalScholar/Zotero/10.0.8/DigitalScholar.Zotero.installer.yaml",
+        "https://download.zotero.org/client/release/10.0.8/Zotero-10.0.8_win32_setup.exe",
+        "https://download.zotero.org/client/release/10.0.8/Zotero-10.0.8_x64_setup.exe",
+        "https://download.zotero.org/client/release/10.0.8/Zotero-10.0.8_arm64_setup.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1251,19 +1669,18 @@
       "evidence": ""
     },
     {
-      "key": "w:cisco.webex|46.11.0.36194",
-      "winget_id": "Cisco.Webex",
-      "slug": "cisco-webex",
-      "version": "46.11.0.36194",
+      "key": "w:discord.discord.canary|1.0.1369",
+      "winget_id": "Discord.Discord.Canary",
+      "slug": "discord-discord-canary",
+      "version": "1.0.1369",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/Cisco/Webex/46.11.0.36194/Cisco.Webex.installer.yaml",
-        "https://binaries.webex.com/WebexDesktop-Win-64-Gold/20261103185347/Webex.msi",
-        "https://binaries.webex.com/webexdesktop-win-arm-64-gold/20261103184728/Webex.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Discord/Discord/Canary/1.0.1369/Discord.Discord.Canary.installer.yaml",
+        "https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1369/DiscordCanarySetup.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1271,18 +1688,18 @@
       "evidence": ""
     },
     {
-      "key": "w:clamwin.clamwin|0.103.2.1",
-      "winget_id": "ClamWin.ClamWin",
-      "slug": "clamwin-clamwin",
-      "version": "0.103.2.1",
+      "key": "w:discord.discord|1.0.9271",
+      "winget_id": "Discord.Discord",
+      "slug": "discord",
+      "version": "1.0.9271",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/ClamWin/ClamWin/0.103.2.1/ClamWin.ClamWin.installer.yaml",
-        "https://sourceforge.net/projects/clamwin/files/clamwin/0.103.2.1/clamwin-0.103.2.1-setup.exe/download"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Discord/Discord/1.0.9271/Discord.Discord.installer.yaml",
+        "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9271/DiscordSetup.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1290,18 +1707,18 @@
       "evidence": ""
     },
     {
-      "key": "w:clementine.clementine|1.4.1",
-      "winget_id": "Clementine.Clementine",
-      "slug": "clementine-clementine",
-      "version": "1.4.1",
+      "key": "w:ditto.ditto|3.25.113.0",
+      "winget_id": "Ditto.Ditto",
+      "slug": "ditto-ditto",
+      "version": "3.25.113.0",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/Clementine/Clementine/1.4.1/Clementine.Clementine.installer.yaml",
-        "https://github.com/clementine-player/Clementine/releases/download/1.4.1-32-g2e6af22d7/ClementineSetup-1.4.1-32-g2e6af22d7.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Ditto/Ditto/3.25.113.0/Ditto.Ditto.installer.yaml",
+        "https://github.com/sabrogden/Ditto/releases/download/3.25.113.0/DittoSetup_3_25_113_0.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1309,19 +1726,19 @@
       "evidence": ""
     },
     {
-      "key": "w:cloneheroteam.clonehero|1.1.0.6142",
-      "winget_id": "CloneHeroTeam.CloneHero",
-      "slug": "cloneheroteam-clonehero",
-      "version": "1.1.0.6142",
+      "key": "w:docker.dockercli|29.10.1",
+      "winget_id": "Docker.DockerCLI",
+      "slug": "docker-dockercli",
+      "version": "29.10.1",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/CloneHeroTeam/CloneHero/1.1.0.6142/CloneHeroTeam.CloneHero.installer.yaml",
-        "https://github.com/clonehero-game/releases/releases/download/v1.1.0.6142-final/CloneHero-Win-x64.zip",
-        "https://github.com/clonehero-game/releases/releases/download/v1.1.0.6142-final/CloneHero-StandaloneServer.zip"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Docker/DockerCLI/29.10.1/Docker.DockerCLI.installer.yaml",
+        "https://download.docker.com/win/static/stable/x86_64/docker-29.10.1.zip",
+        "https://download.docker.com/win/static/stable/aarch64/docker-29.10.1.zip"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1329,21 +1746,19 @@
       "evidence": ""
     },
     {
-      "key": "w:cloudflare.cloudflared|2026.11.2",
-      "winget_id": "Cloudflare.cloudflared",
-      "slug": "cloudflare-cloudflared",
-      "version": "2026.11.2",
+      "key": "w:docker.dockerdesktop|4.101.0",
+      "winget_id": "Docker.DockerDesktop",
+      "slug": "docker-dockerdesktop",
+      "version": "4.101.0",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/Cloudflare/cloudflared/2026.11.2/Cloudflare.cloudflared.installer.yaml",
-        "https://github.com/cloudflare/cloudflared/releases/download/2026.11.2/cloudflared-windows-386.msi",
-        "https://github.com/cloudflare/cloudflared/releases/download/2026.11.2/cloudflared-windows-386.exe",
-        "https://github.com/cloudflare/cloudflared/releases/download/2026.11.2/cloudflared-windows-amd64.msi",
-        "https://github.com/cloudflare/cloudflared/releases/download/2026.11.2/cloudflared-windows-amd64.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Docker/DockerDesktop/4.101.0/Docker.DockerDesktop.installer.yaml",
+        "https://desktop.docker.com/win/main/amd64/247714/Docker%20Desktop%20Installer.exe",
+        "https://desktop.docker.com/win/main/arm64/247714/Docker%20Desktop%20Installer.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1351,18 +1766,19 @@
       "evidence": ""
     },
     {
-      "key": "w:cloudflare.warp|26.9.4083.0",
-      "winget_id": "Cloudflare.Warp",
-      "slug": "cloudflare-warp",
-      "version": "26.9.4083.0",
+      "key": "w:doist.todoist|9.37.0",
+      "winget_id": "Doist.Todoist",
+      "slug": "doist-todoist",
+      "version": "9.37.0",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/Cloudflare/Warp/26.9.4083.0/Cloudflare.Warp.installer.yaml",
-        "https://downloads.cloudflareclient.com/v1/download/windows/version/2026.9.4083.0"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Doist/Todoist/9.37.0/Doist.Todoist.installer.yaml",
+        "https://electron-dl.todoist.net/windows/Todoist-win32-9.37.0-x64-latest.exe",
+        "https://electron-dl.todoist.net/windows/Todoist-win32-9.37.0-arm64-latest.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1370,18 +1786,19 @@
       "evidence": ""
     },
     {
-      "key": "w:cloudstack.msty|1.9.2",
-      "winget_id": "CloudStack.Msty",
-      "slug": "cloudstack-msty",
-      "version": "1.9.2",
+      "key": "w:dominikreichl.keepass|2.62.0",
+      "winget_id": "DominikReichl.KeePass",
+      "slug": "dominikreichl-keepass",
+      "version": "2.62.0",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/CloudStack/Msty/1.9.2/CloudStack.Msty.installer.yaml",
-        "https://assets.msty.app/prod/latest/win/auto/Msty_x64.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DominikReichl/KeePass/2.62.0/DominikReichl.KeePass.installer.yaml",
+        "https://sourceforge.net/projects/keepass/files/KeePass%202.x/2.62/KeePass-2.62-Setup.exe/download",
+        "https://sourceforge.net/projects/keepass/files/KeePass%202.x/2.62/KeePass-2.62.msi/download"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1389,19 +1806,117 @@
       "evidence": ""
     },
     {
-      "key": "w:clsid2.mpc-hc|2.8.5",
-      "winget_id": "clsid2.mpc-hc",
-      "slug": "clsid2-mpc-hc",
-      "version": "2.8.5",
+      "key": "w:dosbox.dosbox|0.74-3",
+      "winget_id": "DOSBox.DOSBox",
+      "slug": "dosbox-dosbox",
+      "version": "0.74-3",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DOSBox/DOSBox/0.74-3/DOSBox.DOSBox.installer.yaml",
+        "https://sourceforge.net/projects/dosbox/files/dosbox/0.74-3/DOSBox0.74-3-win32-installer.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:dropbox.dropbox|281.4.5455",
+      "winget_id": "Dropbox.Dropbox",
+      "slug": "dropbox-dropbox",
+      "version": "281.4.5455",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Dropbox/Dropbox/281.4.5455/Dropbox.Dropbox.installer.yaml",
+        "https://edge.dropboxstatic.com/dbx-releng/client/omaha4/Dropbox%20281.4.5455%20Offline%20Installer.x86.exe",
+        "https://edge.dropboxstatic.com/dbx-releng/client/omaha4/Dropbox%20281.4.5455%20Offline%20Installer.x64.exe",
+        "https://edge.dropboxstatic.com/dbx-releng/client/omaha4/Dropbox%20281.4.5455%20Offline%20Installer.arm64.exe",
+        "https://edge.dropboxstatic.com/dbx-releng/client/Dropbox%20281.4.5455%20Enterprise%20Installer.x86.msi",
+        "https://edge.dropboxstatic.com/dbx-releng/client/Dropbox%20281.4.5455%20Enterprise%20Installer.x64.msi",
+        "https://edge.dropboxstatic.com/dbx-releng/client/Dropbox%20281.4.5455%20Enterprise%20Installer.arm64.msi"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:ducfabulous.ultraviewer|6.6.124",
+      "winget_id": "DucFabulous.UltraViewer",
+      "slug": "ducfabulous-ultraviewer",
+      "version": "6.6.124",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DucFabulous/UltraViewer/6.6.124/DucFabulous.UltraViewer.installer.yaml",
+        "https://dl2.ultraviewer.net/UltraViewer_setup_6.6_en.exe",
+        "https://dl2.ultraviewer.net/UltraViewer_setup_6.6_es.exe",
+        "https://dl2.ultraviewer.net/UltraViewer_setup_6.6_ir.exe",
+        "https://dl2.ultraviewer.net/UltraViewer_setup_6.6_fr.exe",
+        "https://dl2.ultraviewer.net/UltraViewer_setup_6.6_id.exe",
+        "https://dl2.ultraviewer.net/UltraViewer_setup_6.6_it.exe",
+        "https://dl2.ultraviewer.net/UltraViewer_setup_6.6_jp.exe",
+        "https://dl2.ultraviewer.net/UltraViewer_setup_6.6_kr.exe",
+        "https://dl2.ultraviewer.net/UltraViewer_setup_6.6_pl.exe",
+        "https://dl2.ultraviewer.net/UltraViewer_setup_6.6_pt.exe",
+        "https://dl2.ultraviewer.net/UltraViewer_setup_6.6_ro.exe",
+        "https://dl2.ultraviewer.net/UltraViewer_setup_6.6_ru.exe",
+        "https://dl2.ultraviewer.net/UltraViewer_setup_6.6_sr.exe",
+        "https://dl2.ultraviewer.net/UltraViewer_setup_6.6_th.exe",
+        "https://dl2.ultraviewer.net/UltraViewer_setup_6.6_tr.exe",
+        "https://dl2.ultraviewer.net/UltraViewer_setup_6.6_vi.exe",
+        "https://dl2.ultraviewer.net/UltraViewer_setup_6.6_cn.exe",
+        "https://dl2.ultraviewer.net/UltraViewer_setup_6.6_tw.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:duckduckgo.desktopbrowser|0.182.0.0",
+      "winget_id": "DuckDuckGo.DesktopBrowser",
+      "slug": "duckduckgo-desktopbrowser",
+      "version": "0.182.0.0",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DuckDuckGo/DesktopBrowser/0.182.0.0/DuckDuckGo.DesktopBrowser.installer.yaml",
+        "https://windows-cdn.duck.com/d5c04536-5379-4709-8d19-d13fdd456ff6/0.182.0.0/DuckDuckGo_0.182.0.0.msixbundle"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:duongdieuphap.imageglass|10.0.906.0",
+      "winget_id": "DuongDieuPhap.ImageGlass",
+      "slug": "duongdieuphap-imageglass",
+      "version": "10.0.906.0",
       "arch": "neutral,x64",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/clsid2/mpc-hc/2.8.5/clsid2.mpc-hc.installer.yaml",
-        "https://github.com/clsid2/mpc-hc/releases/download/2.8.5/MPC-HC.2.8.5.x86.exe",
-        "https://github.com/clsid2/mpc-hc/releases/download/2.8.5/MPC-HC.2.8.5.x64.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DuongDieuPhap/ImageGlass/10.0.906.0/DuongDieuPhap.ImageGlass.installer.yaml",
+        "https://github.com/d2phap/ImageGlass/releases/download/10.0.6.906/ImageGlass_10.0.6.906_win-x64.msix",
+        "https://github.com/d2phap/ImageGlass/releases/download/10.0.6.906/ImageGlass_10.0.6.906_win-arm64.msix"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1409,498 +1924,20 @@
       "evidence": ""
     },
     {
-      "key": "w:cnristi.meshlab|2025.07",
-      "winget_id": "CNRISTI.MeshLab",
-      "slug": "cnristi-meshlab",
-      "version": "2025.07",
-      "arch": "neutral",
+      "key": "w:duplicati.duplicati|2.4.1.2",
+      "winget_id": "Duplicati.Duplicati",
+      "slug": "duplicati-duplicati",
+      "version": "2.4.1.2",
+      "arch": "neutral,x64",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/CNRISTI/MeshLab/2025.07/CNRISTI.MeshLab.installer.yaml",
-        "https://github.com/cnr-isti-vclab/meshlab/releases/download/MeshLab-2025.07/MeshLab2025.07-windows_x86_64.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:coccoc.coccoc|120.0.6099.234",
-      "winget_id": "CocCoc.CocCoc",
-      "slug": "coccoc-coccoc",
-      "version": "120.0.6099.234",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/CocCoc/CocCoc/120.0.6099.234/CocCoc.CocCoc.installer.yaml",
-        "https://files1.coccoc.com/browser/x64/120.0.6099.234/0A137B37-5CC3-881A-70E1-86CE2172C8D1/cmVmPXd3dy5nb29nbGUuY29t/coccoc_vi_machine.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:cockos.reaper|7.86",
-      "winget_id": "Cockos.REAPER",
-      "slug": "cockos-reaper",
-      "version": "7.86",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/Cockos/REAPER/7.86/Cockos.REAPER.installer.yaml",
-        "https://www.reaper.fm/files/7.x/reaper786-install.exe",
-        "https://www.reaper.fm/files/7.x/reaper786_x64-install.exe",
-        "https://www.reaper.fm/files/7.x/reaper786_win11_arm64ec_beta-install.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:code52.carnac|2.3.13",
-      "winget_id": "code52.Carnac",
-      "slug": "code52-carnac",
-      "version": "2.3.13",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/code52/Carnac/2.3.13/code52.Carnac.installer.yaml",
-        "https://github.com/Code52/carnac/releases/download/2.3.13/Setup.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:codecguide.k-litecodecpack.full|20.2.0",
-      "winget_id": "CodecGuide.K-LiteCodecPack.Full",
-      "slug": "codecguide-k-litecodecpack-full",
-      "version": "20.2.0",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/CodecGuide/K-LiteCodecPack/Full/20.2.0/CodecGuide.K-LiteCodecPack.Full.installer.yaml",
-        "https://files2.codecguide.com/K-Lite_Codec_Pack_2020_Full.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:codecguide.k-litecodecpack.mega|20.2.0",
-      "winget_id": "CodecGuide.K-LiteCodecPack.Mega",
-      "slug": "codecguide-k-litecodecpack-mega",
-      "version": "20.2.0",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/CodecGuide/K-LiteCodecPack/Mega/20.2.0/CodecGuide.K-LiteCodecPack.Mega.installer.yaml",
-        "https://files2.codecguide.com/K-Lite_Codec_Pack_2020_Mega.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:codecguide.k-litecodecpack.standard|20.2.0",
-      "winget_id": "CodecGuide.K-LiteCodecPack.Standard",
-      "slug": "codecguide-k-litecodecpack-standard",
-      "version": "20.2.0",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/CodecGuide/K-LiteCodecPack/Standard/20.2.0/CodecGuide.K-LiteCodecPack.Standard.installer.yaml",
-        "https://files2.codecguide.com/K-Lite_Codec_Pack_2020_Standard.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:codesector.teracopy|4.0.5",
-      "winget_id": "CodeSector.TeraCopy",
-      "slug": "codesector-teracopy",
-      "version": "4.0.5",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/CodeSector/TeraCopy/4.0.5/CodeSector.TeraCopy.installer.yaml",
-        "https://codesector.com/files/teracopy4.0.5.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:codingwonderssoftware.dismtools.stable|0.8.2.26121",
-      "winget_id": "CodingWondersSoftware.DISMTools.Stable",
-      "slug": "codingwonderssoftware-dismtools-stable",
-      "version": "0.8.2.26121",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/CodingWondersSoftware/DISMTools/Stable/0.8.2.26121/CodingWondersSoftware.DISMTools.Stable.installer.yaml",
-        "https://github.com/CodingWonders/DISMTools/releases/download/v0.8.2_upd1/dt_setup.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:comfy.comfyui-desktop|1.1.9",
-      "winget_id": "Comfy.ComfyUI-Desktop",
-      "slug": "comfy-comfyui-desktop",
-      "version": "1.1.9",
-      "arch": "x64",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://download.todesktop.com/241130tqe9q3y/Comfy%20Desktop%20Setup%201.1.9%20-%20Build%202611063zxyb71c9-x64.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:comfy.comfyui-desktop|1.2.3",
-      "winget_id": "Comfy.ComfyUI-Desktop",
-      "slug": "comfy-comfyui-desktop",
-      "version": "1.2.3",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/Comfy/ComfyUI-Desktop/1.2.3/Comfy.ComfyUI-Desktop.installer.yaml",
-        "https://download.todesktop.com/241130tqe9q3y/Comfy%20Desktop%20Setup%201.2.3%20-%20Build%20261201obhz5ydeo-x64.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:comodo.comododragon|134.0.6998.179",
-      "winget_id": "Comodo.ComodoDragon",
-      "slug": "comodo-comododragon",
-      "version": "134.0.6998.179",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/Comodo/ComodoDragon/134.0.6998.179/Comodo.ComodoDragon.installer.yaml",
-        "https://cdn.download.comodo.com/browser/release/dragon/x86/dragonsetup.exe",
-        "https://cdn.download.comodo.com/browser/release/dragon/x64/dragonsetup.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:corel.winzip|29.0.16416",
-      "winget_id": "Corel.WinZip",
-      "slug": "corel-winzip",
-      "version": "29.0.16416",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/Corel/WinZip/29.0.16416/Corel.WinZip.installer.yaml",
-        "https://download.winzip.com/winzip290-64.msi"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:coreybutler.nvmforwindows|1.2.2",
-      "winget_id": "CoreyButler.NVMforWindows",
-      "slug": "coreybutler-nvmforwindows",
-      "version": "1.2.2",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/CoreyButler/NVMforWindows/1.2.2/CoreyButler.NVMforWindows.installer.yaml",
-        "https://github.com/coreybutler/nvm-windows/releases/download/1.2.2/nvm-setup.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:corsair.icue.5|5.54.46",
-      "winget_id": "Corsair.iCUE.5",
-      "slug": "corsair-icue-5",
-      "version": "5.54.46",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/Corsair/iCUE/5/5.54.46/Corsair.iCUE.5.installer.yaml",
-        "https://www3.corsair.com/software/CUE_V5/public/modules/windows/installer/Install%20iCUE.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:cpuid.cpu-z.rog|3.01.3",
-      "winget_id": "CPUID.CPU-Z.ROG",
-      "slug": "cpuid-cpu-z-rog",
-      "version": "3.01.3",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/CPUID/CPU-Z/ROG/3.01.3/CPUID.CPU-Z.ROG.installer.yaml",
-        "https://download.cpuid.com/cpu-z/cpu-z_3.01.3-rog-en.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:cpuid.cpu-z|3.02",
-      "winget_id": "CPUID.CPU-Z",
-      "slug": "cpuid-cpu-z",
-      "version": "3.02",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/CPUID/CPU-Z/3.02/CPUID.CPU-Z.installer.yaml",
-        "https://download.cpuid.com/cpu-z/cpu-z_3.02-en.exe",
-        "https://download.cpuid.com/cpu-z/cpu-z_3.02-cn.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:cpuid.hwmonitor|1.68",
-      "winget_id": "CPUID.HWMonitor",
-      "slug": "cpuid-hwmonitor",
-      "version": "1.68",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/CPUID/HWMonitor/1.68/CPUID.HWMonitor.installer.yaml",
-        "https://download.cpuid.com/hwmonitor/hwmonitor_1.68.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:creativetechnology.openal|1.1",
-      "winget_id": "CreativeTechnology.OpenAL",
-      "slug": "creativetechnology-openal",
-      "version": "1.1",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/CreativeTechnology/OpenAL/1.1/CreativeTechnology.OpenAL.installer.yaml",
-        "https://openal.org/downloads/oalinst.zip"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:cryptomator.cryptomator|1.19.7",
-      "winget_id": "Cryptomator.Cryptomator",
-      "slug": "cryptomator-cryptomator",
-      "version": "1.19.7",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/Cryptomator/Cryptomator/1.19.7/Cryptomator.Cryptomator.installer.yaml",
-        "https://github.com/cryptomator/cryptomator/releases/download/1.19.7/Cryptomator-1.19.7-x64.msi"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:crystaldewworld.crystaldiskinfo.shizukuedition|9.9.5",
-      "winget_id": "CrystalDewWorld.CrystalDiskInfo.ShizukuEdition",
-      "slug": "crystaldewworld-crystaldiskinfo-shizukuedition",
-      "version": "9.9.5",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/CrystalDewWorld/CrystalDiskInfo/ShizukuEdition/9.9.5/CrystalDewWorld.CrystalDiskInfo.ShizukuEdition.installer.yaml",
-        "https://sourceforge.net/projects/crystaldiskinfo/files/9.9.5/CrystalDiskInfo9_9_5Shizuku.exe/download"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:crystaldewworld.crystaldiskinfo|9.9.5",
-      "winget_id": "CrystalDewWorld.CrystalDiskInfo",
-      "slug": "crystaldiskinfo",
-      "version": "9.9.5",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/CrystalDewWorld/CrystalDiskInfo/9.9.5/CrystalDewWorld.CrystalDiskInfo.installer.yaml",
-        "https://sourceforge.net/projects/crystaldiskinfo/files/9.9.5/CrystalDiskInfo9_9_5.exe/download"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:crystaldewworld.crystaldiskmark|9.0.3",
-      "winget_id": "CrystalDewWorld.CrystalDiskMark",
-      "slug": "crystaldiskmark",
-      "version": "9.0.3",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/CrystalDewWorld/CrystalDiskMark/9.0.3/CrystalDewWorld.CrystalDiskMark.installer.yaml",
-        "https://sourceforge.net/projects/crystaldiskmark/files/9.0.3/CrystalDiskMark9_0_3.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:crystalrich.lockhunter|3.4.3.146",
-      "winget_id": "CrystalRich.LockHunter",
-      "slug": "crystalrich-lockhunter",
-      "version": "3.4.3.146",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/CrystalRich/LockHunter/3.4.3.146/CrystalRich.LockHunter.installer.yaml",
-        "https://lockhunter.com/assets/exe/lockhuntersetup_3-4-3.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:curl.curl|8.23.0.10",
-      "winget_id": "cURL.cURL",
-      "slug": "curl-curl",
-      "version": "8.23.0.10",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/cURL/cURL/8.23.0.10/cURL.cURL.installer.yaml",
-        "https://curl.se/windows/dl-8.23.0_10/curl-8.23.0_10-win64-mingw.zip",
-        "https://curl.se/windows/dl-8.23.0_10/curl-8.23.0_10-win64a-mingw.zip"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:cxworld.capframex|1.9.2.4",
-      "winget_id": "CXWorld.CapFrameX",
-      "slug": "cxworld-capframex",
-      "version": "1.9.2.4",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/CXWorld/CapFrameX/1.9.2.4/CXWorld.CapFrameX.installer.yaml",
-        "https://github.com/CXWorld/CapFrameX/releases/download/v1.9.2/release_1.9.2_installer.zip",
-        "https://github.com/CXWorld/CapFrameX/releases/download/v1.9.2/release_1.9.2_portable.zip"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Duplicati/Duplicati/2.4.1.2/Duplicati.Duplicati.installer.yaml",
+        "https://github.com/duplicati/duplicati/releases/download/v2.4.1.2_stable_2026-11-30/duplicati-2.4.1.2_stable_2026-11-30-win-x86-gui.msi",
+        "https://github.com/duplicati/duplicati/releases/download/v2.4.1.2_stable_2026-11-30/duplicati-2.4.1.2_stable_2026-11-30-win-x64-gui.msi",
+        "https://github.com/duplicati/duplicati/releases/download/v2.4.1.2_stable_2026-11-30/duplicati-2.4.1.2_stable_2026-11-30-win-arm64-gui.msi"
       ],
       "candidate_version": "",
       "candidate_url": "",
