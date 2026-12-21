@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "tool_version": "1.1.0",
-  "checked_at": "2026-12-21T02:44:22.1764333Z",
+  "checked_at": "2026-12-21T09:47:53.0217988Z",
   "enabled": true,
-  "config_from_server": true,
+  "config_from_server": false,
   "config": {
     "max_per_run": 100,
     "interval_hours": 6,
@@ -13,16 +13,16 @@
   },
   "ran_probe": false,
   "last_probe_at": "2026-12-20T23:42:19.8497461Z",
-  "catalog_revision": 414,
+  "catalog_revision": 0,
   "total_keys": 0,
   "hidden": 0,
   "cycle_position": 0,
-  "error": "",
+  "error": "catalog rejected (BadEnvelope: envelope format / size)",
   "pages": {
-    "catalog_revision": 414,
-    "changed": true,
-    "freshness": "ok",
-    "availability": "ok",
+    "catalog_revision": 0,
+    "changed": false,
+    "freshness": "skipped",
+    "availability": "skipped",
     "error": ""
   },
   "last_probe": {
