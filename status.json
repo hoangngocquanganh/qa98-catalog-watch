@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "tool_version": "1.1.0",
-  "checked_at": "2026-12-23T15:09:15.4606381Z",
+  "checked_at": "2026-12-23T20:46:54.2864039Z",
   "enabled": true,
   "config_from_server": true,
   "config": {
@@ -11,12 +11,12 @@
     "concurrency_per_host": 2,
     "run_now_after": ""
   },
-  "ran_probe": true,
+  "ran_probe": false,
   "last_probe_at": "2026-12-23T15:09:15.4606381Z",
   "catalog_revision": 414,
-  "total_keys": 1016,
-  "hidden": 58,
-  "cycle_position": 701,
+  "total_keys": 0,
+  "hidden": 0,
+  "cycle_position": 0,
   "error": "",
   "pages": {
     "catalog_revision": 414,
@@ -301,13 +301,6 @@
       "slug": "cygwin-cygwin",
       "winget_id": "Cygwin.Cygwin",
       "version": "3.7.0-0.590.gdae171e433cd",
-      "installer_type": "exe",
-      "silent_switch": true
-    },
-    {
-      "slug": "deepl-deepl",
-      "winget_id": "DeepL.DeepL",
-      "version": "26.11.2",
       "installer_type": "exe",
       "silent_switch": true
     },
@@ -1108,7 +1101,7 @@
       "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Adobe Inc., OU=AAM 256, O=Adobe Inc., L=San Jose, S=ca, C=US, SERIALNUMBER=2748129, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US\"; cùng chứng chỉ với bản tham chiếu 6.11.0.478.6 (harvest, thumbprint trùng); 3.2 MB (tham chiếu 3.2 MB)",
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Adobe/CreativeCloud/6.11.0.478.6/Adobe.CreativeCloud.installer.yaml",
       "candidate_version": "6.11.1.1.9",
-      "checked_at": "2026-12-21T22:06:59.4768175Z"
+      "checked_at": "2026-12-23T19:59:35.9979499Z"
     },
     {
       "vkey": "w:anthropic.claudecode|2.1.334",
@@ -1116,19 +1109,19 @@
       "winget_id": "Anthropic.ClaudeCode",
       "version": "2.1.334",
       "kind": "winget_newer",
-      "url": "https://downloads.claude.ai/claude-code-releases/2.1.351/win32-x64/claude.exe",
-      "sha256": "75202132ee12f652d018d711092243bbfce75c36b450b3d705ade897f6196f5a",
-      "size": 319077536,
+      "url": "https://downloads.claude.ai/claude-code-releases/2.1.356/win32-x64/claude.exe",
+      "sha256": "3b0d13887fd48acda609da307745b241e334b613016ac55eb976f87202e48bd5",
+      "size": 328457888,
       "signer_subject": "CN=\"Anthropic, PBC\", O=\"Anthropic, PBC\", L=San Francisco, S=California, C=US, SERIALNUMBER=4860621, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
       "signer_thumbprint": "60C2D9C51F09822FFF4F194DE9EEDB67451292D1",
       "final_host": "downloads.claude.ai",
       "hosts": [
         "downloads.claude.ai"
       ],
-      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=\"Anthropic, PBC\", O=\"Anthropic, PBC\", L=San Francisco, S=California, C=US, SERIALNUMBER=4860621, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US\"; cùng chứng chỉ với bản tham chiếu 2.1.351 (winget, thumbprint trùng); 304.3 MB (tham chiếu 304.3 MB)",
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=\"Anthropic, PBC\", O=\"Anthropic, PBC\", L=San Francisco, S=California, C=US, SERIALNUMBER=4860621, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US\"; cùng chứng chỉ với bản tham chiếu 2.1.351 (winget, thumbprint trùng); 313.2 MB (tham chiếu 304.3 MB)",
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Anthropic/ClaudeCode/2.1.334/Anthropic.ClaudeCode.installer.yaml",
-      "candidate_version": "2.1.351",
-      "checked_at": "2026-12-21T22:06:59.4768175Z"
+      "candidate_version": "2.1.356",
+      "checked_at": "2026-12-23T19:59:35.9979499Z"
     },
     {
       "vkey": "w:anydesk.anydesk|9.8.4",
@@ -1148,7 +1141,7 @@
       "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=AnyDesk Software GmbH, O=AnyDesk Software GmbH, L=Stuttgart, S=Baden-Württemberg, C=DE\"; cùng chứng chỉ với bản tham chiếu 9.8.3 (harvest, thumbprint trùng); 8.3 MB (tham chiếu 8.2 MB)",
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/AnyDesk/AnyDesk/9.8.4/AnyDesk.AnyDesk.installer.yaml",
       "candidate_version": "9.8.6",
-      "checked_at": "2026-12-21T22:06:59.4768175Z"
+      "checked_at": "2026-12-23T19:59:35.9979499Z"
     },
     {
       "vkey": "w:aomei.backupper.standard|8.5.1",
@@ -1167,7 +1160,7 @@
       ],
       "evidence_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới); Authenticode hợp lệ, ký bởi \"CN=AOMEI International Network Limited, O=AOMEI International Network Limited, L=Kwun Tong, S=Kowloon, C=HK, OID.1.3.6.1.4.1.311.60.2.1.3=HK, SERIALNUMBER=67838642, OID.2.5.4.15=Private Organization\"; cùng chứng chỉ với bản tham chiếu 8.5.1 (pin, thumbprint trùng); 191.0 MB (tham chiếu 191.2 MB)",
       "from_url": "https://www.aomeiget.com/download/adb/AOMEIBackupperStd.exe",
-      "checked_at": "2026-12-21T22:06:59.4768175Z"
+      "checked_at": "2026-12-23T19:59:35.9979499Z"
     },
     {
       "vkey": "w:argotronic.argusmonitor|7.5.1.3200",
@@ -1187,7 +1180,7 @@
       "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"E=zertifikat@argotronic.com, CN=Argotronic eGbR, O=Argotronic eGbR, STREET=Josef-Wirth-Weg 16 a, L=Muenchen, S=Bayern, C=DE, OID.1.3.6.1.4.1.311.60.2.1.1=Muenchen, OID.1.3.6.1.4.1.311.60.2.1.2=Bayern, OID.1.3.6.1.4.1.311.60.2.1.3=DE, SERIALNUMBER=GsR 1164, OID.2.5.4.15=Private Organization\"; cùng chứng chỉ với bản tham chiếu 7.5.1.3200 (pin, thumbprint trùng); 15.8 MB (tham chiếu 15.1 MB)",
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Argotronic/ArgusMonitor/7.5.1.3200/Argotronic.ArgusMonitor.installer.yaml",
       "candidate_version": "7.5.1.3202",
-      "checked_at": "2026-12-21T22:06:59.4768175Z"
+      "checked_at": "2026-12-23T19:59:35.9979499Z"
     },
     {
       "vkey": "w:autodesk.fusion|2707.1.23",
@@ -1207,7 +1200,7 @@
       "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=\"Autodesk, Inc.\", O=\"Autodesk, Inc.\", L=San Francisco, S=California, C=US\"; cùng chứng chỉ với bản tham chiếu 2706.1.17 (harvest, thumbprint trùng); 13.0 MB (tham chiếu 13.0 MB)",
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Autodesk/Fusion/2707.1.23/Autodesk.Fusion.installer.yaml",
       "candidate_version": "2707.1.38",
-      "checked_at": "2026-12-21T22:06:59.4768175Z"
+      "checked_at": "2026-12-23T19:59:35.9979499Z"
     },
     {
       "vkey": "w:betterbird.betterbird|153.8.0",
@@ -1247,7 +1240,7 @@
       "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Bitsum Technologies (Bitsum LLC), O=Bitsum Technologies (Bitsum LLC), L=Morristown, S=Tennessee, C=US, SERIALNUMBER=000681038, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Tennessee, OID.1.3.6.1.4.1.311.60.2.1.3=US\"; cùng chứng chỉ với bản tham chiếu 19.0.0.94 (harvest, thumbprint trùng); 3.7 MB (tham chiếu 3.6 MB)",
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/b/BitSum/ProcessLasso/19.1.0.46/BitSum.ProcessLasso.installer.yaml",
       "candidate_version": "19.2.0.40",
-      "checked_at": "2026-12-21T22:06:59.4768175Z"
+      "checked_at": "2026-12-23T19:59:35.9979499Z"
     },
     {
       "vkey": "w:box.box|2.55.145",
@@ -1270,24 +1263,44 @@
       "checked_at": "2026-12-23T08:51:45.7774786Z"
     },
     {
+      "vkey": "w:canva.cavalry|2.8.1",
+      "slug": "canva-cavalry",
+      "winget_id": "Canva.Cavalry",
+      "version": "2.8.1",
+      "kind": "winget_newer",
+      "url": "https://cavalry.studio/downloads/latest/Cavalry.msi",
+      "sha256": "9cd24fb912c4797f4d39e7b154bd7c81e15ab79b01f87a672c7564e36e2f2059",
+      "size": 160288768,
+      "signer_subject": "CN=Scene Group Limited, O=Scene Group Limited, S=West Sussex, C=GB, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=GB, SERIALNUMBER=12051157",
+      "signer_thumbprint": "F60FDB4CF1CBAD31E268D191892054F02E2E3DCA",
+      "final_host": "cavalry.studio",
+      "hosts": [
+        "cavalry.studio"
+      ],
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Scene Group Limited, O=Scene Group Limited, S=West Sussex, C=GB, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=GB, SERIALNUMBER=12051157\"; cùng chứng chỉ với bản tham chiếu 2.8.1 (pin, thumbprint trùng); 152.9 MB (tham chiếu 151.1 MB)",
+      "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/Canva/Cavalry/2.8.1/Canva.Cavalry.installer.yaml",
+      "candidate_version": "2.8.2",
+      "checked_at": "2026-12-23T19:59:35.9979499Z"
+    },
+    {
       "vkey": "w:clockify.clockify|2.4.4",
       "slug": "clockify-clockify",
       "winget_id": "Clockify.Clockify",
       "version": "2.4.4",
       "kind": "winget_newer",
       "url": "https://clockify.me/downloads/clockify-setup.msi",
-      "sha256": "a056a3105accad8aca4d05188e7a645a5dfcfe72fdce23bc91330882ae194499",
-      "size": 130940928,
+      "sha256": "754e4b256d6dcaed2737d5d40c37bd2508f5549bb8fd15d245b277ec16b45c6c",
+      "size": 112513024,
       "signer_subject": "OID.1.3.6.1.4.1.311.60.2.1.3=US, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.2.5.4.15=Private Organization, CN=Cake.com Inc., SERIALNUMBER=7501038, O=Cake.com Inc., L=Palo Alto, S=California, C=US",
       "signer_thumbprint": "07AB59AD4AF0A010AD74CE6D675593098BCAE3E7",
       "final_host": "clockify.me",
       "hosts": [
         "clockify.me"
       ],
-      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"OID.1.3.6.1.4.1.311.60.2.1.3=US, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.2.5.4.15=Private Organization, CN=Cake.com Inc., SERIALNUMBER=7501038, O=Cake.com Inc., L=Palo Alto, S=California, C=US\"; cùng chứng chỉ với bản tham chiếu 2.4.4 (pin, thumbprint trùng); 124.9 MB (tham chiếu 124.9 MB)",
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"OID.1.3.6.1.4.1.311.60.2.1.3=US, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.2.5.4.15=Private Organization, CN=Cake.com Inc., SERIALNUMBER=7501038, O=Cake.com Inc., L=Palo Alto, S=California, C=US\"; cùng chứng chỉ với bản tham chiếu 2.4.4 (pin, thumbprint trùng); 107.3 MB (tham chiếu 124.9 MB)",
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/Clockify/Clockify/2.4.4/Clockify.Clockify.installer.yaml",
-      "candidate_version": "2.4.5",
-      "checked_at": "2026-12-21T22:06:59.4768175Z"
+      "candidate_version": "2.4.6",
+      "checked_at": "2026-12-23T19:59:35.9979499Z"
     },
     {
       "vkey": "w:deepl.deepl|26.11.2",
@@ -1316,8 +1329,8 @@
       "version": "2.16.4",
       "kind": "winget_newer",
       "url": "https://firealpaca.com/download/win64",
-      "sha256": "8616e9d3f6f7733edaed87f3e67fd0534034290ea3e0436e2e6e6b14b3f703ec",
-      "size": 58158976,
+      "sha256": "aacf9b6554a6a5e0f7eff476e8ba5e6b1569f26d8760c9371aa4408e58921fd7",
+      "size": 58175232,
       "signer_subject": "CN=PGN INC., O=PGN INC., S=Tokyo, C=JP",
       "signer_thumbprint": "FBE1421252F2D42FE399B5E2EE0A709EFBD4EFA8",
       "final_host": "firealpaca.com",
@@ -1326,8 +1339,8 @@
       ],
       "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=PGN INC., O=PGN INC., S=Tokyo, C=JP\"; cùng chứng chỉ với bản tham chiếu 2.16.4 (pin, thumbprint trùng); 55.5 MB (tham chiếu 55.5 MB)",
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/f/FireAlpaca/FireAlpaca/2.16.4/FireAlpaca.FireAlpaca.installer.yaml",
-      "candidate_version": "2.16.5",
-      "checked_at": "2026-12-21T22:06:59.4768175Z"
+      "candidate_version": "2.16.6",
+      "checked_at": "2026-12-23T19:59:35.9979499Z"
     },
     {
       "vkey": "w:florianheidenreich.mp3tag|3.37",
@@ -1335,9 +1348,9 @@
       "winget_id": "FlorianHeidenreich.Mp3tag",
       "version": "3.37",
       "kind": "winget_newer",
-      "url": "https://download.mp3tag.de/mp3tag-v3.37.1-setup.exe",
-      "sha256": "22ecb19c91009396aef78d1d36988ac710243b773f445c6ffde7eb60cc09285c",
-      "size": 5538800,
+      "url": "https://download.mp3tag.de/mp3tag-v3.37.2-setup.exe",
+      "sha256": "25634ff90b7fea928da4893d33cdb82b99f686a02460414411ba2beba312b229",
+      "size": 5551232,
       "signer_subject": "CN=Florian Heidenreich, O=Florian Heidenreich, S=Sachsen, C=DE",
       "signer_thumbprint": "FE241A74DA11E6A0AAFCEFDC285906C7414A853E",
       "final_host": "download.mp3tag.de",
@@ -1346,8 +1359,8 @@
       ],
       "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Florian Heidenreich, O=Florian Heidenreich, S=Sachsen, C=DE\"; cùng chứng chỉ với bản tham chiếu 3.37.1 (winget, thumbprint trùng); 5.3 MB (tham chiếu 5.3 MB)",
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/f/FlorianHeidenreich/Mp3tag/3.37/FlorianHeidenreich.Mp3tag.installer.yaml",
-      "candidate_version": "3.37.1",
-      "checked_at": "2026-12-21T22:06:59.4768175Z"
+      "candidate_version": "3.37.2",
+      "checked_at": "2026-12-23T19:59:35.9979499Z"
     },
     {
       "vkey": "w:freeplane.freeplane|1.13.5",
@@ -1360,15 +1373,15 @@
       "size": 110605856,
       "signer_subject": "CN=Open Source Developer Dmitry Polivaev, O=Open Source Developer, L=Munich, S=Bavaria, C=DE",
       "signer_thumbprint": "A81DBAE0287FECA724BEDC9FEB5797ACA026E6CB",
-      "final_host": "netactuate.dl.sourceforge.net",
+      "final_host": "pilotfiber.dl.sourceforge.net",
       "hosts": [
         "sourceforge.net",
         "downloads.sourceforge.net",
-        "netactuate.dl.sourceforge.net"
+        "pilotfiber.dl.sourceforge.net"
       ],
       "evidence_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới); SHA-256 trùng tệp đã duyệt (cùng tệp, chỉ đổi link)",
       "from_url": "https://sourceforge.net/projects/freeplane/files/freeplane%20stable/Freeplane-Setup-1.13.5.exe/download",
-      "checked_at": "2026-12-21T22:06:59.4768175Z"
+      "checked_at": "2026-12-23T19:59:35.9979499Z"
     },
     {
       "vkey": "w:glarysoft.glaryutilities|6.50.0.54",
@@ -1377,8 +1390,8 @@
       "version": "6.50.0.54",
       "kind": "same_url_new_hash",
       "url": "https://download.glarysoft.com/gusetup.exe",
-      "sha256": "2a484525a5b8270b20b557ddec10ad4478c0976f40f2f3ee8ae51272d6d61d93",
-      "size": 33006168,
+      "sha256": "923a5c961cb201ae9d4dcdd8aa4f27447c44ea9b9b9a91c592c5e0a9f1317a7c",
+      "size": 33005616,
       "signer_subject": "CN=Glarysoft Ltd, O=Glarysoft Ltd, S=Beijing, C=CN, SERIALNUMBER=91110108680456115E, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.1=Haidian District, OID.1.3.6.1.4.1.311.60.2.1.2=Beijing, OID.1.3.6.1.4.1.311.60.2.1.3=CN",
       "signer_thumbprint": "90CB5CB0A58D79135C213220E02C6209C6F8DC8E",
       "final_host": "download.glarysoft.com",
@@ -1387,7 +1400,7 @@
       ],
       "evidence_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới); Authenticode hợp lệ, ký bởi \"CN=Glarysoft Ltd, O=Glarysoft Ltd, S=Beijing, C=CN, SERIALNUMBER=91110108680456115E, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.1=Haidian District, OID.1.3.6.1.4.1.311.60.2.1.2=Beijing, OID.1.3.6.1.4.1.311.60.2.1.3=CN\"; cùng chứng chỉ với bản tham chiếu 6.50.0.54 (pin, thumbprint trùng); 31.5 MB (tham chiếu 27.2 MB)",
       "from_url": "https://download.glarysoft.com/gusetup.exe",
-      "checked_at": "2026-12-21T22:06:59.4768175Z"
+      "checked_at": "2026-12-23T19:59:35.9979499Z"
     },
     {
       "vkey": "w:google.chrome.dev|160.0.8171.0",
@@ -1474,7 +1487,7 @@
       "slug": "jtksoftware-joytokey",
       "winget_id": "JTKsoftware.JoyToKey",
       "version": "7.4.0",
-      "kind": "same_url_new_hash",
+      "kind": "winget_newer",
       "url": "https://joytokey.net/download/JoyToKeySetup_en.exe",
       "sha256": "f30603fc80663126bb02c9162064a415da006cc2538553b035a6b22c7baa0164",
       "size": 3555984,
@@ -1484,9 +1497,10 @@
       "hosts": [
         "joytokey.net"
       ],
-      "evidence_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới); Authenticode hợp lệ, ký bởi \"CN=\"FREE COLORS, LTD.\", O=\"FREE COLORS, LTD.\", L=SAITAMA, S=Saitama-ken, C=JP\"; cùng người ký với bản tham chiếu 7.4.0 (pin), chứng chỉ đã gia hạn; 3.4 MB (tham chiếu 3.4 MB)",
-      "from_url": "https://joytokey.net/download/JoyToKeySetup_en.exe",
-      "checked_at": "2026-12-21T22:06:59.4768175Z"
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=\"FREE COLORS, LTD.\", O=\"FREE COLORS, LTD.\", L=SAITAMA, S=Saitama-ken, C=JP\"; cùng người ký với bản tham chiếu 7.4.0 (pin), chứng chỉ đã gia hạn; 3.4 MB (tham chiếu 3.4 MB)",
+      "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JTKsoftware/JoyToKey/7.4.0/JTKsoftware.JoyToKey.installer.yaml",
+      "candidate_version": "7.4.1",
+      "checked_at": "2026-12-23T19:59:35.9979499Z"
     },
     {
       "vkey": "w:kakao.kakaotalk|26.10.0.5364",
@@ -1503,10 +1517,10 @@
       "hosts": [
         "app-pc.kakaocdn.net"
       ],
-      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Kakao Corp., O=Kakao Corp., L=Jeju-si, S=Jeju-do, C=KR\"; SHA-256 trùng manifest winget-pkgs bản 26.11.0.5380; 78.3 MB",
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Kakao Corp., O=Kakao Corp., L=Jeju-si, S=Jeju-do, C=KR\"; cùng chứng chỉ với bản tham chiếu 26.11.0.5380 (winget, thumbprint trùng); 78.3 MB (tham chiếu 78.3 MB)",
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/k/Kakao/KakaoTalk/26.10.0.5364/Kakao.KakaoTalk.installer.yaml",
       "candidate_version": "26.11.0.5380",
-      "checked_at": "2026-12-21T22:06:59.4768175Z"
+      "checked_at": "2026-12-23T19:59:35.9979499Z"
     },
     {
       "vkey": "w:kde.kate|26.11.80",
@@ -1526,7 +1540,7 @@
       "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=K Desktop Environment e.V., O=K Desktop Environment e.V., S=Berlin, C=DE, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=DE, SERIALNUMBER=VR 31685\"; cùng chứng chỉ với bản tham chiếu 26.11.80 (pin, thumbprint trùng); 103.6 MB (tham chiếu 101.6 MB)",
       "from_url": "https://cdn.kde.org/ci-builds/utilities/kate/release-26.12/windows/kate-release_26.12-13077-windows-cl-msvc2022-x86_64.exe",
       "candidate_version": "26.12.0",
-      "checked_at": "2026-12-21T22:06:59.4768175Z"
+      "checked_at": "2026-12-23T19:59:35.9979499Z"
     },
     {
       "vkey": "w:logitech.ghub|2026.7.992920",
@@ -1546,7 +1560,7 @@
       "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Logitech Inc, O=Logitech Inc, L=Newark, S=California, C=US, SERIALNUMBER=1067879, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=California, OID.1.3.6.1.4.1.311.60.2.1.3=US\"; cùng chứng chỉ với bản tham chiếu 2026.8.1032159 (winget, thumbprint trùng); 68.0 MB (tham chiếu 68.0 MB)",
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/l/Logitech/GHUB/2026.7.992920/Logitech.GHUB.installer.yaml",
       "candidate_version": "2026.8.1032159",
-      "checked_at": "2026-12-21T22:06:59.4768175Z"
+      "checked_at": "2026-12-23T19:59:35.9979499Z"
     },
     {
       "vkey": "w:logitech.optionsplus|3.0.1033034",
@@ -1805,12 +1819,6 @@
       "reason_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới): kích thước bất thường (12.2 MB, bản tham chiếu 7.1 MB, lệch quá ±50 %) (SHA-256 2680c492e62ff3e09d886d5f66f87e0eca96df157bfb074e30b563da11d898a2, 12.2 MB)"
     },
     {
-      "vkey": "w:canva.cavalry|2.8.1",
-      "slug": "canva-cavalry",
-      "version": "2.8.1",
-      "reason_vi": "installer của manifest winget-pkgs bản mới hơn: SHA-256 không trùng manifest winget-pkgs của link này (SHA-256 9cd24fb912c4797f4d39e7b154bd7c81e15ab79b01f87a672c7564e36e2f2059, 152.9 MB)"
-    },
-    {
       "vkey": "w:delugeteam.deluge|2.2.0",
       "slug": "delugeteam-deluge",
       "version": "2.2.0",
@@ -1874,19 +1882,31 @@
       "vkey": "w:nikse.subtitleedit|5.4.0",
       "slug": "nikse-subtitleedit",
       "version": "5.4.0",
-      "reason_vi": "installer của manifest winget-pkgs bản mới hơn: tệp không có chữ ký Authenticode hợp lệ (NotSigned) (SHA-256 1f99f2807df3fa463d458dc937bb92d80740671316bcd08d5c910d319aa7807b, 59.8 MB)"
+      "reason_vi": "hết hạn mức tải của lượt này, để lượt sau"
+    },
+    {
+      "vkey": "w:nordsecurity.nordpass|7.13.7",
+      "slug": "nordsecurity-nordpass",
+      "version": "7.13.7",
+      "reason_vi": "hết hạn mức tải của lượt này, để lượt sau"
+    },
+    {
+      "vkey": "w:ocenaudio.ocenaudio|3.22.3",
+      "slug": "ocenaudio-ocenaudio",
+      "version": "3.22.3",
+      "reason_vi": "hết hạn mức tải của lượt này, để lượt sau"
     },
     {
       "vkey": "w:passmark.performancetest|11.1.1014.0",
       "slug": "passmark-performancetest",
       "version": "11.1.1014.0",
-      "reason_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới): chưa có chữ ký tham chiếu của gói (bản tốt đã ghim) để đối chiếu; tệp mới ký bởi \"CN=PassMark Software Pty Ltd, O=PassMark Software Pty Ltd, S=New South Wales, C=AU, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=AU, SERIALNUMBER=49 099 321 392\" (SHA-256 b925a90d7ba6083a0d99195d169216ef1281e312f9e354036e2a53411e84da96, 151.1 MB); winget-pkgs chưa có bản mới hơn 11.1.1014.0"
+      "reason_vi": "hết hạn mức tải của lượt này, để lượt sau; winget-pkgs chưa có bản mới hơn 11.1.1014.0"
     },
     {
       "vkey": "w:paulpacifico.shutterencoder|20.5",
       "slug": "paulpacifico-shutterencoder",
       "version": "20.5",
-      "reason_vi": "máy chủ chặn bot: tải được với User-Agent trình duyệt + Referer trang chủ: HTTP 503"
+      "reason_vi": "hết hạn mức tải của lượt này, để lượt sau"
     },
     {
       "vkey": "w:pearai.pearai|1.8.9",
@@ -1898,13 +1918,13 @@
       "vkey": "w:razerinc.razerinstaller.synapse3|1.22.0.737",
       "slug": "razerinc-razerinstaller-synapse3",
       "version": "1.22.0.737",
-      "reason_vi": "máy chủ chặn bot: tải được với User-Agent trình duyệt + Referer trang chủ: HTTP 403; winget-pkgs chưa có bản mới hơn 1.22.0.737"
+      "reason_vi": "hết hạn mức tải của lượt này, để lượt sau; winget-pkgs chưa có bản mới hơn 1.22.0.737"
     },
     {
       "vkey": "w:techpowerup.gpu-z|2.72.0",
       "slug": "techpowerup-gpu-z",
       "version": "2.72.0",
-      "reason_vi": "link cố định không ghi số phiên bản: HTTP 404; winget-pkgs chưa có bản mới hơn 2.72.0"
+      "reason_vi": "hết hạn mức tải của lượt này, để lượt sau; winget-pkgs chưa có bản mới hơn 2.72.0"
     },
     {
       "vkey": "w:techpowerup.nvcleanstall|1.19.0",
