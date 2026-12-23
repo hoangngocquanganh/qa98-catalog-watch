@@ -1,21 +1,22 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-23T08:51:37.5644596Z",
+  "updated_at": "2026-12-23T19:59:31.210104Z",
   "catalog_revision": 414,
   "last_run": {
-    "at": "2026-12-23T08:51:37.5644596Z",
-    "seconds": 8,
-    "checked": 4,
-    "downloads": 2,
-    "downloaded_mb": 190,
+    "at": "2026-12-23T19:59:31.210104Z",
+    "seconds": 4,
+    "checked": 32,
+    "downloads": 3,
+    "downloaded_mb": 227,
     "pinned": 0,
-    "skipped": 4,
+    "skipped": 32,
     "transient": 0,
     "deferred": 0,
     "skip_reasons": {
-      "authenticode NotSigned": 2,
-      "neutral version but installer differs by arch …; split versions per arch to pin": 1,
-      "installer type … not supported by pinned route": 1
+      "neutral version but installer differs by arch …; split versions per arch to pin": 19,
+      "installer type … not supported by pinned route": 9,
+      "authenticode NotSigned": 3,
+      "winget manifest missing": 1
     }
   },
   "entries": [
@@ -1609,7 +1610,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-16T13:32:26.747598Z",
+      "checked_at": "2026-12-23T19:59:31.210104Z",
       "silent_check": "ok"
     },
     {
@@ -1774,7 +1775,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-16T13:32:26.747598Z",
+      "checked_at": "2026-12-23T19:59:31.210104Z",
       "silent_check": "exe_no_switch"
     },
     {
@@ -1792,7 +1793,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-16T13:32:26.747598Z",
+      "checked_at": "2026-12-23T19:59:31.210104Z",
       "silent_check": "exe"
     },
     {
@@ -2010,7 +2011,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-16T13:32:26.747598Z",
+      "checked_at": "2026-12-23T19:59:31.210104Z",
       "silent_check": "ok"
     },
     {
@@ -2505,7 +2506,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-16T13:32:26.747598Z",
+      "checked_at": "2026-12-23T19:59:31.210104Z",
       "silent_check": "ok"
     },
     {
@@ -3224,7 +3225,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-16T13:32:26.747598Z",
+      "checked_at": "2026-12-23T19:59:31.210104Z",
       "silent_check": "ok"
     },
     {
@@ -3268,7 +3269,7 @@
     {
       "key": "deepl.deepl|26.11.2|neutral",
       "status": "skipped",
-      "reason": "installer type 'exe' not supported by pinned route",
+      "reason": "winget manifest missing",
       "id": "DeepL.DeepL",
       "version": "26.11.2",
       "arch": "neutral",
@@ -3280,8 +3281,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-16T13:32:26.747598Z",
-      "silent_check": "exe"
+      "checked_at": "2026-12-23T19:59:31.210104Z"
     },
     {
       "key": "deezer.deezer|8.0.10|neutral",
@@ -3371,7 +3371,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-16T13:32:26.747598Z",
+      "checked_at": "2026-12-23T19:59:31.210104Z",
       "silent_check": "exe"
     },
     {
@@ -3662,7 +3662,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-16T13:32:26.747598Z",
+      "checked_at": "2026-12-23T19:59:31.210104Z",
       "silent_check": "exe_no_switch"
     },
     {
@@ -3718,7 +3718,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-16T13:32:26.747598Z",
+      "checked_at": "2026-12-23T19:59:31.210104Z",
       "silent_check": "exe"
     },
     {
@@ -3736,7 +3736,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-16T13:32:26.747598Z",
+      "checked_at": "2026-12-23T19:59:31.210104Z",
       "silent_check": "ok"
     },
     {
@@ -3844,7 +3844,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-16T13:32:26.747598Z",
+      "checked_at": "2026-12-23T19:59:31.210104Z",
       "silent_check": "ok"
     },
     {
@@ -3898,7 +3898,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-16T13:32:26.747598Z",
+      "checked_at": "2026-12-23T19:59:31.210104Z",
       "silent_check": "ok"
     },
     {
@@ -5268,7 +5268,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-16T13:32:26.747598Z",
+      "checked_at": "2026-12-23T19:59:31.210104Z",
       "silent_check": "exe"
     },
     {
@@ -7459,7 +7459,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-16T13:32:26.747598Z",
+      "checked_at": "2026-12-23T19:59:31.210104Z",
       "silent_check": "ok"
     },
     {
@@ -7883,7 +7883,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-16T13:32:26.747598Z",
+      "checked_at": "2026-12-23T19:59:31.210104Z",
       "silent_check": "ok"
     },
     {
@@ -8879,7 +8879,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-16T13:32:26.747598Z",
+      "checked_at": "2026-12-23T19:59:31.210104Z",
       "silent_check": "ok"
     },
     {
@@ -9063,7 +9063,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-16T13:32:26.747598Z",
+      "checked_at": "2026-12-23T19:59:31.210104Z",
       "silent_check": "ok"
     },
     {
@@ -9993,7 +9993,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-16T13:32:26.747598Z",
+      "checked_at": "2026-12-23T19:59:31.210104Z",
       "silent_check": "exe"
     },
     {
@@ -10011,7 +10011,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-16T13:32:26.747598Z",
+      "checked_at": "2026-12-23T19:59:31.210104Z",
       "silent_check": "exe"
     },
     {
@@ -10083,7 +10083,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-16T13:32:26.747598Z",
+      "checked_at": "2026-12-23T19:59:31.210104Z",
       "silent_check": "ok"
     },
     {
@@ -12142,7 +12142,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-16T13:32:26.747598Z",
+      "checked_at": "2026-12-23T19:59:31.210104Z",
       "silent_check": "ok"
     },
     {
@@ -13207,7 +13207,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-16T13:32:26.747598Z",
+      "checked_at": "2026-12-23T19:59:31.210104Z",
       "silent_check": "ok"
     },
     {
@@ -14026,7 +14026,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-16T13:32:26.747598Z",
+      "checked_at": "2026-12-23T19:59:31.210104Z",
       "silent_check": "ok"
     },
     {
@@ -14341,7 +14341,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-16T13:32:26.747598Z",
+      "checked_at": "2026-12-23T19:59:31.210104Z",
       "silent_check": "exe"
     },
     {
@@ -15233,7 +15233,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-16T13:32:26.747598Z",
+      "checked_at": "2026-12-23T19:59:31.210104Z",
       "silent_check": "ok"
     },
     {
@@ -16543,7 +16543,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-16T13:32:26.747598Z",
+      "checked_at": "2026-12-23T19:59:31.210104Z",
       "silent_check": "exe"
     },
     {
@@ -16690,7 +16690,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-16T13:32:26.747598Z",
+      "checked_at": "2026-12-23T19:59:31.210104Z",
       "silent_check": "ok"
     },
     {
@@ -16708,7 +16708,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-16T13:32:26.747598Z",
+      "checked_at": "2026-12-23T19:59:31.210104Z",
       "silent_check": "ok"
     },
     {
@@ -18399,7 +18399,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-16T13:32:26.747598Z",
+      "checked_at": "2026-12-23T19:59:31.210104Z",
       "silent_check": "ok"
     },
     {
@@ -18925,7 +18925,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-16T13:32:26.747598Z",
+      "checked_at": "2026-12-23T19:59:31.210104Z",
       "silent_check": "ok"
     },
     {
@@ -19164,7 +19164,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-16T13:32:26.747598Z",
+      "checked_at": "2026-12-23T19:59:31.210104Z",
       "silent_check": "ok"
     },
     {
