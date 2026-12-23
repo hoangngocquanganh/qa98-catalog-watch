@@ -1,18 +1,22 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-22T20:27:19.8043053Z",
+  "updated_at": "2026-12-23T08:51:37.5644596Z",
   "catalog_revision": 414,
   "last_run": {
-    "at": "2026-12-22T20:27:19.8043053Z",
-    "seconds": 0,
-    "checked": 0,
-    "downloads": 0,
-    "downloaded_mb": 0,
+    "at": "2026-12-23T08:51:37.5644596Z",
+    "seconds": 8,
+    "checked": 4,
+    "downloads": 2,
+    "downloaded_mb": 190,
     "pinned": 0,
-    "skipped": 0,
+    "skipped": 4,
     "transient": 0,
     "deferred": 0,
-    "skip_reasons": {}
+    "skip_reasons": {
+      "authenticode NotSigned": 2,
+      "neutral version but installer differs by arch …; split versions per arch to pin": 1,
+      "installer type … not supported by pinned route": 1
+    }
   },
   "entries": [
     {
@@ -4352,7 +4356,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-15T21:47:07.9550159Z",
+      "checked_at": "2026-12-23T08:51:37.5644596Z",
       "silent_check": "ok"
     },
     {
@@ -4913,7 +4917,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-15T21:47:07.9550159Z",
+      "checked_at": "2026-12-23T08:51:37.5644596Z",
       "silent_check": "ok"
     },
     {
@@ -5099,7 +5103,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-15T21:47:07.9550159Z",
+      "checked_at": "2026-12-23T08:51:37.5644596Z",
       "silent_check": "ok"
     },
     {
@@ -19289,7 +19293,7 @@
       "signer_subject": "",
       "signer_thumbprint": "",
       "allowed_hosts": [],
-      "checked_at": "2026-12-15T21:47:07.9550159Z",
+      "checked_at": "2026-12-23T08:51:37.5644596Z",
       "silent_check": "ok"
     },
     {
