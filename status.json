@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "tool_version": "1.1.0",
-  "checked_at": "2026-12-24T14:57:28.5525698Z",
+  "checked_at": "2026-12-24T20:35:03.401213Z",
   "enabled": true,
   "config_from_server": true,
   "config": {
@@ -11,12 +11,12 @@
     "concurrency_per_host": 2,
     "run_now_after": ""
   },
-  "ran_probe": true,
+  "ran_probe": false,
   "last_probe_at": "2026-12-24T14:57:28.5525698Z",
   "catalog_revision": 414,
-  "total_keys": 1016,
-  "hidden": 60,
-  "cycle_position": 827,
+  "total_keys": 0,
+  "hidden": 0,
+  "cycle_position": 0,
   "error": "",
   "pages": {
     "catalog_revision": 414,
@@ -1061,13 +1061,6 @@
       "silent_switch": true
     },
     {
-      "slug": "wire-wire",
-      "winget_id": "wire.wire",
-      "version": "3.46.5382",
-      "installer_type": "exe",
-      "silent_switch": true
-    },
-    {
       "slug": "yandex-browser",
       "winget_id": "Yandex.Browser",
       "version": "26.11.2.1267",
@@ -1676,6 +1669,26 @@
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/Perplexity/Comet/157.0.8103.368/Perplexity.Comet.installer.yaml",
       "candidate_version": "159.0.8154.574",
       "checked_at": "2026-12-24T08:57:08.4961029Z"
+    },
+    {
+      "vkey": "w:quora.poe|1.1.40",
+      "slug": "quora-poe",
+      "winget_id": "Quora.Poe",
+      "version": "1.1.40",
+      "kind": "winget_newer",
+      "url": "https://desktop-app.poecdn.net/downloads/PoeSetup.exe",
+      "sha256": "7289927f035ab6ab5613c69bad0b3db6196d68da602b43601f7eab8abaecb38c",
+      "size": 121218128,
+      "signer_subject": "CN=\"Quora, Inc.\", O=\"Quora, Inc.\", L=Mountain View, S=California, C=US",
+      "signer_thumbprint": "561122DC9236C32E04E1C80BFBBCE1B4A7EF619F",
+      "final_host": "desktop-app.poecdn.net",
+      "hosts": [
+        "desktop-app.poecdn.net"
+      ],
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=\"Quora, Inc.\", O=\"Quora, Inc.\", L=Mountain View, S=California, C=US\"; SHA-256 trùng manifest winget-pkgs bản 1.1.48; 115.6 MB",
+      "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/q/Quora/Poe/1.1.40/Quora.Poe.installer.yaml",
+      "candidate_version": "1.1.48",
+      "checked_at": "2026-12-24T20:01:12.4935435Z"
     },
     {
       "vkey": "w:rockstargames.launcher|1.0.110.3150",
