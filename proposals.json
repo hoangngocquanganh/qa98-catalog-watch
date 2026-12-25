@@ -2,7 +2,7 @@
   "schema": 1,
   "untrusted": true,
   "baseRevision": 414,
-  "generated_at": "2026-12-25T07:06:23.4249025Z",
+  "generated_at": "2026-12-25T14:43:50.9239839Z",
   "items": [
     {
       "key": "w:adobe.creativecloud|6.11.0.478.6",
@@ -996,9 +996,9 @@
       "slug": "techpowerup-gpu-z",
       "version": "2.72.0",
       "arch": "neutral",
-      "kind": "needs_review",
-      "outcome": "Broken",
-      "reason": "HTTP 404",
+      "kind": "transient",
+      "outcome": "Transient",
+      "reason": "timeout",
       "note": "https://us1-dl.techpowerup.com/files/GPU-Z.2.72.0.exe",
       "tried": [
         "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/TechPowerUp/GPU-Z/2.72.0/TechPowerUp.GPU-Z.installer.yaml",
@@ -1007,7 +1007,7 @@
       "candidate_version": "",
       "candidate_url": "",
       "candidate_sha256": "",
-      "evidence": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/TechPowerUp/GPU-Z/2.72.0/TechPowerUp.GPU-Z.installer.yaml winget manifest exists but installer does not serve the expected file"
+      "evidence": ""
     },
     {
       "key": "w:techpowerup.nvcleanstall|1.19.0",
@@ -1034,9 +1034,9 @@
       "slug": "techpowerup-throttlestop",
       "version": "9.7",
       "arch": "neutral",
-      "kind": "needs_review",
-      "outcome": "Broken",
-      "reason": "HTTP 404",
+      "kind": "transient",
+      "outcome": "Transient",
+      "reason": "timeout",
       "note": "https://uk2-dl.techpowerup.com/files/ThrottleStop_9.7.zip",
       "tried": [
         "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/TechPowerUp/ThrottleStop/9.7/TechPowerUp.ThrottleStop.installer.yaml",
@@ -1045,7 +1045,7 @@
       "candidate_version": "",
       "candidate_url": "",
       "candidate_sha256": "",
-      "evidence": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/TechPowerUp/ThrottleStop/9.7/TechPowerUp.ThrottleStop.installer.yaml winget manifest exists but installer does not serve the expected file"
+      "evidence": ""
     },
     {
       "key": "w:tidalmusicas.tidal|2.48.0",
@@ -1103,18 +1103,19 @@
       "evidence": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Tonec/InternetDownloadManager/6.43.21.1/Tonec.InternetDownloadManager.installer.yaml manifests/t/Tonec/InternetDownloadManager/6.43.21.1@792e2273bf9580a64587f9c6af3a1c7780673b40 approved version missing from winget-pkgs; newer manifest found (needs review, not downloaded)"
     },
     {
-      "key": "w:steelseries.gg|125.0.0",
-      "winget_id": "SteelSeries.GG",
-      "slug": "steelseries-gg",
-      "version": "125.0.0",
+      "key": "w:thebrowsercompany.arc|1.134.0.312",
+      "winget_id": "TheBrowserCompany.Arc",
+      "slug": "thebrowsercompany-arc",
+      "version": "1.134.0.312",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/SteelSeries/GG/125.0.0/SteelSeries.GG.installer.yaml",
-        "https://engine.steelseriescdn.com/SteelSeriesGG125.0.0Setup.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/TheBrowserCompany/Arc/1.134.0.312/TheBrowserCompany.Arc.installer.yaml",
+        "https://releases.arc.net/windows/prod/1.134.0.312/Arc.x64.msix",
+        "https://releases.arc.net/windows/prod/1.134.0.312/Arc.arm64.msix"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1122,135 +1123,20 @@
       "evidence": ""
     },
     {
-      "key": "w:stefansundin.superf4|1.4",
-      "winget_id": "StefanSundin.Superf4",
-      "slug": "stefansundin-superf4",
-      "version": "1.4",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/StefanSundin/Superf4/1.4/StefanSundin.Superf4.installer.yaml",
-        "https://github.com/stefansundin/superf4/releases/download/v1.4/SuperF4-1.4.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:stenzek.duckstation|0.1.11894",
-      "winget_id": "Stenzek.DuckStation",
-      "slug": "stenzek-duckstation",
-      "version": "0.1.11894",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/Stenzek/DuckStation/0.1.11894/Stenzek.DuckStation.installer.yaml",
-        "https://github.com/stenzek/duckstation/releases/download/v0.1-11894/duckstation-windows-x64-release.zip",
-        "https://github.com/stenzek/duckstation/releases/download/v0.1-11894/duckstation-windows-arm64-release.zip"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:stockfish.stockfish|19.0",
-      "winget_id": "Stockfish.Stockfish",
-      "slug": "stockfish-stockfish",
-      "version": "19.0",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/Stockfish/Stockfish/19.0/Stockfish.Stockfish.installer.yaml",
-        "https://github.com/official-stockfish/Stockfish/releases/download/sf_19/stockfish-windows-x86-64-universal.zip",
-        "https://github.com/official-stockfish/Stockfish/releases/download/sf_19/stockfish-windows-arm64-universal.zip"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:strawberryperl.strawberryperl|5.42.3.1",
-      "winget_id": "StrawberryPerl.StrawberryPerl",
-      "slug": "strawberryperl-strawberryperl",
-      "version": "5.42.3.1",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/StrawberryPerl/StrawberryPerl/5.42.3.1/StrawberryPerl.StrawberryPerl.installer.yaml",
-        "https://github.com/StrawberryPerl/Perl-Dist-Strawberry/releases/download/SP_54231_64bit/strawberry-perl-5.42.3.1-64bit.msi"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:streamlabs.streamlabs|1.22.5",
-      "winget_id": "Streamlabs.Streamlabs",
-      "slug": "streamlabs-streamlabs",
-      "version": "1.22.5",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/Streamlabs/Streamlabs/1.22.5/Streamlabs.Streamlabs.installer.yaml",
-        "https://slobs-cdn.streamlabs.com/Streamlabs+Desktop+Setup+1.22.5.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:stremio.stremio|4.4.181",
-      "winget_id": "Stremio.Stremio",
-      "slug": "stremio-stremio",
-      "version": "4.4.181",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/Stremio/Stremio/4.4.181/Stremio.Stremio.installer.yaml",
-        "https://dl.strem.io/shell-win/v4.4.181/Stremio+4.4.181.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:subhra74.xtremedownloadmanager|9.0.12",
-      "winget_id": "subhra74.XtremeDownloadManager",
-      "slug": "subhra74-xtremedownloadmanager",
-      "version": "9.0.12",
+      "key": "w:thedocumentfoundation.libreoffice|26.8.3.1",
+      "winget_id": "TheDocumentFoundation.LibreOffice",
+      "slug": "libreoffice",
+      "version": "26.8.3.1",
       "arch": "neutral,x64",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/subhra74/XtremeDownloadManager/9.0.12/subhra74.XtremeDownloadManager.installer.yaml",
-        "https://github.com/subhra74/xdm/releases/download/9.0.12/xdm-9.0.12-x64.msi",
-        "https://github.com/subhra74/xdm/releases/download/9.0.12/xdm-9.0.12-arm64.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/TheDocumentFoundation/LibreOffice/26.8.3.1/TheDocumentFoundation.LibreOffice.installer.yaml",
+        "https://downloadarchive.documentfoundation.org/libreoffice/old/26.8.3.1/win/x86/LibreOffice_26.8.3.1_Win_x86.msi",
+        "https://downloadarchive.documentfoundation.org/libreoffice/old/26.8.3.1/win/x86_64/LibreOffice_26.8.3.1_Win_x86-64.msi",
+        "https://downloadarchive.documentfoundation.org/libreoffice/old/26.8.3.1/win/aarch64/LibreOffice_26.8.3.1_Win_aarch64.msi"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1258,18 +1144,18 @@
       "evidence": ""
     },
     {
-      "key": "w:sublimehq.sublimemerge|2136",
-      "winget_id": "SublimeHQ.SublimeMerge",
-      "slug": "sublimehq-sublimemerge",
-      "version": "2136",
+      "key": "w:threema.threema|1.2.50",
+      "winget_id": "Threema.Threema",
+      "slug": "threema-threema",
+      "version": "1.2.50",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/SublimeHQ/SublimeMerge/2136/SublimeHQ.SublimeMerge.installer.yaml",
-        "https://download.sublimetext.com/sublime_merge_build_2136_x64_setup.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Threema/Threema/1.2.50/Threema.Threema.installer.yaml",
+        "https://releases.threema.ch/web-electron/v1/release/Threema-Latest.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1277,19 +1163,19 @@
       "evidence": ""
     },
     {
-      "key": "w:sublimehq.sublimetext.4|4.0.0.421500",
-      "winget_id": "SublimeHQ.SublimeText.4",
-      "slug": "sublimehq-sublimetext-4",
-      "version": "4.0.0.421500",
+      "key": "w:tiled.tiled|1.12.2",
+      "winget_id": "Tiled.Tiled",
+      "slug": "tiled-tiled",
+      "version": "1.12.2",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/SublimeHQ/SublimeText/4/4.0.0.421500/SublimeHQ.SublimeText.4.installer.yaml",
-        "https://download.sublimetext.com/sublime_text_build_4215_x64.zip",
-        "https://download.sublimetext.com/sublime_text_build_4215_x64_setup.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Tiled/Tiled/1.12.2/Tiled.Tiled.installer.yaml",
+        "https://github.com/mapeditor/tiled/releases/download/v1.12.2/Tiled-1.12.2_Windows-7-8_x86.msi",
+        "https://github.com/mapeditor/tiled/releases/download/v1.12.2/Tiled-1.12.2_Windows-10%2B_x86_64.msi"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1297,23 +1183,379 @@
       "evidence": ""
     },
     {
-      "key": "w:sumatrapdf.sumatrapdf|3.6.1",
-      "winget_id": "SumatraPDF.SumatraPDF",
-      "slug": "sumatrapdf",
-      "version": "3.6.1",
+      "key": "w:tixati.tixati.portable|3.44-1",
+      "winget_id": "Tixati.Tixati.Portable",
+      "slug": "tixati-tixati-portable",
+      "version": "3.44-1",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Tixati/Tixati/Portable/3.44-1/Tixati.Tixati.Portable.installer.yaml",
+        "https://download.tixati.com/tixati-3.44-1.portable.zip"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:toeverything.affine|0.27.4",
+      "winget_id": "ToEverything.AFFiNE",
+      "slug": "toeverything-affine",
+      "version": "0.27.4",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/ToEverything/AFFiNE/0.27.4/ToEverything.AFFiNE.installer.yaml",
+        "https://github.com/toeverything/AFFiNE/releases/download/v0.27.4/affine-0.27.4-stable-windows-x64.exe",
+        "https://github.com/toeverything/AFFiNE/releases/download/v0.27.4/affine-0.27.4-stable-windows-arm64.exe",
+        "https://github.com/toeverything/AFFiNE/releases/download/v0.27.4/affine-0.27.4-stable-windows-x64.nsis.exe",
+        "https://github.com/toeverything/AFFiNE/releases/download/v0.27.4/affine-0.27.4-stable-windows-arm64.nsis.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:topazlabs.topazphotoai|4.0.4",
+      "winget_id": "TopazLabs.TopazPhotoAI",
+      "slug": "topazlabs-topazphotoai",
+      "version": "4.0.4",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/TopazLabs/TopazPhotoAI/4.0.4/TopazLabs.TopazPhotoAI.installer.yaml",
+        "https://downloads.topazlabs.com/deploy/TopazPhotoAI/4.0.4/TopazPhotoAI-4.0.4.msi"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:torproject.torbrowser|16.0.3",
+      "winget_id": "TorProject.TorBrowser",
+      "slug": "torproject-torbrowser",
+      "version": "16.0.3",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/TorProject/TorBrowser/16.0.3/TorProject.TorBrowser.installer.yaml",
+        "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.3/tor-browser-windows-i686-portable-16.0.3.exe",
+        "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.3/tor-browser-windows-x86_64-portable-16.0.3.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:tortoisegit.tortoisegit|2.19.1.0",
+      "winget_id": "TortoiseGit.TortoiseGit",
+      "slug": "tortoisegit-tortoisegit",
+      "version": "2.19.1.0",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/TortoiseGit/TortoiseGit/2.19.1.0/TortoiseGit.TortoiseGit.installer.yaml",
+        "https://download.tortoisegit.org/tgit/2.19.0.0/TortoiseGit-2.19.1.0-32bit.msi",
+        "https://download.tortoisegit.org/tgit/2.19.0.0/TortoiseGit-2.19.1.0-64bit.msi",
+        "https://download.tortoisegit.org/tgit/2.19.0.0/TortoiseGit-2.19.1.0-arm64.msi"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:tortoisehg.tortoisehg|7.2.5",
+      "winget_id": "TortoiseHg.TortoiseHg",
+      "slug": "tortoisehg-tortoisehg",
+      "version": "7.2.5",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/TortoiseHg/TortoiseHg/7.2.5/TortoiseHg.TortoiseHg.installer.yaml",
+        "https://www.mercurial-scm.org/release/tortoisehg/windows/tortoisehg-7.2.5-x86.msi",
+        "https://www.mercurial-scm.org/release/tortoisehg/windows/tortoisehg-7.2.5-x64.msi"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:tortoisesvn.tortoisesvn|1.15.0.29830",
+      "winget_id": "TortoiseSVN.TortoiseSVN",
+      "slug": "tortoisesvn-tortoisesvn",
+      "version": "1.15.0.29830",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/TortoiseSVN/TortoiseSVN/1.15.0.29830/TortoiseSVN.TortoiseSVN.installer.yaml",
+        "https://sourceforge.net/projects/tortoisesvn/files/1.15.0/Application/TortoiseSVN-1.15.0.29830-win32-svn-1.15.0.msi",
+        "https://sourceforge.net/projects/tortoisesvn/files/1.15.0/Application/TortoiseSVN-1.15.0.29830-x64-svn-1.15.0.msi",
+        "https://sourceforge.net/projects/tortoisesvn/files/1.15.0/Application/TortoiseSVN-1.15.0.29830-ARM64-svn-1.15.0.msi"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:tox.qtox|1.18.6",
+      "winget_id": "Tox.qTox",
+      "slug": "tox-qtox",
+      "version": "1.18.6",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Tox/qTox/1.18.6/Tox.qTox.installer.yaml",
+        "https://github.com/TokTok/qTox/releases/download/v1.18.6/setup-qtox-i686-release.exe",
+        "https://github.com/TokTok/qTox/releases/download/v1.18.6/setup-qtox-x86_64-release.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:trackersoftware.pdf-xchangeeditor|11.1.2.0",
+      "winget_id": "TrackerSoftware.PDF-XChangeEditor",
+      "slug": "trackersoftware-pdf-xchangeeditor",
+      "version": "11.1.2.0",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/TrackerSoftware/PDF-XChangeEditor/11.1.2.0/TrackerSoftware.PDF-XChangeEditor.installer.yaml",
+        "https://downloads.pdf-xchange.com/11.1.2.0/EditorV11.x86.msi",
+        "https://downloads.pdf-xchange.com/11.1.2.0/EditorV11.x64.msi",
+        "https://downloads.pdf-xchange.com/11.1.2.0/EditorV11.ARM64.msi"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:transmission.transmission|4.1.4",
+      "winget_id": "Transmission.Transmission",
+      "slug": "transmission-transmission",
+      "version": "4.1.4",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Transmission/Transmission/4.1.4/Transmission.Transmission.installer.yaml",
+        "https://github.com/transmission/transmission/releases/download/4.1.4/transmission-4.1.4-x86.msi",
+        "https://github.com/transmission/transmission/releases/download/4.1.4/transmission-4.1.4-x64.msi"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:trimble.sketchup.2026|26.2.243",
+      "winget_id": "Trimble.SketchUp.2026",
+      "slug": "trimble-sketchup-2026",
+      "version": "26.2.243",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Trimble/SketchUp/2026/26.2.243/Trimble.SketchUp.2026.installer.yaml",
+        "https://download.sketchup.com/SketchUp-2026-2-243-76.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:tuyenvm.openkey|2.0.5",
+      "winget_id": "Tuyenvm.OpenKey",
+      "slug": "tuyenvm-openkey",
+      "version": "2.0.5",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Tuyenvm/OpenKey/2.0.5/Tuyenvm.OpenKey.installer.yaml",
+        "https://github.com/tuyenvm/OpenKey/releases/download/2.0.5/OpenKey64-Windows-2.0.5-RC.zip"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:uderzosoftware.spacesniffer|2.2.0.27",
+      "winget_id": "UderzoSoftware.SpaceSniffer",
+      "slug": "uderzosoftware-spacesniffer",
+      "version": "2.2.0.27",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/u/UderzoSoftware/SpaceSniffer/2.2.0.27/UderzoSoftware.SpaceSniffer.installer.yaml",
+        "https://www.uderzo.it/main_products/space_sniffer/files/spacesniffer_2_2_0_27_x64.zip"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:ultimaker.cura|5.14.0",
+      "winget_id": "Ultimaker.Cura",
+      "slug": "ultimaker-cura",
+      "version": "5.14.0",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/u/Ultimaker/Cura/5.14.0/Ultimaker.Cura.installer.yaml",
+        "https://github.com/Ultimaker/Cura/releases/download/5.14.0/UltiMaker-Cura-5.14.0-win64-X64.exe",
+        "https://github.com/Ultimaker/Cura/releases/download/5.14.0/UltiMaker-Cura-5.14.0-win64-X64.msi"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:unetbootin.unetbootin|702",
+      "winget_id": "unetbootin.unetbootin",
+      "slug": "unetbootin-unetbootin",
+      "version": "702",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/u/unetbootin/unetbootin/702/unetbootin.unetbootin.installer.yaml",
+        "https://github.com/unetbootin/unetbootin/releases/download/702/unetbootin-windows-702.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:unikey.unikey|4.6.230919",
+      "winget_id": "UniKey.UniKey",
+      "slug": "unikey",
+      "version": "4.6.230919",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/u/UniKey/UniKey/4.6.230919/UniKey.UniKey.installer.yaml",
+        "https://www.unikey.org/assets/release/unikey46RC2-230919-win64.zip",
+        "https://www.unikey.org/assets/release/unikey46RC2-230919-win32.zip"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:unity.unityhub|4.0.2.65535",
+      "winget_id": "Unity.UnityHub",
+      "slug": "unity-unityhub",
+      "version": "4.0.2.65535",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/u/Unity/UnityHub/4.0.2.65535/Unity.UnityHub.installer.yaml",
+        "https://public-cdn.cloud.unity3d.com/hub/prod/4.0.2/UnityHubSetup-4.0.2-x64-msix-converter.exe",
+        "https://public-cdn.cloud.unity3d.com/hub/prod/4.0.2/UnityHubSetup-4.0.2-arm64-msix-converter.exe",
+        "https://public-cdn.cloud.unity3d.com/hub/prod/4.0.2/UnityHubSetup-4.0.2-x64.msix",
+        "https://public-cdn.cloud.unity3d.com/hub/prod/4.0.2/UnityHubSetup-4.0.2-arm64.msix"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:upscayl.upscayl|2.15.0",
+      "winget_id": "Upscayl.Upscayl",
+      "slug": "upscayl-upscayl",
+      "version": "2.15.0",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/u/Upscayl/Upscayl/2.15.0/Upscayl.Upscayl.installer.yaml",
+        "https://github.com/upscayl/upscayl/releases/download/v2.15.0/upscayl-2.15.0-win.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:uvncbvba.ultravnc|1.8.3.2",
+      "winget_id": "uvncbvba.UltraVNC",
+      "slug": "uvncbvba-ultravnc",
+      "version": "1.8.3.2",
       "arch": "neutral,x64",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/SumatraPDF/SumatraPDF/3.6.1/SumatraPDF.SumatraPDF.installer.yaml",
-        "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-install.exe",
-        "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1.zip",
-        "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-64-install.exe",
-        "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-64.zip",
-        "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-arm64-install.exe",
-        "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-arm64.zip"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/u/uvncbvba/UltraVNC/1.8.3.2/uvncbvba.UltraVNC.installer.yaml",
+        "https://uvnc.eu/download/1800/UltraVNC_1832_x86_Setup.exe",
+        "https://uvnc.eu/download/1800/UltraVNC_1832_x64_Setup.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1321,20 +1563,18 @@
       "evidence": ""
     },
     {
-      "key": "w:supertuxkart.supertuxkart|1.5",
-      "winget_id": "SuperTuxKart.SuperTuxKart",
-      "slug": "supertuxkart-supertuxkart",
-      "version": "1.5",
+      "key": "w:valve.steam|2.10.91.91",
+      "winget_id": "Valve.Steam",
+      "slug": "valve-steam",
+      "version": "2.10.91.91",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/SuperTuxKart/SuperTuxKart/1.5/SuperTuxKart.SuperTuxKart.installer.yaml",
-        "https://github.com/supertuxkart/stk-code/releases/download/1.5/SuperTuxKart-1.5-installer-x86_64.exe",
-        "https://github.com/supertuxkart/stk-code/releases/download/1.5/SuperTuxKart-1.5-installer-i686.exe",
-        "https://github.com/supertuxkart/stk-code/releases/download/1.5/SuperTuxKart-1.5-installer-aarch64.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/v/Valve/Steam/2.10.91.91/Valve.Steam.installer.yaml",
+        "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1342,18 +1582,18 @@
       "evidence": ""
     },
     {
-      "key": "w:surfshark.surfshark|7.0.0.999",
-      "winget_id": "Surfshark.Surfshark",
-      "slug": "surfshark-surfshark",
-      "version": "7.0.0.999",
+      "key": "w:vb-audio.voicemeeter.banana|2.1.2.2",
+      "winget_id": "VB-Audio.Voicemeeter.Banana",
+      "slug": "vb-audio-voicemeeter-banana",
+      "version": "2.1.2.2",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/Surfshark/Surfshark/7.0.0.999/Surfshark.Surfshark.installer.yaml",
-        "https://downloads2.surfshark.com/windows/stable64/7.0.0.999/SurfsharkSetup.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/v/VB-Audio/Voicemeeter/Banana/2.1.2.2/VB-Audio.Voicemeeter.Banana.installer.yaml",
+        "https://download.vb-audio.com/Download_CABLE/VoicemeeterSetup_v2122.zip"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1361,18 +1601,18 @@
       "evidence": ""
     },
     {
-      "key": "w:suse.rancherdesktop|1.25.0",
-      "winget_id": "SUSE.RancherDesktop",
-      "slug": "suse-rancherdesktop",
-      "version": "1.25.0",
+      "key": "w:vb-audio.voicemeeter.potato|3.1.2.2",
+      "winget_id": "VB-Audio.Voicemeeter.Potato",
+      "slug": "vb-audio-voicemeeter-potato",
+      "version": "3.1.2.2",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/SUSE/RancherDesktop/1.25.0/SUSE.RancherDesktop.installer.yaml",
-        "https://github.com/rancher-sandbox/rancher-desktop/releases/download/v1.25.0/Rancher.Desktop.Setup.1.25.0.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/v/VB-Audio/Voicemeeter/Potato/3.1.2.2/VB-Audio.Voicemeeter.Potato.installer.yaml",
+        "https://download.vb-audio.com/Download_CABLE/Voicemeeter8Setup_v3122.zip"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1380,19 +1620,18 @@
       "evidence": ""
     },
     {
-      "key": "w:swift.toolchain|6.4.3",
-      "winget_id": "Swift.Toolchain",
-      "slug": "swift-toolchain",
-      "version": "6.4.3",
+      "key": "w:vb-audio.voicemeeter|1.1.2.2",
+      "winget_id": "VB-Audio.Voicemeeter",
+      "slug": "vb-audio-voicemeeter",
+      "version": "1.1.2.2",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/Swift/Toolchain/6.4.3/Swift.Toolchain.installer.yaml",
-        "https://download.swift.org/swift-6.4.3-release/windows10/swift-6.4.3-RELEASE/swift-6.4.3-RELEASE-windows10.exe",
-        "https://download.swift.org/swift-6.4.3-release/windows10-arm64/swift-6.4.3-RELEASE/swift-6.4.3-RELEASE-windows10-arm64.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/v/VB-Audio/Voicemeeter/1.1.2.2/VB-Audio.Voicemeeter.installer.yaml",
+        "https://download.vb-audio.com/Download_CABLE/VoicemeeterSetup_v1122.zip"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1400,19 +1639,18 @@
       "evidence": ""
     },
     {
-      "key": "w:sylikc.jpegview|1.3.46.0",
-      "winget_id": "sylikc.JPEGView",
-      "slug": "sylikc-jpegview",
-      "version": "1.3.46.0",
+      "key": "w:veeam.veeamagent|13.2.0.151",
+      "winget_id": "Veeam.VeeamAgent",
+      "slug": "veeam-veeamagent",
+      "version": "13.2.0.151",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/sylikc/JPEGView/1.3.46.0/sylikc.JPEGView.installer.yaml",
-        "https://github.com/sylikc/jpegview/releases/download/v1.3.46/JPEGView32_en-us_1.3.46.msi",
-        "https://github.com/sylikc/jpegview/releases/download/v1.3.46/JPEGView64_en-us_1.3.46.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/v/Veeam/VeeamAgent/13.2.0.151/Veeam.VeeamAgent.installer.yaml",
+        "https://download2.veeam.com/VAW/v13/VeeamAgentWindows_13.2.0.151_wg.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1420,20 +1658,18 @@
       "evidence": ""
     },
     {
-      "key": "w:syncthing.syncthing|2.1.7",
-      "winget_id": "Syncthing.Syncthing",
-      "slug": "syncthing",
-      "version": "2.1.7",
+      "key": "w:ventoy.ventoy|1.1.18",
+      "winget_id": "Ventoy.Ventoy",
+      "slug": "ventoy",
+      "version": "1.1.18",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/Syncthing/Syncthing/2.1.7/Syncthing.Syncthing.installer.yaml",
-        "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-windows-386-v2.1.7.zip",
-        "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-windows-amd64-v2.1.7.zip",
-        "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-windows-arm64-v2.1.7.zip"
+        "https://github.com/ventoy/Ventoy/releases/download/v1.1.18/ventoy-1.1.18-windows.zip",
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/v/Ventoy/Ventoy/1.1.18/Ventoy.Ventoy.installer.yaml"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1441,19 +1677,18 @@
       "evidence": ""
     },
     {
-      "key": "w:synctrayzor.synctrayzor|1.1.29.0",
-      "winget_id": "SyncTrayzor.SyncTrayzor",
-      "slug": "synctrayzor-synctrayzor",
-      "version": "1.1.29.0",
+      "key": "w:vercel.hyper|3.4.1",
+      "winget_id": "Vercel.Hyper",
+      "slug": "vercel-hyper",
+      "version": "3.4.1",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/SyncTrayzor/SyncTrayzor/1.1.29.0/SyncTrayzor.SyncTrayzor.installer.yaml",
-        "https://github.com/canton7/SyncTrayzor/releases/download/v1.1.29/SyncTrayzorSetup-x64.exe",
-        "https://github.com/canton7/SyncTrayzor/releases/download/v1.1.29/SyncTrayzorSetup-x86.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/v/Vercel/Hyper/3.4.1/Vercel.Hyper.installer.yaml",
+        "https://github.com/vercel/hyper/releases/download/v3.4.1/Hyper-Setup-3.4.1.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1461,19 +1696,18 @@
       "evidence": ""
     },
     {
-      "key": "w:synfig.synfigstudio|1.5.3",
-      "winget_id": "Synfig.SynfigStudio",
-      "slug": "synfig-synfigstudio",
-      "version": "1.5.3",
+      "key": "w:vigem.vigembus|1.22.0",
+      "winget_id": "ViGEm.ViGEmBus",
+      "slug": "vigem-vigembus",
+      "version": "1.22.0",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/Synfig/SynfigStudio/1.5.3/Synfig.SynfigStudio.installer.yaml",
-        "https://github.com/synfig/synfig/releases/download/v1.5.3/SynfigStudio-1.5.3-2024.08.23-win32-3b7c5.exe",
-        "https://github.com/synfig/synfig/releases/download/v1.5.3/SynfigStudio-1.5.3-2024.08.23-win64-3b7c5.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/v/ViGEm/ViGEmBus/1.22.0/ViGEm.ViGEmBus.installer.yaml",
+        "https://github.com/nefarius/ViGEmBus/releases/download/v1.22.0/ViGEmBus_1.22.0_x64_x86_arm64.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1481,19 +1715,20 @@
       "evidence": ""
     },
     {
-      "key": "w:synology.activebackupforbusinessagent|3.2.5557",
-      "winget_id": "Synology.ActiveBackupForBusinessAgent",
-      "slug": "synology-activebackupforbusinessagent",
-      "version": "3.2.5557",
+      "key": "w:vim.vim|9.2.1310",
+      "winget_id": "vim.vim",
+      "slug": "vim-vim",
+      "version": "9.2.1310",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/Synology/ActiveBackupForBusinessAgent/3.2.5557/Synology.ActiveBackupForBusinessAgent.installer.yaml",
-        "https://global.synologydownload.com/download/Utility/ActiveBackupBusinessAgent/3.2.3-5557/Windows/i686/Synology%20Active%20Backup%20for%20Business%20Agent-3.2.3-5557-x86.msi",
-        "https://global.synologydownload.com/download/Utility/ActiveBackupBusinessAgent/3.2.3-5557/Windows/x86_64/Synology%20Active%20Backup%20for%20Business%20Agent-3.2.3-5557-x64.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/v/vim/vim/9.2.1310/vim.vim.installer.yaml",
+        "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1310/gvim_9.2.1310_x86.exe",
+        "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1310/gvim_9.2.1310_x64.exe",
+        "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1310/gvim_9.2.1310_arm64.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1501,19 +1736,37 @@
       "evidence": ""
     },
     {
-      "key": "w:synology.driveclient|8.2.1.20062",
-      "winget_id": "Synology.DriveClient",
-      "slug": "synology-driveclient",
-      "version": "8.2.1.20062",
+      "key": "w:virtualdesktop.streamer|1.34.25",
+      "winget_id": "VirtualDesktop.Streamer",
+      "slug": "virtualdesktop-streamer",
+      "version": "1.34.25",
+      "arch": "neutral",
+      "kind": "needs_review",
+      "outcome": "HashMismatch",
+      "reason": "sha256 mismatch",
+      "note": "https://files.vrdesktop.net/files/VirtualDesktop.Streamer.Setup.exe expected 0bd9d30d39138be323f398dde360e7ff35420f97b491a5afff6cf439e26aef33 got 1034b427785a3474dc6273ee0c3d4a7af8dc0ef782d0ddf8d20b001f3e677256",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/v/VirtualDesktop/Streamer/1.34.25/VirtualDesktop.Streamer.installer.yaml",
+        "https://files.vrdesktop.net/files/VirtualDesktop.Streamer.Setup.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/v/VirtualDesktop/Streamer/1.34.25/VirtualDesktop.Streamer.installer.yaml winget manifest exists but installer does not serve the expected file"
+    },
+    {
+      "key": "w:virustotal.virustotaluploader|2.2",
+      "winget_id": "VirusTotal.VirusTotalUploader",
+      "slug": "virustotal-virustotaluploader",
+      "version": "2.2",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/Synology/DriveClient/8.2.1.20062/Synology.DriveClient.installer.yaml",
-        "https://global.synologydownload.com/download/Utility/SynologyDriveClient/4.2.1-20062/Windows/Installer/i686/Synology%20Drive%20Client-4.2.1-20062-x86.msi",
-        "https://global.synologydownload.com/download/Utility/SynologyDriveClient/4.2.1-20062/Windows/Installer/x86_64/Synology%20Drive%20Client-4.2.1-20062-x64.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/v/VirusTotal/VirusTotalUploader/2.2/VirusTotal.VirusTotalUploader.installer.yaml",
+        "https://www.virustotal.com/static/bin/vtuploader2.2.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1521,19 +1774,20 @@
       "evidence": ""
     },
     {
-      "key": "w:sztheory.exifcleaner|4.7.0",
-      "winget_id": "szTheory.exifcleaner",
-      "slug": "sztheory-exifcleaner",
-      "version": "4.7.0",
+      "key": "w:vivaldi.vivaldi|8.3.4191.52",
+      "winget_id": "Vivaldi.Vivaldi",
+      "slug": "vivaldi",
+      "version": "8.3.4191.52",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/szTheory/exifcleaner/4.7.0/szTheory.exifcleaner.installer.yaml",
-        "https://github.com/szTheory/exifcleaner/releases/download/v4.7.0/ExifCleaner.Setup.4.7.0.exe",
-        "https://github.com/szTheory/exifcleaner/releases/download/v4.7.0/ExifCleaner.4.7.0.portable.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/v/Vivaldi/Vivaldi/8.3.4191.52/Vivaldi.Vivaldi.installer.yaml",
+        "https://downloads.vivaldi.com/stable/Vivaldi.8.3.4191.52.exe",
+        "https://downloads.vivaldi.com/stable/Vivaldi.8.3.4191.52.x64.exe",
+        "https://downloads.vivaldi.com/stable/Vivaldi.8.3.4191.52.arm64.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1541,18 +1795,45 @@
       "evidence": ""
     },
     {
-      "key": "w:tableplus.tableplus|27.4.1",
-      "winget_id": "TablePlus.TablePlus",
-      "slug": "tableplus-tableplus",
-      "version": "27.4.1",
+      "key": "w:voidtools.everything|1.4.1.1032",
+      "winget_id": "voidtools.Everything",
+      "slug": "everything",
+      "version": "1.4.1.1032",
+      "arch": "x64,x86,neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://www.voidtools.com/Everything-1.4.1.1032.x64-Setup.exe",
+        "https://www.voidtools.com/Everything-1.4.1.1032.x86-Setup.exe",
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/v/voidtools/Everything/1.4.1.1032/voidtools.Everything.installer.yaml",
+        "https://www.voidtools.com/Everything-1.4.1.1032.x64.msi",
+        "https://www.voidtools.com/Everything-1.4.1.1032.x64.zip",
+        "https://www.voidtools.com/Everything-1.4.1.1032.x86.msi",
+        "https://www.voidtools.com/Everything-1.4.1.1032.x86.zip",
+        "https://www.voidtools.com/Everything-1.4.1.1032.ARM64.zip",
+        "https://www.voidtools.com/Everything-1.4.1.1032.ARM.zip"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:volta.volta|2.0.2",
+      "winget_id": "Volta.Volta",
+      "slug": "volta-volta",
+      "version": "2.0.2",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/TablePlus/TablePlus/27.4.1/TablePlus.TablePlus.installer.yaml",
-        "https://files.tableplus.com/windows/27.4.1/TablePlusSetup.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/v/Volta/Volta/2.0.2/Volta.Volta.installer.yaml",
+        "https://github.com/volta-cli/volta/releases/download/v2.0.2/volta-2.0.2-windows-x86_64.msi",
+        "https://github.com/volta-cli/volta/releases/download/v2.0.2/volta-2.0.2-windows-arm64.msi"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1560,21 +1841,21 @@
       "evidence": ""
     },
     {
-      "key": "w:tailscale.tailscale|1.104.7",
-      "winget_id": "Tailscale.Tailscale",
-      "slug": "tailscale-tailscale",
-      "version": "1.104.7",
+      "key": "w:vscodium.vscodium|1.143.17232",
+      "winget_id": "VSCodium.VSCodium",
+      "slug": "vscodium-vscodium",
+      "version": "1.143.17232",
       "arch": "neutral,x64",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Tailscale/Tailscale/1.104.7/Tailscale.Tailscale.installer.yaml",
-        "https://pkgs.tailscale.com/stable/tailscale-setup-full-1.104.7.exe",
-        "https://pkgs.tailscale.com/stable/tailscale-setup-1.104.7-x86.msi",
-        "https://pkgs.tailscale.com/stable/tailscale-setup-1.104.7-amd64.msi",
-        "https://pkgs.tailscale.com/stable/tailscale-setup-1.104.7-arm64.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/v/VSCodium/VSCodium/1.143.17232/VSCodium.VSCodium.installer.yaml",
+        "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumUserSetup-x64-1.143.17232.exe",
+        "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumSetup-x64-1.143.17232.exe",
+        "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumUserSetup-arm64-1.143.17232.exe",
+        "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumSetup-arm64-1.143.17232.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1582,318 +1863,18 @@
       "evidence": ""
     },
     {
-      "key": "w:teamspeaksystems.teamspeakclient|3.6.2",
-      "winget_id": "TeamSpeakSystems.TeamSpeakClient",
-      "slug": "teamspeaksystems-teamspeakclient",
-      "version": "3.6.2",
-      "arch": "neutral",
-      "kind": "transient",
-      "outcome": "Transient",
-      "reason": "HTTP 429",
-      "note": "https://files.teamspeak-services.com/releases/client/3.6.2/TeamSpeak3-Client-win64-3.6.2.exe",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/TeamSpeakSystems/TeamSpeakClient/3.6.2/TeamSpeakSystems.TeamSpeakClient.installer.yaml",
-        "https://files.teamspeak-services.com/releases/client/3.6.2/TeamSpeak3-Client-win64-3.6.2.exe",
-        "https://files.teamspeak-services.com/releases/client/3.6.2/TeamSpeak3-Client-win32-3.6.2.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:teamviewer.teamviewer|15.83.7",
-      "winget_id": "TeamViewer.TeamViewer",
-      "slug": "teamviewer",
-      "version": "15.83.7",
+      "key": "w:vsdc.editor|11.3.4.765",
+      "winget_id": "VSDC.Editor",
+      "slug": "vsdc-editor",
+      "version": "11.3.4.765",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/TeamViewer/TeamViewer/15.83.7/TeamViewer.TeamViewer.installer.yaml",
-        "https://download.teamviewer.com/download/version_15x/update/Update_msi_15.83.7.zip",
-        "https://download.teamviewer.com/download/version_15x/TeamViewer_Setup_15.83.7.exe",
-        "https://download.teamviewer.com/download/version_15x/update/Update_msi_15.83.7_x64.zip",
-        "https://download.teamviewer.com/download/version_15x/TeamViewer_Setup_x64_15.83.7.exe",
-        "https://download.teamviewer.com/download/version_15x/update/Update_msi_15.83.7_arm64.zip"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:technobo.tcnoaccountswitcher|2025-11-20_03",
-      "winget_id": "TechNobo.TcNoAccountSwitcher",
-      "slug": "technobo-tcnoaccountswitcher",
-      "version": "2025-11-20_03",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/TechNobo/TcNoAccountSwitcher/2025-11-20_03/TechNobo.TcNoAccountSwitcher.installer.yaml",
-        "https://github.com/TCNOco/TcNo-Acc-Switcher/releases/download/2025-11-20_03/TcNo.Account.Switcher.-.Installer_2025-11-20_03.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:techsmith.camtasia|26.2.5.21144",
-      "winget_id": "TechSmith.Camtasia",
-      "slug": "techsmith-camtasia",
-      "version": "26.2.5.21144",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/TechSmith/Camtasia/26.2.5.21144/TechSmith.Camtasia.installer.yaml",
-        "https://download.techsmith.com/camtasiastudio/releases/2625/camtasia.exe",
-        "https://download.techsmith.com/camtasiastudio/releases/2625/camtasia.msi"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:techsmith.snagit.2026|26.4.0",
-      "winget_id": "TechSmith.Snagit.2026",
-      "slug": "techsmith-snagit-2026",
-      "version": "26.4.0",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/TechSmith/Snagit/2026/26.4.0/TechSmith.Snagit.2026.installer.yaml",
-        "https://download.techsmith.com/snagit/releases/2640/snagit.exe",
-        "https://download.techsmith.com/snagit/releases/2640/snagit.msi"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:telegram.telegramdesktop|7.4.7",
-      "winget_id": "Telegram.TelegramDesktop",
-      "slug": "telegram-desktop",
-      "version": "7.4.7",
-      "arch": "x64,x86,arm64,neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://github.com/telegramdesktop/tdesktop/releases/download/v7.4.7/td-setup-win-x64-7.4.7.exe",
-        "https://dl.hoangngocquanganh.com/telegram-desktop/7.4.7/td-setup-win-x64-7.4.7.exe",
-        "https://github.com/telegramdesktop/tdesktop/releases/download/v7.4.7/td-setup-win-x86-7.4.7.exe",
-        "https://github.com/telegramdesktop/tdesktop/releases/download/v7.4.7/td-setup-win-arm-7.4.7.exe",
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Telegram/TelegramDesktop/7.4.7/Telegram.TelegramDesktop.installer.yaml",
-        "https://github.com/telegramdesktop/tdesktop/releases/download/v7.4.7/td-portable-win-x64-7.4.7.zip",
-        "https://github.com/telegramdesktop/tdesktop/releases/download/v7.4.7/td-portable-win-x86-7.4.7.zip",
-        "https://github.com/telegramdesktop/tdesktop/releases/download/v7.4.7/td-portable-win-arm-7.4.7.zip"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:telerik.fiddler.classic|6.0.20262.10021",
-      "winget_id": "Telerik.Fiddler.Classic",
-      "slug": "telerik-fiddler-classic",
-      "version": "6.0.20262.10021",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Telerik/Fiddler/Classic/6.0.20262.10021/Telerik.Fiddler.Classic.installer.yaml",
-        "https://downloads.getfiddler.com/fiddler-classic/FiddlerSetup.6.0.20262.10021-latest.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:telerik.fiddler.everywhere|8.5.0",
-      "winget_id": "Telerik.Fiddler.Everywhere",
-      "slug": "telerik-fiddler-everywhere",
-      "version": "8.5.0",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Telerik/Fiddler/Everywhere/8.5.0/Telerik.Fiddler.Everywhere.installer.yaml",
-        "https://downloads.getfiddler.com/win/Fiddler%20Everywhere%208.5.0.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:tenacityteam.tenacity|1.3.5",
-      "winget_id": "TenacityTeam.Tenacity",
-      "slug": "tenacityteam-tenacity",
-      "version": "1.3.5",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/TenacityTeam/Tenacity/1.3.5/TenacityTeam.Tenacity.installer.yaml",
-        "https://codeberg.org/tenacityteam/tenacity/releases/download/v1.3.5/tenacity-win-1.3.5-x86.exe",
-        "https://codeberg.org/tenacityteam/tenacity/releases/download/v1.3.5/tenacity-win-1.3.5-x86_64.exe",
-        "https://codeberg.org/tenacityteam/tenacity/releases/download/v1.3.5/tenacity-win-1.3.5-arm.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:tencent.qqpinyin|6.7",
-      "winget_id": "Tencent.QQPinyin",
-      "slug": "tencent-qqpinyin",
-      "version": "6.7",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Tencent/QQPinyin/6.7/Tencent.QQPinyin.installer.yaml",
-        "https://ime.sogoucdn.com/QQPinyin_Setup_6.7.6800.400.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:tencent.qqwubi|2.4",
-      "winget_id": "Tencent.QQWubi",
-      "slug": "tencent-qqwubi",
-      "version": "2.4",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Tencent/QQWubi/2.4/Tencent.QQWubi.installer.yaml",
-        "https://ime.sogoucdn.com/QQWubi_Setup_2.4.629.400.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:tencent.wechat|3.9.12.57",
-      "winget_id": "Tencent.WeChat",
-      "slug": "tencent-wechat",
-      "version": "3.9.12.57",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Tencent/WeChat/3.9.12.57/Tencent.WeChat.installer.yaml",
-        "https://dldir1v6.qq.com/weixin/Windows/WeChatSetup.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:terminals.terminals|4.0.1.0",
-      "winget_id": "Terminals.Terminals",
-      "slug": "terminals-terminals",
-      "version": "4.0.1.0",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Terminals/Terminals/4.0.1.0/Terminals.Terminals.installer.yaml",
-        "https://github.com/Terminals-Origin/Terminals/releases/download/4.0.1/TerminalsSetup_4.0.1.msi"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:termius.termius|10.4.1",
-      "winget_id": "Termius.Termius",
-      "slug": "termius-termius",
-      "version": "10.4.1",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Termius/Termius/10.4.1/Termius.Termius.installer.yaml",
-        "https://autoupdate.termius.com/windows/Install%20Termius.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:texstudio.texstudio|4.9.10",
-      "winget_id": "TeXstudio.TeXstudio",
-      "slug": "texstudio-texstudio",
-      "version": "4.9.10",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/TeXstudio/TeXstudio/4.9.10/TeXstudio.TeXstudio.installer.yaml",
-        "https://github.com/texstudio-org/texstudio/releases/download/4.9.10/texstudio-4.9.10-win-qt6-signed.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:tgrmnsoftware.bulkrenameutility|4.1.0.1",
-      "winget_id": "TGRMNSoftware.BulkRenameUtility",
-      "slug": "tgrmnsoftware-bulkrenameutility",
-      "version": "4.1.0.1",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/TGRMNSoftware/BulkRenameUtility/4.1.0.1/TGRMNSoftware.BulkRenameUtility.installer.yaml",
-        "https://www.s3.tgrmn.com/bru4/BRU_setup_4.1.0.1.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/v/VSDC/Editor/11.3.4.765/VSDC.Editor.installer.yaml",
+        "https://downloads.videosoftdev.com/video_tools/video_editor_x64.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
