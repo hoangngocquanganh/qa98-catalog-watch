@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "tool_version": "1.1.0",
-  "checked_at": "2026-12-26T22:08:38.4732281Z",
+  "checked_at": "2026-12-27T01:41:51.9504147Z",
   "enabled": true,
   "config_from_server": true,
   "config": {
@@ -11,12 +11,12 @@
     "concurrency_per_host": 2,
     "run_now_after": ""
   },
-  "ran_probe": true,
+  "ran_probe": false,
   "last_probe_at": "2026-12-26T22:08:38.4732281Z",
   "catalog_revision": 414,
-  "total_keys": 1016,
-  "hidden": 61,
-  "cycle_position": 114,
+  "total_keys": 0,
+  "hidden": 0,
+  "cycle_position": 0,
   "error": "",
   "pages": {
     "catalog_revision": 414,
@@ -1847,18 +1847,6 @@
     }
   ],
   "heal_blocked": [
-    {
-      "vkey": "w:ablaze.floorp|latest",
-      "slug": "ablaze-floorp",
-      "version": "latest",
-      "reason_vi": "không sinh được link thay thế cho lỗi \"winget manifest list private address\" (winget-pkgs chưa có bản mới hơn latest)"
-    },
-    {
-      "vkey": "w:anaconda.miniconda3|latest",
-      "slug": "anaconda-miniconda3",
-      "version": "latest",
-      "reason_vi": "không sinh được link thay thế cho lỗi \"winget manifest list private address\" (winget-pkgs chưa có bản mới hơn latest)"
-    },
     {
       "vkey": "w:anytxt.anytxtsearcher|1.3.2477",
       "slug": "anytxt-anytxtsearcher",
