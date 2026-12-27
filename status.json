@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "tool_version": "1.1.0",
-  "checked_at": "2026-12-27T19:38:33.4404411Z",
+  "checked_at": "2026-12-27T23:20:07.7647799Z",
   "enabled": true,
   "config_from_server": true,
   "config": {
@@ -11,12 +11,12 @@
     "concurrency_per_host": 2,
     "run_now_after": ""
   },
-  "ran_probe": false,
-  "last_probe_at": "2026-12-27T14:55:51.8288294Z",
+  "ran_probe": true,
+  "last_probe_at": "2026-12-27T23:20:07.7647799Z",
   "catalog_revision": 414,
-  "total_keys": 0,
-  "hidden": 0,
-  "cycle_position": 0,
+  "total_keys": 1016,
+  "hidden": 61,
+  "cycle_position": 243,
   "error": "",
   "pages": {
     "catalog_revision": 414,
@@ -26,16 +26,16 @@
     "error": ""
   },
   "last_probe": {
-    "at": "2026-12-27T14:55:51.8288294Z",
-    "seconds": 223,
+    "at": "2026-12-27T23:20:07.7647799Z",
+    "seconds": 45,
     "probed": 100,
-    "ok": 21,
-    "hashed": 21,
-    "transient": 34,
-    "broken": 40,
-    "hash_mismatch": 5,
+    "ok": 40,
+    "hashed": 40,
+    "transient": 0,
+    "broken": 53,
+    "hash_mismatch": 7,
     "skipped": 0,
-    "wide_outage": true
+    "wide_outage": false
   },
   "silent_missing": [
     {
