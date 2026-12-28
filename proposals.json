@@ -2,7 +2,7 @@
   "schema": 1,
   "untrusted": true,
   "baseRevision": 414,
-  "generated_at": "2026-12-27T23:20:07.7647799Z",
+  "generated_at": "2026-12-28T11:12:20.3887649Z",
   "items": [
     {
       "key": "w:adobe.creativecloud|6.11.0.478.6",
@@ -969,8 +969,8 @@
       ],
       "candidate_version": "26.12",
       "candidate_url": "https://www.softperfect.com/download/files/netscan_setup.exe",
-      "candidate_sha256": "a0327f0a548bbe63ab8a1e9cab69b73f70caaf709f3e2d676d0cc4f354bbf073",
-      "evidence": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/SoftPerfect/NetworkScanner/26.12/SoftPerfect.NetworkScanner.installer.yaml manifests/s/SoftPerfect/NetworkScanner/26.12@831e754a7219df9544953d7847f30c3ca29213f2 approved version missing from winget-pkgs; newer manifest found (needs review, not downloaded)"
+      "candidate_sha256": "2a0e7c92d98651d4e8fd1b0f6fea4bce93d820bcaf03f3ec9732feec2baa23d5",
+      "evidence": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/SoftPerfect/NetworkScanner/26.12/SoftPerfect.NetworkScanner.installer.yaml manifests/s/SoftPerfect/NetworkScanner/26.12@3b7423489993a678cf8700a4dcf5e7daee110c60 approved version missing from winget-pkgs; newer manifest found (needs review, not downloaded)"
     },
     {
       "key": "w:spotify.spotify|1.3.11.2657.gab535a3f4acc",
@@ -1103,18 +1103,18 @@
       "evidence": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Tonec/InternetDownloadManager/6.43.21.1/Tonec.InternetDownloadManager.installer.yaml manifests/t/Tonec/InternetDownloadManager/6.43.21.1@792e2273bf9580a64587f9c6af3a1c7780673b40 approved version missing from winget-pkgs; newer manifest found (needs review, not downloaded)"
     },
     {
-      "key": "w:dell.commandupdate.universal|5.7.0",
-      "winget_id": "Dell.CommandUpdate.Universal",
-      "slug": "dell-commandupdate-universal",
-      "version": "5.7.0",
+      "key": "w:elastic.elasticsearch|7.16.3",
+      "winget_id": "Elastic.Elasticsearch",
+      "slug": "elastic-elasticsearch",
+      "version": "7.16.3",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Dell/CommandUpdate/Universal/5.7.0/Dell.CommandUpdate.Universal.installer.yaml",
-        "https://dl.dell.com/FOLDER14424601M/1/Dell-Command-Update-Windows-Universal-Application_FGK9X_WIN64_5.7.0_A00.EXE"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/Elastic/Elasticsearch/7.16.3/Elastic.Elasticsearch.installer.yaml",
+        "https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-7.16.3.msi"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1122,18 +1122,18 @@
       "evidence": ""
     },
     {
-      "key": "w:dell.commandupdate|5.7.2",
-      "winget_id": "Dell.CommandUpdate",
-      "slug": "dell-commandupdate",
-      "version": "5.7.2",
+      "key": "w:electronicarts.eadesktop|13.836.0.6349",
+      "winget_id": "ElectronicArts.EADesktop",
+      "slug": "electronicarts-eadesktop",
+      "version": "13.836.0.6349",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Dell/CommandUpdate/5.7.2/Dell.CommandUpdate.installer.yaml",
-        "https://downloads.dell.com/FOLDER15013494M/2/Dell-Command-Update-for-Win32_WYJ59_WIN64_5.7.2_A00.EXE"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/ElectronicArts/EADesktop/13.836.0.6349/ElectronicArts.EADesktop.installer.yaml",
+        "https://origin-a.akamaihd.net/EA-Desktop-Client-Download/installer-releases/EAappInstaller-13.836.0.6349-16817646.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1141,18 +1141,19 @@
       "evidence": ""
     },
     {
-      "key": "w:dell.displayandperipheralmanager|2.2.2.8",
-      "winget_id": "Dell.DisplayAndPeripheralManager",
-      "slug": "dell-displayandperipheralmanager",
-      "version": "2.2.2.8",
+      "key": "w:element.element|1.12.36",
+      "winget_id": "Element.Element",
+      "slug": "element-element",
+      "version": "1.12.36",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Dell/DisplayAndPeripheralManager/2.2.2.8/Dell.DisplayAndPeripheralManager.installer.yaml",
-        "https://dl.dell.com/FOLDER14474164M/1/DDPM-Setup_2.2.2.8.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/Element/Element/1.12.36/Element.Element.installer.yaml",
+        "https://packages.element.io/desktop/install/win32/x64/Element%20Setup%201.12.36.exe",
+        "https://packages.element.io/desktop/install/win32/arm64/Element%20Setup%201.12.36.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1160,18 +1161,19 @@
       "evidence": ""
     },
     {
-      "key": "w:dell.systemupdate|2.3.0.2",
-      "winget_id": "Dell.SystemUpdate",
-      "slug": "dell-systemupdate",
-      "version": "2.3.0.2",
+      "key": "w:elementlabs.lmstudio|0.4.29+2",
+      "winget_id": "ElementLabs.LMStudio",
+      "slug": "elementlabs-lmstudio",
+      "version": "0.4.29+2",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Dell/SystemUpdate/2.3.0.2/Dell.SystemUpdate.installer.yaml",
-        "https://downloads.dell.com/FOLDER15213121M/1/Systems-Management_Application_RDVR3_WN64_2.3.0.2_A00.EXE"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/ElementLabs/LMStudio/0.4.29+2/ElementLabs.LMStudio.installer.yaml",
+        "https://installers.lmstudio.ai/win32/x64/0.4.29-2/LM-Studio-0.4.29-2-x64.exe",
+        "https://installers.lmstudio.ai/win32/arm64/0.4.29-2/LM-Studio-0.4.29-2-arm64.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1179,19 +1181,18 @@
       "evidence": ""
     },
     {
-      "key": "w:denoland.deno|2.9.8",
-      "winget_id": "DenoLand.Deno",
-      "slug": "denoland-deno",
-      "version": "2.9.8",
+      "key": "w:elgato.camerahub|2.3.0.7295",
+      "winget_id": "Elgato.CameraHub",
+      "slug": "elgato-camerahub",
+      "version": "2.3.0.7295",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DenoLand/Deno/2.9.8/DenoLand.Deno.installer.yaml",
-        "https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-pc-windows-msvc.zip",
-        "https://github.com/denoland/deno/releases/download/v2.9.8/deno-aarch64-pc-windows-msvc.zip"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/Elgato/CameraHub/2.3.0.7295/Elgato.CameraHub.installer.yaml",
+        "https://edge.elgato.com/egc/windows/echw/2.3.0/CameraHub_2.3.0.7295_x64.msi"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1199,19 +1200,18 @@
       "evidence": ""
     },
     {
-      "key": "w:derailed.k9s|0.51.0",
-      "winget_id": "Derailed.k9s",
-      "slug": "derailed-k9s",
-      "version": "0.51.0",
+      "key": "w:elgato.streamdeck|7.6.1.23033",
+      "winget_id": "Elgato.StreamDeck",
+      "slug": "elgato-streamdeck",
+      "version": "7.6.1.23033",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Derailed/k9s/0.51.0/Derailed.k9s.installer.yaml",
-        "https://github.com/derailed/k9s/releases/download/v0.51.0/k9s_Windows_amd64.zip",
-        "https://github.com/derailed/k9s/releases/download/v0.51.0/k9s_Windows_arm64.zip"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/Elgato/StreamDeck/7.6.1.23033/Elgato.StreamDeck.installer.yaml",
+        "https://edge.elgato.com/egc/windows/sd/Stream_Deck_7.6.1.23033.msi"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1219,19 +1219,18 @@
       "evidence": ""
     },
     {
-      "key": "w:derceg.explorer++|1.4.0",
-      "winget_id": "derceg.Explorer++",
-      "slug": "derceg-explorerpp",
-      "version": "1.4.0",
+      "key": "w:elixir.elixir|1.20.5",
+      "winget_id": "Elixir.Elixir",
+      "slug": "elixir-elixir",
+      "version": "1.20.5",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/derceg/Explorer++/1.4.0/derceg.Explorer++.installer.yaml",
-        "https://github.com/derceg/explorerplusplus/releases/download/version-1.4.0/explorerpp_x86.zip",
-        "https://github.com/derceg/explorerplusplus/releases/download/version-1.4.0/explorerpp_x64.zip"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/Elixir/Elixir/1.20.5/Elixir.Elixir.installer.yaml",
+        "https://github.com/elixir-lang/elixir/releases/download/v1.20.5/elixir-otp-29.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1239,18 +1238,23 @@
       "evidence": ""
     },
     {
-      "key": "w:descript.descript|2.22.1",
-      "winget_id": "Descript.Descript",
-      "slug": "descript-descript",
-      "version": "2.22.1",
+      "key": "w:eloston.ungoogled-chromium|157.0.8103.78",
+      "winget_id": "eloston.ungoogled-chromium",
+      "slug": "eloston-ungoogled-chromium",
+      "version": "157.0.8103.78",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Descript/Descript/2.22.1/Descript.Descript.installer.yaml",
-        "https://static-cdn.descript.com/desktop/win32/x64/Descript%20Setup%202.22.1.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/eloston/ungoogled-chromium/157.0.8103.78/eloston.ungoogled-chromium.installer.yaml",
+        "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/157.0.8103.78-1.1/ungoogled-chromium_157.0.8103.78-1.1_installer_x86.exe",
+        "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/157.0.8103.78-1.1/ungoogled-chromium_157.0.8103.78-1.1_windows_x86.zip",
+        "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/157.0.8103.78-1.1/ungoogled-chromium_157.0.8103.78-1.1_installer_x64.exe",
+        "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/157.0.8103.78-1.1/ungoogled-chromium_157.0.8103.78-1.1_windows_x64.zip",
+        "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/157.0.8103.78-1.1/ungoogled-chromium_157.0.8103.78-1.1_installer_arm64.exe",
+        "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/157.0.8103.78-1.1/ungoogled-chromium_157.0.8103.78-1.1_windows_arm64.zip"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1258,18 +1262,18 @@
       "evidence": ""
     },
     {
-      "key": "w:devcom.lua|5.4.6",
-      "winget_id": "DEVCOM.Lua",
-      "slug": "devcom-lua",
-      "version": "5.4.6",
+      "key": "w:emclient.emclient|11.0.1725.0",
+      "winget_id": "eMClient.eMClient",
+      "slug": "emclient-emclient",
+      "version": "11.0.1725.0",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DEVCOM/Lua/5.4.6/DEVCOM.Lua.installer.yaml",
-        "https://github.com/DevelopersCommunity/cmake-lua/releases/download/v5.4.6/Lua-5.4.6-win64.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/eMClient/eMClient/11.0.1725.0/eMClient.eMClient.installer.yaml",
+        "https://cdn-dist.emclient.com/dist/v11.0.1725/setup.msixbundle"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1277,20 +1281,18 @@
       "evidence": ""
     },
     {
-      "key": "w:devolutions.remotedesktopmanager|2026.3.19.0",
-      "winget_id": "Devolutions.RemoteDesktopManager",
-      "slug": "devolutions-remotedesktopmanager",
-      "version": "2026.3.19.0",
+      "key": "w:emoacht.monitorian|4.16.15",
+      "winget_id": "emoacht.Monitorian",
+      "slug": "emoacht-monitorian",
+      "version": "4.16.15",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Devolutions/RemoteDesktopManager/2026.3.19.0/Devolutions.RemoteDesktopManager.installer.yaml",
-        "https://cdn.devolutions.net/download/Setup.RemoteDesktopManager.2026.3.19.0.msi",
-        "https://cdn.devolutions.net/download/Setup.RemoteDesktopManager.win-x64.2026.3.19.0.msi",
-        "https://cdn.devolutions.net/download/Setup.RemoteDesktopManager.win-arm64.2026.3.19.0.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/emoacht/Monitorian/4.16.15/emoacht.Monitorian.installer.yaml",
+        "https://github.com/emoacht/Monitorian/releases/download/4.16.15-Installer/MonitorianInstaller41615.zip"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1298,40 +1300,18 @@
       "evidence": ""
     },
     {
-      "key": "w:devolutions.unigetui|2026.3.6",
-      "winget_id": "Devolutions.UniGetUI",
-      "slug": "devolutions-unigetui",
-      "version": "2026.3.6",
-      "arch": "neutral,x64",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Devolutions/UniGetUI/2026.3.6/Devolutions.UniGetUI.installer.yaml",
-        "https://cdn.devolutions.net/download/Devolutions.UniGetUI.win-x64.2026.3.6.0.exe",
-        "https://cdn.devolutions.net/download/Devolutions.UniGetUI.win-arm64.2026.3.6.0.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:devtoys-app.devtoys|2.0-preview.9",
-      "winget_id": "DevToys-app.DevToys",
-      "slug": "devtoys-app-devtoys",
-      "version": "2.0-preview.9",
+      "key": "w:ente-io.auth-desktop|4.4.27",
+      "winget_id": "ente-io.auth-desktop",
+      "slug": "ente-io-auth-desktop",
+      "version": "4.4.27",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DevToys-app/DevToys/2.0-preview.9/DevToys-app.DevToys.installer.yaml",
-        "https://github.com/DevToys-app/DevToys/releases/download/v2.0.9.0/devtoys_win_x86.exe",
-        "https://github.com/DevToys-app/DevToys/releases/download/v2.0.9.0/devtoys_win_x64.exe",
-        "https://github.com/DevToys-app/DevToys/releases/download/v2.0.9.0/devtoys_win_arm64.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/ente-io/auth-desktop/4.4.27/ente-io.auth-desktop.installer.yaml",
+        "https://github.com/ente-io/ente/releases/download/auth-v4.4.27/ente-auth-v4.4.27-installer.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1339,19 +1319,20 @@
       "evidence": ""
     },
     {
-      "key": "w:dialpad.dialpad|2611.4.0",
-      "winget_id": "Dialpad.Dialpad",
-      "slug": "dialpad-dialpad",
-      "version": "2611.4.0",
+      "key": "w:enzo1982.freac|1.1.7",
+      "winget_id": "enzo1982.freac",
+      "slug": "enzo1982-freac",
+      "version": "1.1.7",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Dialpad/Dialpad/2611.4.0/Dialpad.Dialpad.installer.yaml",
-        "https://download.dialpad.com/win32/ia32/DialpadSetup-2611.4.0.exe",
-        "https://download.dialpad.com/win32/x64/DialpadSetup-2611.4.0_x64.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/enzo1982/freac/1.1.7/enzo1982.freac.installer.yaml",
+        "https://github.com/enzo1982/freac/releases/download/v1.1.7/freac-1.1.7-windows-x64.zip",
+        "https://github.com/enzo1982/freac/releases/download/v1.1.7/freac-1.1.7-windows-arm64.zip",
+        "https://github.com/enzo1982/freac/releases/download/v1.1.7/freac-1.1.7-windows-i686.zip"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1359,20 +1340,18 @@
       "evidence": ""
     },
     {
-      "key": "w:digitalocean.doctl|2.12.2",
-      "winget_id": "DigitalOcean.Doctl",
-      "slug": "digitalocean-doctl",
-      "version": "2.12.2",
+      "key": "w:epicgames.epicgameslauncher|1.3.210.0",
+      "winget_id": "EpicGames.EpicGamesLauncher",
+      "slug": "epicgames-epicgameslauncher",
+      "version": "1.3.210.0",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DigitalOcean/Doctl/2.12.2/DigitalOcean.Doctl.installer.yaml",
-        "https://github.com/digitalocean/doctl/releases/download/v2.12.2/doctl-2.12.2-windows-386.zip",
-        "https://github.com/digitalocean/doctl/releases/download/v2.12.2/doctl-2.12.2-windows-amd64.zip",
-        "https://github.com/digitalocean/doctl/releases/download/v2.12.2/doctl-2.12.2-windows-arm64.zip"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/EpicGames/EpicGamesLauncher/1.3.210.0/EpicGames.EpicGamesLauncher.installer.yaml",
+        "https://epicgames-download1.akamaized.net/Builds/UnrealEngineLauncher/Installers/Windows/EpicInstaller-20.3.3.msi"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1380,39 +1359,18 @@
       "evidence": ""
     },
     {
-      "key": "w:digitalscholar.zotero|10.0.8",
-      "winget_id": "DigitalScholar.Zotero",
-      "slug": "digitalscholar-zotero",
-      "version": "10.0.8",
-      "arch": "neutral,x64",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DigitalScholar/Zotero/10.0.8/DigitalScholar.Zotero.installer.yaml",
-        "https://download.zotero.org/client/release/10.0.8/Zotero-10.0.8_win32_setup.exe",
-        "https://download.zotero.org/client/release/10.0.8/Zotero-10.0.8_x64_setup.exe",
-        "https://download.zotero.org/client/release/10.0.8/Zotero-10.0.8_arm64_setup.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:discord.discord.canary|1.0.1369",
-      "winget_id": "Discord.Discord.Canary",
-      "slug": "discord-discord-canary",
-      "version": "1.0.1369",
+      "key": "w:eraser.eraser|6.2.2996",
+      "winget_id": "Eraser.Eraser",
+      "slug": "eraser-eraser",
+      "version": "6.2.2996",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Discord/Discord/Canary/1.0.1369/Discord.Discord.Canary.installer.yaml",
-        "https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1369/DiscordCanarySetup.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/Eraser/Eraser/6.2.2996/Eraser.Eraser.installer.yaml",
+        "https://sourceforge.net/projects/eraser/files/Eraser%206/6.2/Eraser%206.2.0.2996.exe/download"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1420,18 +1378,18 @@
       "evidence": ""
     },
     {
-      "key": "w:discord.discord|1.0.9271",
-      "winget_id": "Discord.Discord",
-      "slug": "discord",
-      "version": "1.0.9271",
+      "key": "w:erlang.erlangotp|29.1.3",
+      "winget_id": "Erlang.ErlangOTP",
+      "slug": "erlang-erlangotp",
+      "version": "29.1.3",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Discord/Discord/1.0.9271/Discord.Discord.installer.yaml",
-        "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9271/DiscordSetup.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/Erlang/ErlangOTP/29.1.3/Erlang.ErlangOTP.installer.yaml",
+        "https://github.com/erlang/otp/releases/download/OTP-29.1.3/otp_win64_29.1.3.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1439,18 +1397,18 @@
       "evidence": ""
     },
     {
-      "key": "w:ditto.ditto|3.25.113.0",
-      "winget_id": "Ditto.Ditto",
-      "slug": "ditto-ditto",
-      "version": "3.25.113.0",
+      "key": "w:eset.security|20.0.0.0",
+      "winget_id": "ESET.Security",
+      "slug": "eset-nod32",
+      "version": "20.0.0.0",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Ditto/Ditto/3.25.113.0/Ditto.Ditto.installer.yaml",
-        "https://github.com/sabrogden/Ditto/releases/download/3.25.113.0/DittoSetup_3_25_113_0.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/ESET/Security/20.0.0.0/ESET.Security.installer.yaml",
+        "https://download.eset.com/com/eset/tools/installers/live_eis/latest/eset_internet_security_live_installer.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1458,19 +1416,18 @@
       "evidence": ""
     },
     {
-      "key": "w:docker.dockercli|29.10.1",
-      "winget_id": "Docker.DockerCLI",
-      "slug": "docker-dockercli",
-      "version": "29.10.1",
+      "key": "w:espanso.espanso|2.4.1",
+      "winget_id": "Espanso.Espanso",
+      "slug": "espanso-espanso",
+      "version": "2.4.1",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Docker/DockerCLI/29.10.1/Docker.DockerCLI.installer.yaml",
-        "https://download.docker.com/win/static/stable/x86_64/docker-29.10.1.zip",
-        "https://download.docker.com/win/static/stable/aarch64/docker-29.10.1.zip"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/Espanso/Espanso/2.4.1/Espanso.Espanso.installer.yaml",
+        "https://github.com/espanso/espanso/releases/download/v2.4.1/Espanso-Win-Installer-x86_64.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1478,19 +1435,18 @@
       "evidence": ""
     },
     {
-      "key": "w:docker.dockerdesktop|4.101.0",
-      "winget_id": "Docker.DockerDesktop",
-      "slug": "docker-dockerdesktop",
-      "version": "4.101.0",
+      "key": "w:eteks.sweethome3d|7.5",
+      "winget_id": "eTeks.SweetHome3D",
+      "slug": "eteks-sweethome3d",
+      "version": "7.5",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Docker/DockerDesktop/4.101.0/Docker.DockerDesktop.installer.yaml",
-        "https://desktop.docker.com/win/main/amd64/247714/Docker%20Desktop%20Installer.exe",
-        "https://desktop.docker.com/win/main/arm64/247714/Docker%20Desktop%20Installer.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/eTeks/SweetHome3D/7.5/eTeks.SweetHome3D.installer.yaml",
+        "https://sourceforge.net/projects/sweethome3d/files/SweetHome3D/SweetHome3D-7.5/SweetHome3D-7.5-windows.exe/download"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1498,19 +1454,19 @@
       "evidence": ""
     },
     {
-      "key": "w:doist.todoist|9.37.0",
-      "winget_id": "Doist.Todoist",
-      "slug": "doist-todoist",
-      "version": "9.37.0",
+      "key": "w:eugeny.tabby|1.0.238",
+      "winget_id": "Eugeny.Tabby",
+      "slug": "eugeny-tabby",
+      "version": "1.0.238",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Doist/Todoist/9.37.0/Doist.Todoist.installer.yaml",
-        "https://electron-dl.todoist.net/windows/Todoist-win32-9.37.0-x64-latest.exe",
-        "https://electron-dl.todoist.net/windows/Todoist-win32-9.37.0-arm64-latest.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/Eugeny/Tabby/1.0.238/Eugeny.Tabby.installer.yaml",
+        "https://github.com/Eugeny/tabby/releases/download/v1.0.238/tabby-1.0.238-setup-x64.exe",
+        "https://github.com/Eugeny/tabby/releases/download/v1.0.238/tabby-1.0.238-setup-arm64.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1518,19 +1474,18 @@
       "evidence": ""
     },
     {
-      "key": "w:dominikreichl.keepass|2.62.0",
-      "winget_id": "DominikReichl.KeePass",
-      "slug": "dominikreichl-keepass",
-      "version": "2.62.0",
+      "key": "w:evernote.evernote|11.44.6",
+      "winget_id": "Evernote.Evernote",
+      "slug": "evernote-evernote",
+      "version": "11.44.6",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DominikReichl/KeePass/2.62.0/DominikReichl.KeePass.installer.yaml",
-        "https://sourceforge.net/projects/keepass/files/KeePass%202.x/2.62/KeePass-2.62-Setup.exe/download",
-        "https://sourceforge.net/projects/keepass/files/KeePass%202.x/2.62/KeePass-2.62.msi/download"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/Evernote/Evernote/11.44.6/Evernote.Evernote.installer.yaml",
+        "https://win.desktop.evernote.com/builds/Evernote-11.44.6-win-ddl-stage-20261123123207-a56163311f15eccea2754f37d8707b42a04262a2-setup.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1538,18 +1493,19 @@
       "evidence": ""
     },
     {
-      "key": "w:dosbox.dosbox|0.74-3",
-      "winget_id": "DOSBox.DOSBox",
-      "slug": "dosbox-dosbox",
-      "version": "0.74-3",
+      "key": "w:expressvpn.expressvpn|14.3.1+15429",
+      "winget_id": "ExpressVPN.ExpressVPN",
+      "slug": "expressvpn-expressvpn",
+      "version": "14.3.1+15429",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DOSBox/DOSBox/0.74-3/DOSBox.DOSBox.installer.yaml",
-        "https://sourceforge.net/projects/dosbox/files/dosbox/0.74-3/DOSBox0.74-3-win32-installer.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/ExpressVPN/ExpressVPN/14.3.1+15429/ExpressVPN.ExpressVPN.installer.yaml",
+        "https://www.expressvpn.works/clients/windows/expressvpn-windows-x64-14.3.1.15429_release.exe",
+        "https://www.expressvpn.works/clients/windows/expressvpn-windows-arm64-14.3.1.15429_release.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1557,23 +1513,18 @@
       "evidence": ""
     },
     {
-      "key": "w:dropbox.dropbox|281.4.5455",
-      "winget_id": "Dropbox.Dropbox",
-      "slug": "dropbox-dropbox",
-      "version": "281.4.5455",
+      "key": "w:ezwinports.make|4.4.1",
+      "winget_id": "ezwinports.make",
+      "slug": "ezwinports-make",
+      "version": "4.4.1",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Dropbox/Dropbox/281.4.5455/Dropbox.Dropbox.installer.yaml",
-        "https://edge.dropboxstatic.com/dbx-releng/client/omaha4/Dropbox%20281.4.5455%20Offline%20Installer.x86.exe",
-        "https://edge.dropboxstatic.com/dbx-releng/client/omaha4/Dropbox%20281.4.5455%20Offline%20Installer.x64.exe",
-        "https://edge.dropboxstatic.com/dbx-releng/client/omaha4/Dropbox%20281.4.5455%20Offline%20Installer.arm64.exe",
-        "https://edge.dropboxstatic.com/dbx-releng/client/Dropbox%20281.4.5455%20Enterprise%20Installer.x86.msi",
-        "https://edge.dropboxstatic.com/dbx-releng/client/Dropbox%20281.4.5455%20Enterprise%20Installer.x64.msi",
-        "https://edge.dropboxstatic.com/dbx-releng/client/Dropbox%20281.4.5455%20Enterprise%20Installer.arm64.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/ezwinports/make/4.4.1/ezwinports.make.installer.yaml",
+        "https://downloads.sourceforge.net/project/ezwinports/make-4.4.1-without-guile-w32-bin.zip"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1581,35 +1532,18 @@
       "evidence": ""
     },
     {
-      "key": "w:ducfabulous.ultraviewer|6.6.124",
-      "winget_id": "DucFabulous.UltraViewer",
-      "slug": "ducfabulous-ultraviewer",
-      "version": "6.6.124",
+      "key": "w:famatech.advancedipscanner|2.5.4594.1",
+      "winget_id": "Famatech.AdvancedIPScanner",
+      "slug": "famatech-advancedipscanner",
+      "version": "2.5.4594.1",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DucFabulous/UltraViewer/6.6.124/DucFabulous.UltraViewer.installer.yaml",
-        "https://dl2.ultraviewer.net/UltraViewer_setup_6.6_en.exe",
-        "https://dl2.ultraviewer.net/UltraViewer_setup_6.6_es.exe",
-        "https://dl2.ultraviewer.net/UltraViewer_setup_6.6_ir.exe",
-        "https://dl2.ultraviewer.net/UltraViewer_setup_6.6_fr.exe",
-        "https://dl2.ultraviewer.net/UltraViewer_setup_6.6_id.exe",
-        "https://dl2.ultraviewer.net/UltraViewer_setup_6.6_it.exe",
-        "https://dl2.ultraviewer.net/UltraViewer_setup_6.6_jp.exe",
-        "https://dl2.ultraviewer.net/UltraViewer_setup_6.6_kr.exe",
-        "https://dl2.ultraviewer.net/UltraViewer_setup_6.6_pl.exe",
-        "https://dl2.ultraviewer.net/UltraViewer_setup_6.6_pt.exe",
-        "https://dl2.ultraviewer.net/UltraViewer_setup_6.6_ro.exe",
-        "https://dl2.ultraviewer.net/UltraViewer_setup_6.6_ru.exe",
-        "https://dl2.ultraviewer.net/UltraViewer_setup_6.6_sr.exe",
-        "https://dl2.ultraviewer.net/UltraViewer_setup_6.6_th.exe",
-        "https://dl2.ultraviewer.net/UltraViewer_setup_6.6_tr.exe",
-        "https://dl2.ultraviewer.net/UltraViewer_setup_6.6_vi.exe",
-        "https://dl2.ultraviewer.net/UltraViewer_setup_6.6_cn.exe",
-        "https://dl2.ultraviewer.net/UltraViewer_setup_6.6_tw.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/f/Famatech/AdvancedIPScanner/2.5.4594.1/Famatech.AdvancedIPScanner.installer.yaml",
+        "https://download.advanced-ip-scanner.com/download/files/Advanced_IP_Scanner_2.5.4594.1.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1617,18 +1551,19 @@
       "evidence": ""
     },
     {
-      "key": "w:duckduckgo.desktopbrowser|0.182.0.0",
-      "winget_id": "DuckDuckGo.DesktopBrowser",
-      "slug": "duckduckgo-desktopbrowser",
-      "version": "0.182.0.0",
+      "key": "w:famatech.radmin.client|3.5.2.1",
+      "winget_id": "Famatech.Radmin.Client",
+      "slug": "famatech-radmin-client",
+      "version": "3.5.2.1",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DuckDuckGo/DesktopBrowser/0.182.0.0/DuckDuckGo.DesktopBrowser.installer.yaml",
-        "https://windows-cdn.duck.com/d5c04536-5379-4709-8d19-d13fdd456ff6/0.182.0.0/DuckDuckGo_0.182.0.0.msixbundle"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/f/Famatech/Radmin/Client/3.5.2.1/Famatech.Radmin.Client.installer.yaml",
+        "https://download.radmin.com/download/files/Radmin_Viewer_3.5.2.1_ML.msi",
+        "https://download.radmin.com/download/files/Radmin_Viewer_3.5.2.1_Port.zip"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1636,59 +1571,18 @@
       "evidence": ""
     },
     {
-      "key": "w:duongdieuphap.imageglass|10.0.906.0",
-      "winget_id": "DuongDieuPhap.ImageGlass",
-      "slug": "duongdieuphap-imageglass",
-      "version": "10.0.906.0",
-      "arch": "neutral,x64",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DuongDieuPhap/ImageGlass/10.0.906.0/DuongDieuPhap.ImageGlass.installer.yaml",
-        "https://github.com/d2phap/ImageGlass/releases/download/10.0.6.906/ImageGlass_10.0.6.906_win-x64.msix",
-        "https://github.com/d2phap/ImageGlass/releases/download/10.0.6.906/ImageGlass_10.0.6.906_win-arm64.msix"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:duplicati.duplicati|2.4.1.2",
-      "winget_id": "Duplicati.Duplicati",
-      "slug": "duplicati-duplicati",
-      "version": "2.4.1.2",
-      "arch": "neutral,x64",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Duplicati/Duplicati/2.4.1.2/Duplicati.Duplicati.installer.yaml",
-        "https://github.com/duplicati/duplicati/releases/download/v2.4.1.2_stable_2026-11-30/duplicati-2.4.1.2_stable_2026-11-30-win-x86-gui.msi",
-        "https://github.com/duplicati/duplicati/releases/download/v2.4.1.2_stable_2026-11-30/duplicati-2.4.1.2_stable_2026-11-30-win-x64-gui.msi",
-        "https://github.com/duplicati/duplicati/releases/download/v2.4.1.2_stable_2026-11-30/duplicati-2.4.1.2_stable_2026-11-30-win-arm64-gui.msi"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:dwango.opentoonz|1.8.0",
-      "winget_id": "DWANGO.OpenToonz",
-      "slug": "dwango-opentoonz",
-      "version": "1.8.0",
+      "key": "w:famatech.radminvpn|2.1.4952.2",
+      "winget_id": "Famatech.RadminVPN",
+      "slug": "famatech-radminvpn",
+      "version": "2.1.4952.2",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DWANGO/OpenToonz/1.8.0/DWANGO.OpenToonz.installer.yaml",
-        "https://github.com/opentoonz/opentoonz/releases/download/v1.8.0/OpenToonzSetup.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/f/Famatech/RadminVPN/2.1.4952.2/Famatech.RadminVPN.installer.yaml",
+        "https://download.radmin-vpn.com/download/files/Radmin_VPN_2.1.4952.2.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1696,18 +1590,18 @@
       "evidence": ""
     },
     {
-      "key": "w:easeus.todobackup|17.5.0",
-      "winget_id": "EaseUS.TodoBackup",
-      "slug": "easeus-todobackup",
-      "version": "17.5.0",
+      "key": "w:fastcopy.fastcopy|5.12.0",
+      "winget_id": "FastCopy.FastCopy",
+      "slug": "fastcopy-fastcopy",
+      "version": "5.12.0",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/EaseUS/TodoBackup/17.5.0/EaseUS.TodoBackup.installer.yaml",
-        "https://d1.easeus.com/tb/free/TodoBackup17.5.0_free.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/f/FastCopy/FastCopy/5.12.0/FastCopy.FastCopy.installer.yaml",
+        "https://fastcopy.jp/archive/FastCopy5.12.0_installer.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1715,18 +1609,19 @@
       "evidence": ""
     },
     {
-      "key": "w:ebkr.r2modman|3.2.21",
-      "winget_id": "ebkr.r2modman",
-      "slug": "ebkr-r2modman",
-      "version": "3.2.21",
+      "key": "w:fastfetch-cli.fastfetch|2.72.0",
+      "winget_id": "Fastfetch-cli.Fastfetch",
+      "slug": "fastfetch-cli-fastfetch",
+      "version": "2.72.0",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/ebkr/r2modman/3.2.21/ebkr.r2modman.installer.yaml",
-        "https://github.com/ebkr/r2modmanPlus/releases/download/v3.2.21/r2modman-Setup-3.2.21.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/f/Fastfetch-cli/Fastfetch/2.72.0/Fastfetch-cli.Fastfetch.installer.yaml",
+        "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-windows-amd64.zip",
+        "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-windows-aarch64.zip"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1734,18 +1629,18 @@
       "evidence": ""
     },
     {
-      "key": "w:eclipseadoptium.temurin.11.jdk|11.0.33.101",
-      "winget_id": "EclipseAdoptium.Temurin.11.JDK",
-      "slug": "eclipseadoptium-temurin-11-jdk",
-      "version": "11.0.33.101",
+      "key": "w:faststone.capture|11.3",
+      "winget_id": "FastStone.Capture",
+      "slug": "faststone-capture",
+      "version": "11.3",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/EclipseAdoptium/Temurin/11/JDK/11.0.33.101/EclipseAdoptium.Temurin.11.JDK.installer.yaml",
-        "https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.33.1+1/OpenJDK11U-jdk_x64_windows_hotspot_11.0.33.1_1.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/f/FastStone/Capture/11.3/FastStone.Capture.installer.yaml",
+        "https://www.faststonesoft.net/DN/FSCaptureSetup113.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1753,18 +1648,18 @@
       "evidence": ""
     },
     {
-      "key": "w:eclipseadoptium.temurin.11.jre|11.0.33.101",
-      "winget_id": "EclipseAdoptium.Temurin.11.JRE",
-      "slug": "eclipseadoptium-temurin-11-jre",
-      "version": "11.0.33.101",
+      "key": "w:faststone.viewer|8.5",
+      "winget_id": "FastStone.Viewer",
+      "slug": "faststone-viewer",
+      "version": "8.5",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/EclipseAdoptium/Temurin/11/JRE/11.0.33.101/EclipseAdoptium.Temurin.11.JRE.installer.yaml",
-        "https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.33.1+1/OpenJDK11U-jre_x64_windows_hotspot_11.0.33.1_1.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/f/FastStone/Viewer/8.5/FastStone.Viewer.installer.yaml",
+        "https://www.faststonesoft.net/DN/FSViewerSetup85.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1772,18 +1667,20 @@
       "evidence": ""
     },
     {
-      "key": "w:eclipseadoptium.temurin.17.jdk|17.0.21.102",
-      "winget_id": "EclipseAdoptium.Temurin.17.JDK",
-      "slug": "eclipseadoptium-temurin-17-jdk",
-      "version": "17.0.21.102",
+      "key": "w:ferdium.ferdium|7.2.3",
+      "winget_id": "Ferdium.Ferdium",
+      "slug": "ferdium-ferdium",
+      "version": "7.2.3",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/EclipseAdoptium/Temurin/17/JDK/17.0.21.102/EclipseAdoptium.Temurin.17.JDK.installer.yaml",
-        "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21.1+2/OpenJDK17U-jdk_x64_windows_hotspot_17.0.21.1_2.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/f/Ferdium/Ferdium/7.2.3/Ferdium.Ferdium.installer.yaml",
+        "https://github.com/ferdium/ferdium-app/releases/download/v7.2.3/Ferdium-win-AutoSetup-7.2.3-ia32.exe",
+        "https://github.com/ferdium/ferdium-app/releases/download/v7.2.3/Ferdium-win-AutoSetup-7.2.3-x64.exe",
+        "https://github.com/ferdium/ferdium-app/releases/download/v7.2.3/Ferdium-win-AutoSetup-7.2.3-arm64.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1791,18 +1688,20 @@
       "evidence": ""
     },
     {
-      "key": "w:eclipseadoptium.temurin.17.jre|17.0.21.102",
-      "winget_id": "EclipseAdoptium.Temurin.17.JRE",
-      "slug": "eclipseadoptium-temurin-17-jre",
-      "version": "17.0.21.102",
+      "key": "w:figma.figma|126.12.8",
+      "winget_id": "Figma.Figma",
+      "slug": "figma-figma",
+      "version": "126.12.8",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/EclipseAdoptium/Temurin/17/JRE/17.0.21.102/EclipseAdoptium.Temurin.17.JRE.installer.yaml",
-        "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21.1+2/OpenJDK17U-jre_x64_windows_hotspot_17.0.21.1_2.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/f/Figma/Figma/126.12.8/Figma.Figma.installer.yaml",
+        "https://desktop.figma.com/win/build/Figma-126.12.8.exe",
+        "https://desktop.figma.com/win-arm/build/Figma-126.12.8.exe",
+        "https://desktop.figma.com/win/build/Figma-126.12.8.msi"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1810,18 +1709,18 @@
       "evidence": ""
     },
     {
-      "key": "w:eclipseadoptium.temurin.21.jdk|21.0.13.102",
-      "winget_id": "EclipseAdoptium.Temurin.21.JDK",
-      "slug": "eclipseadoptium-temurin-21-jdk",
-      "version": "21.0.13.102",
+      "key": "w:file-new-project.eartrumpet|2.3.0.0",
+      "winget_id": "File-New-Project.EarTrumpet",
+      "slug": "file-new-project-eartrumpet",
+      "version": "2.3.0.0",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/EclipseAdoptium/Temurin/21/JDK/21.0.13.102/EclipseAdoptium.Temurin.21.JDK.installer.yaml",
-        "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1+2/OpenJDK21U-jdk_x64_windows_hotspot_21.0.13.1_2.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/f/File-New-Project/EarTrumpet/2.3.0.0/File-New-Project.EarTrumpet.installer.yaml",
+        "https://install.eartrumpet.app/master/EarTrumpet.Package_2.3.0.0_x86.appxbundle"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1829,18 +1728,18 @@
       "evidence": ""
     },
     {
-      "key": "w:eclipseadoptium.temurin.21.jre|21.0.13.102",
-      "winget_id": "EclipseAdoptium.Temurin.21.JRE",
-      "slug": "eclipseadoptium-temurin-21-jre",
-      "version": "21.0.13.102",
+      "key": "w:filescommunity.files|4.3.0.0",
+      "winget_id": "FilesCommunity.Files",
+      "slug": "filescommunity-files",
+      "version": "4.3.0.0",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/EclipseAdoptium/Temurin/21/JRE/21.0.13.102/EclipseAdoptium.Temurin.21.JRE.installer.yaml",
-        "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1+2/OpenJDK21U-jre_x64_windows_hotspot_21.0.13.1_2.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/f/FilesCommunity/Files/4.3.0.0/FilesCommunity.Files.installer.yaml",
+        "https://cdn.files.community/files/stable/Files.Package_4.3.0.0_Test/Files.Package_4.3.0.0_x64_arm64.msixbundle"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1848,18 +1747,19 @@
       "evidence": ""
     },
     {
-      "key": "w:eclipseadoptium.temurin.8.jdk|8.0.514.1",
-      "winget_id": "EclipseAdoptium.Temurin.8.JDK",
-      "slug": "eclipseadoptium-temurin-8-jdk",
-      "version": "8.0.514.1",
+      "key": "w:finalwire.aida64.extreme|8.50",
+      "winget_id": "FinalWire.AIDA64.Extreme",
+      "slug": "finalwire-aida64-extreme",
+      "version": "8.50",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/EclipseAdoptium/Temurin/8/JDK/8.0.514.1/EclipseAdoptium.Temurin.8.JDK.installer.yaml",
-        "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_x64_windows_hotspot_8u514b01.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/f/FinalWire/AIDA64/Extreme/8.50/FinalWire.AIDA64.Extreme.installer.yaml",
+        "https://download.aida64.com/aida64extreme850.exe",
+        "https://download.aida64.com/aida64extreme850.zip"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1867,18 +1767,19 @@
       "evidence": ""
     },
     {
-      "key": "w:eclipseadoptium.temurin.8.jre|8.0.514.1",
-      "winget_id": "EclipseAdoptium.Temurin.8.JRE",
-      "slug": "eclipseadoptium-temurin-8-jre",
-      "version": "8.0.514.1",
-      "arch": "neutral",
+      "key": "w:flameshot.flameshot|15.0.0",
+      "winget_id": "Flameshot.Flameshot",
+      "slug": "flameshot",
+      "version": "15.0.0",
+      "arch": "x64,neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/EclipseAdoptium/Temurin/8/JRE/8.0.514.1/EclipseAdoptium.Temurin.8.JRE.installer.yaml",
-        "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jre_x64_windows_hotspot_8u514b01.msi"
+        "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0-win64.msi",
+        "https://dl.hoangngocquanganh.com/flameshot/15.0.0/Flameshot-15.0.0-win64.msi",
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/f/Flameshot/Flameshot/15.0.0/Flameshot.Flameshot.installer.yaml"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1886,18 +1787,94 @@
       "evidence": ""
     },
     {
-      "key": "w:efibooteditor.efibooteditor|1.5.7",
-      "winget_id": "EFIBootEditor.EFIBootEditor",
-      "slug": "efibooteditor-efibooteditor",
-      "version": "1.5.7",
+      "key": "w:flow-launcher.flow-launcher|2.1.4",
+      "winget_id": "Flow-Launcher.Flow-Launcher",
+      "slug": "flow-launcher-flow-launcher",
+      "version": "2.1.4",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/EFIBootEditor/EFIBootEditor/1.5.7/EFIBootEditor.EFIBootEditor.installer.yaml",
-        "https://github.com/Neverous/efibooteditor/releases/download/v1.5.7/EFIBootEditor-v1.5.7-windows-2025-qt-6.11.0-MSVC.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/f/Flow-Launcher/Flow-Launcher/2.1.4/Flow-Launcher.Flow-Launcher.installer.yaml",
+        "https://github.com/Flow-Launcher/Flow.Launcher/releases/download/v2.1.4/Flow-Launcher-Setup.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:flux.flux|4.150",
+      "winget_id": "flux.flux",
+      "slug": "flux-flux",
+      "version": "4.150",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/f/flux/flux/4.150/flux.flux.installer.yaml",
+        "https://justgetflux.com/flux-setup4-150.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:forceautohdr.7gxycn08|1.0.0.6",
+      "winget_id": "ForceAutoHDR.7gxycn08",
+      "slug": "forceautohdr-7gxycn08",
+      "version": "1.0.0.6",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/f/ForceAutoHDR/7gxycn08/1.0.0.6/ForceAutoHDR.7gxycn08.installer.yaml",
+        "https://github.com/7gxycn08/ForceAutoHDR/releases/download/v1.0.0.6/ForceAutoHDR-win64-setup.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:fork.fork|2.24.0",
+      "winget_id": "Fork.Fork",
+      "slug": "fork-fork",
+      "version": "2.24.0",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/f/Fork/Fork/2.24.0/Fork.Fork.installer.yaml",
+        "https://cdn.fork.dev/win/Fork-2.24.0.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:fotor.fotor|4.1.2",
+      "winget_id": "fotor.fotor",
+      "slug": "fotor-fotor",
+      "version": "4.1.2",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/f/fotor/fotor/4.1.2/fotor.fotor.installer.yaml",
+        "https://static.fotor.com/static/desktop/Fotor4.1.2(202.1)_x64_official.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
