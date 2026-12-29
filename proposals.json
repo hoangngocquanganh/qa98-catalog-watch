@@ -2,7 +2,7 @@
   "schema": 1,
   "untrusted": true,
   "baseRevision": 414,
-  "generated_at": "2026-12-29T12:20:00.3184333Z",
+  "generated_at": "2026-12-29T20:12:59.3565607Z",
   "items": [
     {
       "key": "w:adobe.creativecloud|6.11.0.478.6",
@@ -479,6 +479,24 @@
       "candidate_url": "https://cdn.iobit.com/dl/advanced-systemcare-setup.exe",
       "candidate_sha256": "28ab17c6f0f818ae74bc5cb4fec15fcf486be7847532f1566c1962afacde89de",
       "evidence": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/IObit/AdvancedSystemCare/20.1.0.293/IObit.AdvancedSystemCare.installer.yaml manifests/i/IObit/AdvancedSystemCare/20.1.0.293@ac00ec3a7764a990d6bb7e1c61d02aa6303e3697 approved version missing from winget-pkgs; newer manifest found (needs review, not downloaded)"
+    },
+    {
+      "key": "w:iobit.malwarefighter|14.0.0.1766",
+      "winget_id": "IObit.MalwareFighter",
+      "slug": "iobit-malwarefighter",
+      "version": "14.0.0.1766",
+      "arch": "neutral",
+      "kind": "new_artifact",
+      "outcome": "Broken",
+      "reason": "winget manifest missing",
+      "note": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/IObit/MalwareFighter/14.0.0.1766/IObit.MalwareFighter.installer.yaml",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/IObit/MalwareFighter/14.0.0.1766/IObit.MalwareFighter.installer.yaml"
+      ],
+      "candidate_version": "14.1.0.1796",
+      "candidate_url": "https://cdn.iobit.com/dl/iobit_malware_fighter_setup.exe",
+      "candidate_sha256": "75d99c19aa32b133c4a2b0131b6c8269bb84bb83b31af5f1dece789b34f5fa7d",
+      "evidence": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/IObit/MalwareFighter/14.1.0.1796/IObit.MalwareFighter.installer.yaml manifests/i/IObit/MalwareFighter/14.1.0.1796@7ca2185626b2e5b5030b037ac0028b53ff549d2c approved version missing from winget-pkgs; newer manifest found (needs review, not downloaded)"
     },
     {
       "key": "w:jtksoftware.joytokey|7.4.0",
@@ -1085,36 +1103,19 @@
       "evidence": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Toggl/TogglTrack/10.19.0/Toggl.TogglTrack.installer.yaml manifests/t/Toggl/TogglTrack/10.19.0@2a312e4b4bd43c795c01bc25ac055953af68b337 approved version missing from winget-pkgs; newer manifest found (needs review, not downloaded)"
     },
     {
-      "key": "w:tonec.internetdownloadmanager|6.43.19",
-      "winget_id": "Tonec.InternetDownloadManager",
-      "slug": "tonec-internetdownloadmanager",
-      "version": "6.43.19",
-      "arch": "neutral",
-      "kind": "retire_candidate",
-      "outcome": "Broken",
-      "reason": "winget manifest missing",
-      "note": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Tonec/InternetDownloadManager/6.43.19/Tonec.InternetDownloadManager.installer.yaml",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Tonec/InternetDownloadManager/6.43.19/Tonec.InternetDownloadManager.installer.yaml"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": "https://api.github.com/repos/microsoft/winget-pkgs/contents/manifests/t/Tonec/InternetDownloadManager package folder missing from winget-pkgs"
-    },
-    {
-      "key": "w:hibbiki.chromium|158.0.8127.37",
-      "winget_id": "Hibbiki.Chromium",
-      "slug": "hibbiki-chromium",
-      "version": "158.0.8127.37",
+      "key": "w:jetbrains.intellijidea.ultimate|2025.2.5",
+      "winget_id": "JetBrains.IntelliJIDEA.Ultimate",
+      "slug": "jetbrains-intellijidea-ultimate",
+      "version": "2025.2.5",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/Hibbiki/Chromium/158.0.8127.37/Hibbiki.Chromium.installer.yaml",
-        "https://github.com/Hibbiki/chromium-win64/releases/download/v158.0.8127.37-r1727472/mini_installer.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/IntelliJIDEA/Ultimate/2025.2.5/JetBrains.IntelliJIDEA.Ultimate.installer.yaml",
+        "https://download.jetbrains.com/idea/ideaIU-2025.2.5.exe",
+        "https://download.jetbrains.com/idea/ideaIU-2025.2.5-aarch64.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1122,18 +1123,19 @@
       "evidence": ""
     },
     {
-      "key": "w:hluk.copyq|17.0.0",
-      "winget_id": "hluk.CopyQ",
-      "slug": "hluk-copyq",
-      "version": "17.0.0",
+      "key": "w:jetbrains.phpstorm|2026.3.0.1",
+      "winget_id": "JetBrains.PhpStorm",
+      "slug": "jetbrains-phpstorm",
+      "version": "2026.3.0.1",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/hluk/CopyQ/17.0.0/hluk.CopyQ.installer.yaml",
-        "https://github.com/hluk/CopyQ/releases/download/v17.0.0/copyq-17.0.0-setup.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/PhpStorm/2026.3.0.1/JetBrains.PhpStorm.installer.yaml",
+        "https://download.jetbrains.com/webide/PhpStorm-2026.3.0.1.exe",
+        "https://download.jetbrains.com/webide/PhpStorm-2026.3.0.1-aarch64.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1141,193 +1143,19 @@
       "evidence": ""
     },
     {
-      "key": "w:homebank.homebank|5.10.4",
-      "winget_id": "HomeBank.HomeBank",
-      "slug": "homebank-homebank",
-      "version": "5.10.4",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/HomeBank/HomeBank/5.10.4/HomeBank.HomeBank.installer.yaml",
-        "https://www.gethomebank.org/public/binaries/HomeBank-5.10.4-setup.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:hoppscotch.hoppscotch|26.11.1-0",
-      "winget_id": "hoppscotch.Hoppscotch",
-      "slug": "hoppscotch-hoppscotch",
-      "version": "26.11.1-0",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/hoppscotch/Hoppscotch/26.11.1-0/hoppscotch.Hoppscotch.installer.yaml",
-        "https://github.com/hoppscotch/releases/releases/download/v26.11.1-0/Hoppscotch_win_x64.msi"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:hp.imageassistant|5.3.7",
-      "winget_id": "HP.ImageAssistant",
-      "slug": "hp-imageassistant",
-      "version": "5.3.7",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/HP/ImageAssistant/5.3.7/HP.ImageAssistant.installer.yaml",
-        "https://hpia.hpcloud.hp.com/downloads/hpia/hp-hpia-5.3.7.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:hp.pchardwarediagnostics.windows|3.2",
-      "winget_id": "HP.PCHardwareDiagnostics.Windows",
-      "slug": "hp-pchardwarediagnostics-windows",
-      "version": "3.2",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/HP/PCHardwareDiagnostics/Windows/3.2/HP.PCHardwareDiagnostics.Windows.installer.yaml",
-        "https://ftp.hp.com/pub/softpaq/sp174001-174500/sp174215.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:hp.supportassistant|9.55.10.0",
-      "winget_id": "HP.SupportAssistant",
-      "slug": "hp-supportassistant",
-      "version": "9.55.10.0",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/HP/SupportAssistant/9.55.10.0/HP.SupportAssistant.installer.yaml",
-        "https://ftp.hp.com/pub/softpaq/sp174001-174500/sp174448.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:hulubulusoftware.advancedrenamer|4.29.1",
-      "winget_id": "HulubuluSoftware.AdvancedRenamer",
-      "slug": "hulubulusoftware-advancedrenamer",
-      "version": "4.29.1",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/HulubuluSoftware/AdvancedRenamer/4.29.1/HulubuluSoftware.AdvancedRenamer.installer.yaml",
-        "https://www.advancedrenamer.com/down/win/advanced_renamer_setup_4_29_1.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:idrix.veracrypt|1.26.31",
-      "winget_id": "IDRIX.VeraCrypt",
-      "slug": "veracrypt",
-      "version": "1.26.31",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/IDRIX/VeraCrypt/1.26.31/IDRIX.VeraCrypt.installer.yaml",
-        "https://github.com/veracrypt/VeraCrypt/releases/download/VeraCrypt_1.26.31/VeraCrypt_Setup_x64_1.26.31.msi"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:iflytek.iflyime|3.0.1750",
-      "winget_id": "iFlytek.iFlyIME",
-      "slug": "iflytek-iflyime",
-      "version": "3.0.1750",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/iFlytek/iFlyIME/3.0.1750/iFlytek.iFlyIME.installer.yaml",
-        "https://download.voicecloud.cn/200ime/iFlyIME_Setup_3.0.1750.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:imagemagick.imagemagick|7.1.2.36",
-      "winget_id": "ImageMagick.ImageMagick",
-      "slug": "imagemagick-imagemagick",
-      "version": "7.1.2.36",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/ImageMagick/ImageMagick/7.1.2.36/ImageMagick.ImageMagick.installer.yaml",
-        "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-36/ImageMagick-7.1.2-36-Q16-HDRI-x86-dll.exe",
-        "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-36/ImageMagick-7.1.2-36-Q16-HDRI-x64-dll.exe",
-        "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-36/ImageMagick-7.1.2-36-Q16-HDRI-arm64-dll.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:inkscape.inkscape|1.4.4",
-      "winget_id": "Inkscape.Inkscape",
-      "slug": "inkscape-inkscape",
-      "version": "1.4.4",
+      "key": "w:jetbrains.pycharm.community|2025.2.6.1",
+      "winget_id": "JetBrains.PyCharm.Community",
+      "slug": "jetbrains-pycharm-community",
+      "version": "2025.2.6.1",
       "arch": "neutral,x64",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/Inkscape/Inkscape/1.4.4/Inkscape.Inkscape.installer.yaml",
-        "https://media.inkscape.org/dl/resources/file/inkscape-1.4.4_2026-05-05_dcaf3e7-x64.signed_xMx7DJV.msi",
-        "https://media.inkscape.org/dl/resources/file/inkscape-1.4.4_2026-05-05_dcaf3e7-x64.signed.msi",
-        "https://media.inkscape.org/dl/resources/file/inkscape-1.4.4_2026-05-05_dcaf3e7-x64.signed.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/PyCharm/Community/2025.2.6.1/JetBrains.PyCharm.Community.installer.yaml",
+        "https://download.jetbrains.com/python/pycharm-community-2025.2.6.1.exe",
+        "https://download.jetbrains.com/python/pycharm-community-2025.2.6.1-aarch64.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1335,18 +1163,19 @@
       "evidence": ""
     },
     {
-      "key": "w:insecure.nmap|7.80",
-      "winget_id": "Insecure.Nmap",
-      "slug": "nmap",
-      "version": "7.80",
+      "key": "w:jetbrains.pycharm.professional|2024.3.6.1",
+      "winget_id": "JetBrains.PyCharm.Professional",
+      "slug": "jetbrains-pycharm-professional",
+      "version": "2024.3.6.1",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/Insecure/Nmap/7.80/Insecure.Nmap.installer.yaml",
-        "https://nmap.org/dist/nmap-7.80-setup.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/PyCharm/Professional/2024.3.6.1/JetBrains.PyCharm.Professional.installer.yaml",
+        "https://download.jetbrains.com/python/pycharm-professional-2024.3.6.1.exe",
+        "https://download.jetbrains.com/python/pycharm-professional-2024.3.6.1-aarch64.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1354,415 +1183,9 @@
       "evidence": ""
     },
     {
-      "key": "w:insomnia.insomnia|13.5.0",
-      "winget_id": "Insomnia.Insomnia",
-      "slug": "insomnia-insomnia",
-      "version": "13.5.0",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/Insomnia/Insomnia/13.5.0/Insomnia.Insomnia.installer.yaml",
-        "https://github.com/Kong/insomnia/releases/download/core@13.5.0/Insomnia.Core-13.5.0.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:intel.inteldriverandsupportassistant|26.2.0.7",
-      "winget_id": "Intel.IntelDriverAndSupportAssistant",
-      "slug": "intel-inteldriverandsupportassistant",
-      "version": "26.2.0.7",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/Intel/IntelDriverAndSupportAssistant/26.2.0.7/Intel.IntelDriverAndSupportAssistant.installer.yaml",
-        "https://dsadata.intel.com/installer"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:intel.presentmon|2.6.0.0",
-      "winget_id": "Intel.PresentMon",
-      "slug": "intel-presentmon",
-      "version": "2.6.0.0",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/Intel/PresentMon/2.6.0.0/Intel.PresentMon.installer.yaml",
-        "https://github.com/GameTechDev/PresentMon/releases/download/v2.6.0/PresentMon-2.6.0.msi"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:iobit.driverbooster|14.1.0.572",
-      "winget_id": "IObit.DriverBooster",
-      "slug": "iobit-driverbooster",
-      "version": "14.1.0.572",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/IObit/DriverBooster/14.1.0.572/IObit.DriverBooster.installer.yaml",
-        "https://cdn.iobit.com/dl/driver_booster_setup.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:iobit.malwarefighter|14.0.0.1766",
-      "winget_id": "IObit.MalwareFighter",
-      "slug": "iobit-malwarefighter",
-      "version": "14.0.0.1766",
-      "arch": "neutral",
-      "kind": "new_artifact",
-      "outcome": "Broken",
-      "reason": "winget manifest missing",
-      "note": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/IObit/MalwareFighter/14.0.0.1766/IObit.MalwareFighter.installer.yaml",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/IObit/MalwareFighter/14.0.0.1766/IObit.MalwareFighter.installer.yaml"
-      ],
-      "candidate_version": "14.1.0.1796",
-      "candidate_url": "https://cdn.iobit.com/dl/iobit_malware_fighter_setup.exe",
-      "candidate_sha256": "75d99c19aa32b133c4a2b0131b6c8269bb84bb83b31af5f1dece789b34f5fa7d",
-      "evidence": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/IObit/MalwareFighter/14.1.0.1796/IObit.MalwareFighter.installer.yaml manifests/i/IObit/MalwareFighter/14.1.0.1796@7ca2185626b2e5b5030b037ac0028b53ff549d2c approved version missing from winget-pkgs; newer manifest found (needs review, not downloaded)"
-    },
-    {
-      "key": "w:irfanskiljan.irfanview|4.76",
-      "winget_id": "IrfanSkiljan.IrfanView",
-      "slug": "irfanskiljan-irfanview",
-      "version": "4.76",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/IrfanSkiljan/IrfanView/4.76/IrfanSkiljan.IrfanView.installer.yaml",
-        "https://download.fileforum.com/download/967963863-1/iview476_setup.exe",
-        "https://download.fileforum.com/download/967963863-1/iview476_x64_setup.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:iridiumio.compactgui|latest",
-      "winget_id": "IridiumIO.CompactGUI",
-      "slug": "iridiumio-compactgui",
-      "version": "latest",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/IridiumIO/CompactGUI/3.8.0/IridiumIO.CompactGUI.installer.yaml",
-        "https://github.com/IridiumIO/CompactGUI/releases/download/v3.8.0/CompactGUI.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:itchio.itch|26.22.0",
-      "winget_id": "ItchIo.Itch",
-      "slug": "itchio-itch",
-      "version": "26.22.0",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/ItchIo/Itch/26.22.0/ItchIo.Itch.installer.yaml",
-        "https://broth.itch.zone/install-itch/windows-amd64/1.31.0+808e1c8/archive/default"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:iterate.cyberduck|9.6.0.46406",
-      "winget_id": "Iterate.Cyberduck",
-      "slug": "iterate-cyberduck",
-      "version": "9.6.0.46406",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/Iterate/Cyberduck/9.6.0.46406/Iterate.Cyberduck.installer.yaml",
-        "https://update.cyberduck.io/release/Cyberduck-Installer-9.6.0.46406.exe",
-        "https://update.cyberduck.io/release/Cyberduck-Installer-9.6.0.46406.msi"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:izarc.izarc|4.6",
-      "winget_id": "IZArc.IZArc",
-      "slug": "izarc-izarc",
-      "version": "4.6",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/IZArc/IZArc/4.6/IZArc.IZArc.installer.yaml",
-        "https://www.izarc.org/downloads/IZArc_4.6.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:jackieliu.notepadsapp|1.5.6.0",
-      "winget_id": "JackieLiu.NotepadsApp",
-      "slug": "jackieliu-notepadsapp",
-      "version": "1.5.6.0",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JackieLiu/NotepadsApp/1.5.6.0/JackieLiu.NotepadsApp.installer.yaml",
-        "https://github.com/0x7c13/Notepads/releases/download/v1.5.6.0/Notepads_1.5.6.0_x86_x64_arm64.msixbundle"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:jamsoftware.treesize.free|4.8.1.610",
-      "winget_id": "JAMSoftware.TreeSize.Free",
-      "slug": "jamsoftware-treesize-free",
-      "version": "4.8.1.610",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JAMSoftware/TreeSize/Free/4.8.1.610/JAMSoftware.TreeSize.Free.installer.yaml",
-        "https://downloads.jam-software.de/treesize_free/archive/v4.8.1.610/TreeSizeFreeSetup.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:jan.jan|0.8.8",
-      "winget_id": "Jan.Jan",
-      "slug": "jan-jan",
-      "version": "0.8.8",
-      "arch": "x64,neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://github.com/janhq/jan/releases/download/v0.8.8/Jan_0.8.8_x64-setup.exe",
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/Jan/Jan/0.8.8/Jan.Jan.installer.yaml"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:jandedobbeleer.ohmyposh|33.4.2",
-      "winget_id": "JanDeDobbeleer.OhMyPosh",
-      "slug": "jandedobbeleer-ohmyposh",
-      "version": "33.4.2",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JanDeDobbeleer/OhMyPosh/33.4.2/JanDeDobbeleer.OhMyPosh.installer.yaml",
-        "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.4.2/install-x64.msix",
-        "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.4.2/install-arm64.msix"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:jannisx11.blockbench|5.2.4",
-      "winget_id": "JannisX11.Blockbench",
-      "slug": "jannisx11-blockbench",
-      "version": "5.2.4",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JannisX11/Blockbench/5.2.4/JannisX11.Blockbench.installer.yaml",
-        "https://github.com/JannisX11/blockbench/releases/download/v5.2.4/Blockbench_5.2.4.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:jeffreypfau.mgba|0.10.5",
-      "winget_id": "JeffreyPfau.mGBA",
-      "slug": "jeffreypfau-mgba",
-      "version": "0.10.5",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JeffreyPfau/mGBA/0.10.5/JeffreyPfau.mGBA.installer.yaml",
-        "https://github.com/mgba-emu/mgba/releases/download/0.10.5/mGBA-0.10.5-win64-installer.exe",
-        "https://github.com/mgba-emu/mgba/releases/download/0.10.5/mGBA-0.10.5-win32-installer.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:jellyfin.jellyfinmediaplayer|1.12.0",
-      "winget_id": "Jellyfin.JellyfinMediaPlayer",
-      "slug": "jellyfin-jellyfinmediaplayer",
-      "version": "1.12.0",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/Jellyfin/JellyfinMediaPlayer/1.12.0/Jellyfin.JellyfinMediaPlayer.installer.yaml",
-        "https://github.com/jellyfin/jellyfin-media-player/releases/download/v1.12.0/JellyfinMediaPlayer-1.12.0-windows-x64.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:jellyfin.server|12.4",
-      "winget_id": "Jellyfin.Server",
-      "slug": "jellyfin-server",
-      "version": "12.4",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/Jellyfin/Server/12.4/Jellyfin.Server.installer.yaml",
-        "https://repo.jellyfin.org/files/server/windows/stable/v12.4/amd64/jellyfin_12.4_windows-x64.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:jely2002.youtube-dl-gui|3.2.1",
-      "winget_id": "jely2002.youtube-dl-gui",
-      "slug": "jely2002-youtube-dl-gui",
-      "version": "3.2.1",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/jely2002/youtube-dl-gui/3.2.1/jely2002.youtube-dl-gui.installer.yaml",
-        "https://github.com/jely2002/youtube-dl-gui/releases/download/app-v3.2.1/Open.Video.Downloader_3.2.1_x64-setup.exe",
-        "https://github.com/jely2002/youtube-dl-gui/releases/download/app-v3.2.1/Open.Video.Downloader_3.2.1_arm64-setup.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:jesseduffield.lazygit|0.67.0",
-      "winget_id": "JesseDuffield.lazygit",
-      "slug": "jesseduffield-lazygit",
-      "version": "0.67.0",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JesseDuffield/lazygit/0.67.0/JesseDuffield.lazygit.installer.yaml",
-        "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_Windows_32-bit.zip",
-        "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_Windows_x86_64.zip",
-        "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_Windows_arm64.zip"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:jetbrains.clion|2026.2.4",
-      "winget_id": "JetBrains.CLion",
-      "slug": "jetbrains-clion",
-      "version": "2026.2.4",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/CLion/2026.2.4/JetBrains.CLion.installer.yaml",
-        "https://download.jetbrains.com/cpp/CLion-2026.2.4.exe",
-        "https://download.jetbrains.com/cpp/CLion-2026.2.4-aarch64.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:jetbrains.datagrip|2026.3.0.1",
-      "winget_id": "JetBrains.DataGrip",
-      "slug": "jetbrains-datagrip",
+      "key": "w:jetbrains.resharper|2026.3.0.1",
+      "winget_id": "JetBrains.ReSharper",
+      "slug": "jetbrains-resharper",
       "version": "2026.3.0.1",
       "arch": "neutral",
       "kind": "healthy",
@@ -1770,9 +1193,8 @@
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/DataGrip/2026.3.0.1/JetBrains.DataGrip.installer.yaml",
-        "https://download.jetbrains.com/datagrip/datagrip-2026.3.0.1.exe",
-        "https://download.jetbrains.com/datagrip/datagrip-2026.3.0.1-aarch64.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/ReSharper/2026.3.0.1/JetBrains.ReSharper.installer.yaml",
+        "https://download.jetbrains.com/resharper/dotUltimate.2026.3.0.1/JetBrains.ReSharper.2026.3.0.1.web.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1780,19 +1202,19 @@
       "evidence": ""
     },
     {
-      "key": "w:jetbrains.dataspell|2026.1.3.2",
-      "winget_id": "JetBrains.DataSpell",
-      "slug": "jetbrains-dataspell",
-      "version": "2026.1.3.2",
+      "key": "w:jetbrains.rider|2026.2.4.1",
+      "winget_id": "JetBrains.Rider",
+      "slug": "jetbrains-rider",
+      "version": "2026.2.4.1",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/DataSpell/2026.1.3.2/JetBrains.DataSpell.installer.yaml",
-        "https://download.jetbrains.com/python/dataspell-2026.1.3.2.exe",
-        "https://download.jetbrains.com/python/dataspell-2026.1.3.2-aarch64.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/Rider/2026.2.4.1/JetBrains.Rider.installer.yaml",
+        "https://download.jetbrains.com/rider/JetBrains.Rider-2026.2.4.1.exe",
+        "https://download.jetbrains.com/rider/JetBrains.Rider-2026.2.4.1-aarch64.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1800,28 +1222,9 @@
       "evidence": ""
     },
     {
-      "key": "w:jetbrains.dotpeek|2026.3.0.2",
-      "winget_id": "JetBrains.dotPeek",
-      "slug": "jetbrains-dotpeek",
-      "version": "2026.3.0.2",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/dotPeek/2026.3.0.2/JetBrains.dotPeek.installer.yaml",
-        "https://download.jetbrains.com/resharper/dotUltimate.2026.3.0.2/JetBrains.dotPeek.2026.3.0.2.web.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:jetbrains.gateway|2026.3.0.1",
-      "winget_id": "JetBrains.Gateway",
-      "slug": "jetbrains-gateway",
+      "key": "w:jetbrains.rubymine|2026.3.0.1",
+      "winget_id": "JetBrains.RubyMine",
+      "slug": "jetbrains-rubymine",
       "version": "2026.3.0.1",
       "arch": "neutral",
       "kind": "healthy",
@@ -1829,9 +1232,9 @@
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/Gateway/2026.3.0.1/JetBrains.Gateway.installer.yaml",
-        "https://download.jetbrains.com/idea/gateway/JetBrainsGateway-2026.3.0.1.exe",
-        "https://download.jetbrains.com/idea/gateway/JetBrainsGateway-2026.3.0.1-aarch64.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/RubyMine/2026.3.0.1/JetBrains.RubyMine.installer.yaml",
+        "https://download.jetbrains.com/ruby/RubyMine-2026.3.0.1.exe",
+        "https://download.jetbrains.com/ruby/RubyMine-2026.3.0.1-aarch64.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1839,9 +1242,29 @@
       "evidence": ""
     },
     {
-      "key": "w:jetbrains.goland|2026.3.0.1",
-      "winget_id": "JetBrains.GoLand",
-      "slug": "jetbrains-goland",
+      "key": "w:jetbrains.toolbox|3.10.0.0",
+      "winget_id": "JetBrains.Toolbox",
+      "slug": "jetbrains-toolbox",
+      "version": "3.10.0.0",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/Toolbox/3.10.0.0/JetBrains.Toolbox.installer.yaml",
+        "https://download.jetbrains.com/toolbox/jetbrains-toolbox-3.10.0.90010.exe",
+        "https://download.jetbrains.com/toolbox/jetbrains-toolbox-3.10.0.90010-arm64.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:jetbrains.webstorm|2026.3.0.1",
+      "winget_id": "JetBrains.WebStorm",
+      "slug": "jetbrains-webstorm",
       "version": "2026.3.0.1",
       "arch": "neutral",
       "kind": "healthy",
@@ -1849,9 +1272,9 @@
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/GoLand/2026.3.0.1/JetBrains.GoLand.installer.yaml",
-        "https://download.jetbrains.com/go/goland-2026.3.0.1.exe",
-        "https://download.jetbrains.com/go/goland-2026.3.0.1-aarch64.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/WebStorm/2026.3.0.1/JetBrains.WebStorm.installer.yaml",
+        "https://download.jetbrains.com/webstorm/WebStorm-2026.3.0.1.exe",
+        "https://download.jetbrains.com/webstorm/WebStorm-2026.3.0.1-aarch64.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1859,19 +1282,611 @@
       "evidence": ""
     },
     {
-      "key": "w:jetbrains.intellijidea.community|2025.3",
-      "winget_id": "JetBrains.IntelliJIDEA.Community",
-      "slug": "jetbrains-intellijidea-community",
-      "version": "2025.3",
+      "key": "w:jgraph.draw|32.7.4",
+      "winget_id": "JGraph.Draw",
+      "slug": "jgraph-draw",
+      "version": "32.7.4",
       "arch": "neutral,x64",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/IntelliJIDEA/Community/2025.3/JetBrains.IntelliJIDEA.Community.installer.yaml",
-        "https://download.jetbrains.com/idea/idea-2025.3.exe",
-        "https://download.jetbrains.com/idea/idea-2025.3-aarch64.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JGraph/Draw/32.7.4/JGraph.Draw.installer.yaml",
+        "https://github.com/jgraph/drawio-desktop/releases/download/v32.7.4/draw.io-32.7.4-windows-installer.exe",
+        "https://github.com/jgraph/drawio-desktop/releases/download/v32.7.4/draw.io-32.7.4.msi",
+        "https://github.com/jgraph/drawio-desktop/releases/download/v32.7.4/draw.io-arm64-32.7.4-windows-arm64-installer.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:jitsi.meet|2026.10.0",
+      "winget_id": "Jitsi.Meet",
+      "slug": "jitsi-meet",
+      "version": "2026.10.0",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/Jitsi/Meet/2026.10.0/Jitsi.Meet.installer.yaml",
+        "https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.10.0/jitsi-meet.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:johnmacfarlane.pandoc|3.14",
+      "winget_id": "JohnMacFarlane.Pandoc",
+      "slug": "johnmacfarlane-pandoc",
+      "version": "3.14",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JohnMacFarlane/Pandoc/3.14/JohnMacFarlane.Pandoc.installer.yaml",
+        "https://github.com/jgm/pandoc/releases/download/3.14/pandoc-3.14-windows-x86_64.msi",
+        "https://github.com/jgm/pandoc/releases/download/3.14/pandoc-3.14-windows-x86_64.zip"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:joplin.joplin|3.7.24",
+      "winget_id": "Joplin.Joplin",
+      "slug": "joplin-joplin",
+      "version": "3.7.24",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/Joplin/Joplin/3.7.24/Joplin.Joplin.installer.yaml",
+        "https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-Setup-3.7.24.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:jqlang.jq|1.8.2",
+      "winget_id": "jqlang.jq",
+      "slug": "jqlang-jq",
+      "version": "1.8.2",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/jqlang/jq/1.8.2/jqlang.jq.installer.yaml",
+        "https://github.com/jqlang/jq/releases/download/jq-1.8.2/jq-windows-i386.exe",
+        "https://github.com/jqlang/jq/releases/download/jq-1.8.2/jq-windows-amd64.exe",
+        "https://github.com/jqlang/jq/releases/download/jq-1.8.2/jq-windows-arm64.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:jrsoftware.innosetup|6.7.3",
+      "winget_id": "JRSoftware.InnoSetup",
+      "slug": "jrsoftware-innosetup",
+      "version": "6.7.3",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JRSoftware/InnoSetup/6.7.3/JRSoftware.InnoSetup.installer.yaml",
+        "https://github.com/jrsoftware/issrc/releases/download/is-6_7_3/innosetup-6.7.3.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:julialang.julia|1.13.4",
+      "winget_id": "Julialang.Julia",
+      "slug": "julialang-julia",
+      "version": "1.13.4",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/Julialang/Julia/1.13.4/Julialang.Julia.installer.yaml",
+        "https://julialang-s3.julialang.org/bin/winnt/x86/1.13/julia-1.13.4-win32.exe",
+        "https://julialang-s3.julialang.org/bin/winnt/x64/1.13/julia-1.13.4-win64.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:junegunn.fzf|0.75.0",
+      "winget_id": "junegunn.fzf",
+      "slug": "junegunn-fzf",
+      "version": "0.75.0",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/junegunn/fzf/0.75.0/junegunn.fzf.installer.yaml",
+        "https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-windows_amd64.zip",
+        "https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-windows_arm64.zip",
+        "https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-windows_amd64.msi",
+        "https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-windows_arm64.msi"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:jurplel.qview|7.1",
+      "winget_id": "jurplel.qView",
+      "slug": "jurplel-qview",
+      "version": "7.1",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/jurplel/qView/7.1/jurplel.qView.installer.yaml",
+        "https://github.com/jurplel/qView/releases/download/7.1/qView-7.1-win64.exe",
+        "https://github.com/jurplel/qView/releases/download/7.1/qView-7.1-win32.exe",
+        "https://github.com/jurplel/qView/releases/download/7.1/qView-7.1-winarm64.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:k3d.k3d|5.9.0",
+      "winget_id": "k3d.k3d",
+      "slug": "k3d-k3d",
+      "version": "5.9.0",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/k/k3d/k3d/5.9.0/k3d.k3d.installer.yaml",
+        "https://github.com/k3d-io/k3d/releases/download/v5.9.0/k3d-windows-amd64.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:kangfenmao.cherrystudio|2.2.2",
+      "winget_id": "kangfenmao.CherryStudio",
+      "slug": "kangfenmao-cherrystudio",
+      "version": "2.2.2",
+      "arch": "x64,arm64",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.2/Cherry-Studio-2.2.2-win-x64-setup.exe",
+        "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.2/Cherry-Studio-2.2.2-win-arm64-setup.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:kangfenmao.cherrystudio|2.2.6",
+      "winget_id": "kangfenmao.CherryStudio",
+      "slug": "kangfenmao-cherrystudio",
+      "version": "2.2.6",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/k/kangfenmao/CherryStudio/2.2.6/kangfenmao.CherryStudio.installer.yaml",
+        "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.6/Cherry-Studio-2.2.6-win-x64-setup.exe",
+        "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.6/Cherry-Studio-2.2.6-win-arm64-setup.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:kde.digikam|9.2.0",
+      "winget_id": "KDE.digiKam",
+      "slug": "kde-digikam",
+      "version": "9.2.0",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/k/KDE/digiKam/9.2.0/KDE.digiKam.installer.yaml",
+        "https://download.kde.org/stable/digikam/9.2.0/digiKam-9.2.0-Qt6-Win64.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:kde.falkon|3.1.0",
+      "winget_id": "KDE.Falkon",
+      "slug": "kde-falkon",
+      "version": "3.1.0",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/k/KDE/Falkon/3.1.0/KDE.Falkon.installer.yaml",
+        "https://download.kde.org/Attic/falkon/3.1/Falkon.Installer.3.1.0.exe",
+        "https://download.kde.org/stable/falkon/3.1/Falkon.Installer.3.1.0.x64.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:kde.kdeconnect|26.08.1",
+      "winget_id": "KDE.KDEConnect",
+      "slug": "kde-kdeconnect",
+      "version": "26.08.1",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/k/KDE/KDEConnect/26.08.1/KDE.KDEConnect.installer.yaml",
+        "https://download.kde.org/stable/release-service/26.08.2/windows/kdeconnect-kde-windows-cl-msvc2022-x86_64.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:kde.kdenlive|26.08.3",
+      "winget_id": "KDE.Kdenlive",
+      "slug": "kde-kdenlive",
+      "version": "26.08.3",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/k/KDE/Kdenlive/26.08.3/KDE.Kdenlive.installer.yaml",
+        "https://download.kde.org/stable/kdenlive/26.08/windows/kdenlive-26.08.3.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:kde.kdiff3|1.12.6",
+      "winget_id": "KDE.KDiff3",
+      "slug": "kde-kdiff3",
+      "version": "1.12.6",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/k/KDE/KDiff3/1.12.6/KDE.KDiff3.installer.yaml",
+        "https://download.kde.org/stable/kdiff3/kdiff3-1.12.6-windows-x86_64.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:kde.krita|5.3.5.0",
+      "winget_id": "KDE.Krita",
+      "slug": "krita",
+      "version": "5.3.5.0",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/k/KDE/Krita/5.3.5.0/KDE.Krita.installer.yaml",
+        "https://download.kde.org/stable/krita/5.3.5/krita-x64-5.3.5-setup.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:kde.okular|26.08.3",
+      "winget_id": "KDE.Okular",
+      "slug": "kde-okular",
+      "version": "26.08.3",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/k/KDE/Okular/26.08.3/KDE.Okular.installer.yaml",
+        "https://cdn.kde.org/ci-builds/graphics/okular/release-26.08/windows/okular-release_26.08-8219-windows-cl-msvc2022-x86_64.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:keepassxcteam.keepassxc|2.8.0",
+      "winget_id": "KeePassXCTeam.KeePassXC",
+      "slug": "keepassxcteam-keepassxc",
+      "version": "2.8.0",
+      "arch": "neutral,x64",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/k/KeePassXCTeam/KeePassXC/2.8.0/KeePassXCTeam.KeePassXC.installer.yaml",
+        "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x64.msi",
+        "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-ARM64.msi"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:khronosgroup.vulkanrt|1.4.363.0",
+      "winget_id": "KhronosGroup.VulkanRT",
+      "slug": "khronosgroup-vulkanrt",
+      "version": "1.4.363.0",
+      "arch": "x64,arm64,neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://sdk.lunarg.com/sdk/download/1.4.363.0/windows/VulkanRT-X64-1.4.363.0-Installer.exe",
+        "https://sdk.lunarg.com/sdk/download/1.4.363.0/warm/VulkanRT-ARM64-1.4.363.0-Installer.exe",
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/k/KhronosGroup/VulkanRT/1.4.363.0/KhronosGroup.VulkanRT.installer.yaml"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:kicad.kicad|10.0.8",
+      "winget_id": "KiCad.KiCad",
+      "slug": "kicad-kicad",
+      "version": "10.0.8",
+      "arch": "neutral,x64",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/k/KiCad/KiCad/10.0.8/KiCad.KiCad.installer.yaml",
+        "https://github.com/KiCad/kicad-source-mirror/releases/download/10.0.8/kicad-10.0.8-x86_64.exe",
+        "https://github.com/KiCad/kicad-source-mirror/releases/download/10.0.8/kicad-10.0.8-arm64.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:kingsoft.wpsoffice|12.2.0.23196",
+      "winget_id": "Kingsoft.WPSOffice",
+      "slug": "kingsoft-wpsoffice",
+      "version": "12.2.0.23196",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/k/Kingsoft/WPSOffice/12.2.0.23196/Kingsoft.WPSOffice.installer.yaml",
+        "https://wdl1.pcfg.cache.wpscdn.com/wpsdl/wpsoffice/download/12.2.0.23196/500.1001/WPSOffice_23196.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:kingston.ssdmanager|1.5.6.5",
+      "winget_id": "Kingston.SSDManager",
+      "slug": "kingston-ssdmanager",
+      "version": "1.5.6.5",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/k/Kingston/SSDManager/1.5.6.5/Kingston.SSDManager.installer.yaml",
+        "https://media.kingston.com/support/downloads/KSM_setup_1.5.6.5.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:kitware.cmake|4.4.4",
+      "winget_id": "Kitware.CMake",
+      "slug": "kitware-cmake",
+      "version": "4.4.4",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/k/Kitware/CMake/4.4.4/Kitware.CMake.installer.yaml",
+        "https://github.com/Kitware/CMake/releases/download/v4.4.4/cmake-4.4.4-windows-i386.zip",
+        "https://github.com/Kitware/CMake/releases/download/v4.4.4/cmake-4.4.4-windows-x86_64.zip",
+        "https://github.com/Kitware/CMake/releases/download/v4.4.4/cmake-4.4.4-windows-arm64.zip",
+        "https://github.com/Kitware/CMake/releases/download/v4.4.4/cmake-4.4.4-windows-i386.msi",
+        "https://github.com/Kitware/CMake/releases/download/v4.4.4/cmake-4.4.4-windows-x86_64.msi",
+        "https://github.com/Kitware/CMake/releases/download/v4.4.4/cmake-4.4.4-windows-arm64.msi"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:klocman.bulkcrapuninstaller|6.3.0.0",
+      "winget_id": "Klocman.BulkCrapUninstaller",
+      "slug": "klocman-bulkcrapuninstaller",
+      "version": "6.3.0.0",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/k/Klocman/BulkCrapUninstaller/6.3.0.0/Klocman.BulkCrapUninstaller.installer.yaml",
+        "https://github.com/BCUninstaller/Bulk-Crap-Uninstaller/releases/download/v6.3/BCUninstaller_6.3.0_setup.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:kopia.kopiaui|0.23.1",
+      "winget_id": "Kopia.KopiaUI",
+      "slug": "kopia-kopiaui",
+      "version": "0.23.1",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/k/Kopia/KopiaUI/0.23.1/Kopia.KopiaUI.installer.yaml",
+        "https://github.com/kopia/kopia/releases/download/v0.23.1/KopiaUI-Setup-0.23.1.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:kubernetes.kubectl|1.37.3",
+      "winget_id": "Kubernetes.kubectl",
+      "slug": "kubernetes-kubectl",
+      "version": "1.37.3",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/k/Kubernetes/kubectl/1.37.3/Kubernetes.kubectl.installer.yaml",
+        "https://dl.k8s.io/release/v1.37.3/bin/windows/386/kubectl.exe",
+        "https://dl.k8s.io/release/v1.37.3/bin/windows/amd64/kubectl.exe",
+        "https://dl.k8s.io/release/v1.37.3/bin/windows/arm64/kubectl.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:kubernetes.minikube|1.39.0",
+      "winget_id": "Kubernetes.minikube",
+      "slug": "kubernetes-minikube",
+      "version": "1.39.0",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/k/Kubernetes/minikube/1.39.0/Kubernetes.minikube.installer.yaml",
+        "https://github.com/kubernetes/minikube/releases/download/v1.39.0/minikube-installer.exe"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:lapce.lapce|0.4.6",
+      "winget_id": "Lapce.Lapce",
+      "slug": "lapce-lapce",
+      "version": "0.4.6",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/l/Lapce/Lapce/0.4.6/Lapce.Lapce.installer.yaml",
+        "https://github.com/lapce/lapce/releases/download/v0.4.6/Lapce-windows.msi"
+      ],
+      "candidate_version": "",
+      "candidate_url": "",
+      "candidate_sha256": "",
+      "evidence": ""
+    },
+    {
+      "key": "w:lengockhoa.laragon|8.9.0",
+      "winget_id": "LeNgocKhoa.Laragon",
+      "slug": "lengockhoa-laragon",
+      "version": "8.9.0",
+      "arch": "neutral",
+      "kind": "healthy",
+      "outcome": "Ok",
+      "reason": "",
+      "note": "",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/l/LeNgocKhoa/Laragon/8.9.0/LeNgocKhoa.Laragon.installer.yaml",
+        "https://github.com/leokhoa/laragon/releases/download/8.9.0/laragon-wamp.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
