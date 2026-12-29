@@ -2,7 +2,7 @@
   "schema": 1,
   "untrusted": true,
   "baseRevision": 414,
-  "generated_at": "2026-12-29T03:58:41.7624537Z",
+  "generated_at": "2026-12-29T12:20:00.3184333Z",
   "items": [
     {
       "key": "w:adobe.creativecloud|6.11.0.478.6",
@@ -782,10 +782,10 @@
       "tried": [
         "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/o/Ocenaudio/Ocenaudio/3.22.3/Ocenaudio.Ocenaudio.installer.yaml"
       ],
-      "candidate_version": "3.22.5",
+      "candidate_version": "3.22.6",
       "candidate_url": "https://www.ocenaudio.com/downloads/index.php/ocenaudio_windows64.exe",
-      "candidate_sha256": "4e3c3b34259928cf9aaba472218ca52729291cdb934be9796d591cf449494f5f",
-      "evidence": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/o/Ocenaudio/Ocenaudio/3.22.5/Ocenaudio.Ocenaudio.installer.yaml manifests/o/Ocenaudio/Ocenaudio/3.22.5@0970d6b077ed7fbb6e4c9e2174ed343b54610be2 approved version missing from winget-pkgs; newer manifest found (needs review, not downloaded)"
+      "candidate_sha256": "1deca054bb145b095359c4e1ea8863acc863041abf55ee247f4783f92cb9c943",
+      "evidence": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/o/Ocenaudio/Ocenaudio/3.22.6/Ocenaudio.Ocenaudio.installer.yaml manifests/o/Ocenaudio/Ocenaudio/3.22.6@0371efa6413011f988d8942722c34b9607a891e9 approved version missing from winget-pkgs; newer manifest found (needs review, not downloaded)"
     },
     {
       "key": "w:passmark.performancetest|11.1.1014.0",
@@ -1103,18 +1103,18 @@
       "evidence": "https://api.github.com/repos/microsoft/winget-pkgs/contents/manifests/t/Tonec/InternetDownloadManager package folder missing from winget-pkgs"
     },
     {
-      "key": "w:gog.galaxy|2.1.10.56",
-      "winget_id": "GOG.Galaxy",
-      "slug": "gog-galaxy",
-      "version": "2.1.10.56",
+      "key": "w:hibbiki.chromium|158.0.8127.37",
+      "winget_id": "Hibbiki.Chromium",
+      "slug": "hibbiki-chromium",
+      "version": "158.0.8127.37",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/GOG/Galaxy/2.1.10.56/GOG.Galaxy.installer.yaml",
-        "https://content-system.gog.com/open_link/download"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/Hibbiki/Chromium/158.0.8127.37/Hibbiki.Chromium.installer.yaml",
+        "https://github.com/Hibbiki/chromium-win64/releases/download/v158.0.8127.37-r1727472/mini_installer.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1122,20 +1122,18 @@
       "evidence": ""
     },
     {
-      "key": "w:golang.go|1.27.4",
-      "winget_id": "GoLang.Go",
-      "slug": "golang-go",
-      "version": "1.27.4",
+      "key": "w:hluk.copyq|17.0.0",
+      "winget_id": "hluk.CopyQ",
+      "slug": "hluk-copyq",
+      "version": "17.0.0",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/GoLang/Go/1.27.4/GoLang.Go.installer.yaml",
-        "https://go.dev/dl/go1.27.4.windows-386.msi",
-        "https://go.dev/dl/go1.27.4.windows-amd64.msi",
-        "https://go.dev/dl/go1.27.4.windows-arm64.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/hluk/CopyQ/17.0.0/hluk.CopyQ.installer.yaml",
+        "https://github.com/hluk/CopyQ/releases/download/v17.0.0/copyq-17.0.0-setup.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1143,18 +1141,18 @@
       "evidence": ""
     },
     {
-      "key": "w:google.androidstudio|2026.2.2.11",
-      "winget_id": "Google.AndroidStudio",
-      "slug": "google-androidstudio",
-      "version": "2026.2.2.11",
+      "key": "w:homebank.homebank|5.10.4",
+      "winget_id": "HomeBank.HomeBank",
+      "slug": "homebank-homebank",
+      "version": "5.10.4",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Google/AndroidStudio/2026.2.2.11/Google.AndroidStudio.installer.yaml",
-        "https://edgedl.me.gvt1.com/android/studio/install/2026.2.2.11/android-studio-rabbit2-patch3-windows.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/HomeBank/HomeBank/5.10.4/HomeBank.HomeBank.installer.yaml",
+        "https://www.gethomebank.org/public/binaries/HomeBank-5.10.4-setup.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1162,19 +1160,18 @@
       "evidence": ""
     },
     {
-      "key": "w:google.antigravity|2.37.0",
-      "winget_id": "Google.Antigravity",
-      "slug": "google-antigravity",
-      "version": "2.37.0",
+      "key": "w:hoppscotch.hoppscotch|26.11.1-0",
+      "winget_id": "hoppscotch.Hoppscotch",
+      "slug": "hoppscotch-hoppscotch",
+      "version": "26.11.1-0",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Google/Antigravity/2.37.0/Google.Antigravity.installer.yaml",
-        "https://storage.googleapis.com/antigravity-public/antigravity-hub/2.37.0-6712985268387840/windows-x64/Antigravity-x64.exe",
-        "https://storage.googleapis.com/antigravity-public/antigravity-hub/2.37.0-6712985268387840/windows-arm/Antigravity-arm64.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/hoppscotch/Hoppscotch/26.11.1-0/hoppscotch.Hoppscotch.installer.yaml",
+        "https://github.com/hoppscotch/releases/releases/download/v26.11.1-0/Hoppscotch_win_x64.msi"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1182,18 +1179,18 @@
       "evidence": ""
     },
     {
-      "key": "w:google.chromeremotedesktophost|157.0.8103.41",
-      "winget_id": "Google.ChromeRemoteDesktopHost",
-      "slug": "google-chromeremotedesktophost",
-      "version": "157.0.8103.41",
+      "key": "w:hp.imageassistant|5.3.7",
+      "winget_id": "HP.ImageAssistant",
+      "slug": "hp-imageassistant",
+      "version": "5.3.7",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Google/ChromeRemoteDesktopHost/157.0.8103.41/Google.ChromeRemoteDesktopHost.installer.yaml",
-        "https://dl.google.com/release2/misc/jtw2mng3gvenx4l4ndermupk7m_157.0.8103.41/remoting-host.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/HP/ImageAssistant/5.3.7/HP.ImageAssistant.installer.yaml",
+        "https://hpia.hpcloud.hp.com/downloads/hpia/hp-hpia-5.3.7.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1201,19 +1198,18 @@
       "evidence": ""
     },
     {
-      "key": "w:google.earthpro|7.3.7.1327",
-      "winget_id": "Google.EarthPro",
-      "slug": "google-earthpro",
-      "version": "7.3.7.1327",
+      "key": "w:hp.pchardwarediagnostics.windows|3.2",
+      "winget_id": "HP.PCHardwareDiagnostics.Windows",
+      "slug": "hp-pchardwarediagnostics-windows",
+      "version": "3.2",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Google/EarthPro/7.3.7.1327/Google.EarthPro.installer.yaml",
-        "https://dl.google.com/release2/Earth/adntfh2xuk7hzghqbu2wlhqheenq_7.3.7.1327/googleearth-win-pro-7.3.7.1327-x86.exe",
-        "https://dl.google.com/release2/Earth/fnndz6bt2usy3ez2s7f3i6aq6i_7.3.7.1327/googleearth-win-pro-7.3.7.1327-x64.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/HP/PCHardwareDiagnostics/Windows/3.2/HP.PCHardwareDiagnostics.Windows.installer.yaml",
+        "https://ftp.hp.com/pub/softpaq/sp174001-174500/sp174215.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1221,19 +1217,18 @@
       "evidence": ""
     },
     {
-      "key": "w:google.geminidesktop|1.21.1",
-      "winget_id": "Google.GeminiDesktop",
-      "slug": "google-geminidesktop",
-      "version": "1.21.1",
+      "key": "w:hp.supportassistant|9.55.10.0",
+      "winget_id": "HP.SupportAssistant",
+      "slug": "hp-supportassistant",
+      "version": "9.55.10.0",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Google/GeminiDesktop/1.21.1/Google.GeminiDesktop.installer.yaml",
-        "https://dl.google.com/release2/Google%20DeepMind/jrago3sbw7xgrkpxfotop5dwxu_1.21.1/GeminiSetup-1.21.1_uncompressed.exe",
-        "https://dl.google.com/release2/Google%20DeepMind/lxaxqpoccn3m4sv45wrfbql37q_1.21.1/GeminiSetup-1.21.1_uncompressed.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/HP/SupportAssistant/9.55.10.0/HP.SupportAssistant.installer.yaml",
+        "https://ftp.hp.com/pub/softpaq/sp174001-174500/sp174448.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1241,18 +1236,18 @@
       "evidence": ""
     },
     {
-      "key": "w:google.googledrive|134.0.1.0",
-      "winget_id": "Google.GoogleDrive",
-      "slug": "google-googledrive",
-      "version": "134.0.1.0",
+      "key": "w:hulubulusoftware.advancedrenamer|4.29.1",
+      "winget_id": "HulubuluSoftware.AdvancedRenamer",
+      "slug": "hulubulusoftware-advancedrenamer",
+      "version": "4.29.1",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Google/GoogleDrive/134.0.1.0/Google.GoogleDrive.installer.yaml",
-        "https://dl.google.com/release2/drive-file-stream/acntgjfhxz7igs6ef3bcjc565iua_134.0.1.0/setup.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/HulubuluSoftware/AdvancedRenamer/4.29.1/HulubuluSoftware.AdvancedRenamer.installer.yaml",
+        "https://www.advancedrenamer.com/down/win/advanced_renamer_setup_4_29_1.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1260,18 +1255,18 @@
       "evidence": ""
     },
     {
-      "key": "w:google.japaneseime|3.35.6350.0",
-      "winget_id": "Google.JapaneseIME",
-      "slug": "google-japaneseime",
-      "version": "3.35.6350.0",
+      "key": "w:idrix.veracrypt|1.26.31",
+      "winget_id": "IDRIX.VeraCrypt",
+      "slug": "veracrypt",
+      "version": "1.26.31",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Google/JapaneseIME/3.35.6350.0/Google.JapaneseIME.installer.yaml",
-        "https://dl.google.com/release2/misc/njkgqollpaugzbfmdwdhbz7vqu_3.35.6350.0/GoogleJapaneseInput64-3.35.6350.0.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/IDRIX/VeraCrypt/1.26.31/IDRIX.VeraCrypt.installer.yaml",
+        "https://github.com/veracrypt/VeraCrypt/releases/download/VeraCrypt_1.26.31/VeraCrypt_Setup_x64_1.26.31.msi"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1279,18 +1274,18 @@
       "evidence": ""
     },
     {
-      "key": "w:google.platformtools|37.0.3",
-      "winget_id": "Google.PlatformTools",
-      "slug": "google-platformtools",
-      "version": "37.0.3",
+      "key": "w:iflytek.iflyime|3.0.1750",
+      "winget_id": "iFlytek.iFlyIME",
+      "slug": "iflytek-iflyime",
+      "version": "3.0.1750",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Google/PlatformTools/37.0.3/Google.PlatformTools.installer.yaml",
-        "https://dl.google.com/android/repository/platform-tools_r37.0.3-win.zip"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/iFlytek/iFlyIME/3.0.1750/iFlytek.iFlyIME.installer.yaml",
+        "https://download.voicecloud.cn/200ime/iFlyIME_Setup_3.0.1750.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1298,18 +1293,20 @@
       "evidence": ""
     },
     {
-      "key": "w:google.quickshare|1.0.2757.0",
-      "winget_id": "Google.QuickShare",
-      "slug": "google-quickshare",
-      "version": "1.0.2757.0",
+      "key": "w:imagemagick.imagemagick|7.1.2.36",
+      "winget_id": "ImageMagick.ImageMagick",
+      "slug": "imagemagick-imagemagick",
+      "version": "7.1.2.36",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Google/QuickShare/1.0.2757.0/Google.QuickShare.installer.yaml",
-        "https://dl.google.com/release2/Nearby/adxmodzecvn47pv26t6p7cldf2ja_1.0.2757.0/better_together.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/ImageMagick/ImageMagick/7.1.2.36/ImageMagick.ImageMagick.installer.yaml",
+        "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-36/ImageMagick-7.1.2-36-Q16-HDRI-x86-dll.exe",
+        "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-36/ImageMagick-7.1.2-36-Q16-HDRI-x64-dll.exe",
+        "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-36/ImageMagick-7.1.2-36-Q16-HDRI-arm64-dll.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1317,18 +1314,20 @@
       "evidence": ""
     },
     {
-      "key": "w:goto.gotomeeting|10.19.0.19950",
-      "winget_id": "GoTo.GoToMeeting",
-      "slug": "goto-gotomeeting",
-      "version": "10.19.0.19950",
-      "arch": "neutral",
+      "key": "w:inkscape.inkscape|1.4.4",
+      "winget_id": "Inkscape.Inkscape",
+      "slug": "inkscape-inkscape",
+      "version": "1.4.4",
+      "arch": "neutral,x64",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/GoTo/GoToMeeting/10.19.0.19950/GoTo.GoToMeeting.installer.yaml",
-        "https://link.gotomeeting.com/latest-msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/Inkscape/Inkscape/1.4.4/Inkscape.Inkscape.installer.yaml",
+        "https://media.inkscape.org/dl/resources/file/inkscape-1.4.4_2026-05-05_dcaf3e7-x64.signed_xMx7DJV.msi",
+        "https://media.inkscape.org/dl/resources/file/inkscape-1.4.4_2026-05-05_dcaf3e7-x64.signed.msi",
+        "https://media.inkscape.org/dl/resources/file/inkscape-1.4.4_2026-05-05_dcaf3e7-x64.signed.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1336,20 +1335,18 @@
       "evidence": ""
     },
     {
-      "key": "w:goto.goto|4.21.0",
-      "winget_id": "GoTo.GoTo",
-      "slug": "goto-goto",
-      "version": "4.21.0",
+      "key": "w:insecure.nmap|7.80",
+      "winget_id": "Insecure.Nmap",
+      "slug": "nmap",
+      "version": "7.80",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/GoTo/GoTo/4.21.0/GoTo.GoTo.installer.yaml",
-        "https://goto-desktop.goto.com/GoToSetup-4.21.0.exe",
-        "https://goto-desktop.goto.com/GoToSetupMachine-4.21.0-ia32.msi",
-        "https://goto-desktop.goto.com/GoToSetupMachine-4.21.0-x64.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/Insecure/Nmap/7.80/Insecure.Nmap.installer.yaml",
+        "https://nmap.org/dist/nmap-7.80-setup.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1357,18 +1354,18 @@
       "evidence": ""
     },
     {
-      "key": "w:grafanalabs.grafana.oss|13.3.2",
-      "winget_id": "GrafanaLabs.Grafana.OSS",
-      "slug": "grafanalabs-grafana-oss",
-      "version": "13.3.2",
+      "key": "w:insomnia.insomnia|13.5.0",
+      "winget_id": "Insomnia.Insomnia",
+      "slug": "insomnia-insomnia",
+      "version": "13.5.0",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/GrafanaLabs/Grafana/OSS/13.3.2/GrafanaLabs.Grafana.OSS.installer.yaml",
-        "https://dl.grafana.com/grafana/release/13.3.2/grafana_13.3.2_44555861735_windows_amd64.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/Insomnia/Insomnia/13.5.0/Insomnia.Insomnia.installer.yaml",
+        "https://github.com/Kong/insomnia/releases/download/core@13.5.0/Insomnia.Core-13.5.0.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1376,18 +1373,18 @@
       "evidence": ""
     },
     {
-      "key": "w:grafanalabs.k6|2.4.0",
-      "winget_id": "GrafanaLabs.k6",
-      "slug": "grafanalabs-k6",
-      "version": "2.4.0",
+      "key": "w:intel.inteldriverandsupportassistant|26.2.0.7",
+      "winget_id": "Intel.IntelDriverAndSupportAssistant",
+      "slug": "intel-inteldriverandsupportassistant",
+      "version": "26.2.0.7",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/GrafanaLabs/k6/2.4.0/GrafanaLabs.k6.installer.yaml",
-        "https://github.com/grafana/k6/releases/download/v2.4.0/k6-v2.4.0-windows-amd64.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/Intel/IntelDriverAndSupportAssistant/26.2.0.7/Intel.IntelDriverAndSupportAssistant.installer.yaml",
+        "https://dsadata.intel.com/installer"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1395,18 +1392,18 @@
       "evidence": ""
     },
     {
-      "key": "w:grammarly.grammarly.office|6.8.263",
-      "winget_id": "Grammarly.Grammarly.Office",
-      "slug": "grammarly-grammarly-office",
-      "version": "6.8.263",
+      "key": "w:intel.presentmon|2.6.0.0",
+      "winget_id": "Intel.PresentMon",
+      "slug": "intel-presentmon",
+      "version": "2.6.0.0",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Grammarly/Grammarly/Office/6.8.263/Grammarly.Grammarly.Office.installer.yaml",
-        "https://download-office.grammarly.com/installer/GrammarlyAddInSetup6.8.263.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/Intel/PresentMon/2.6.0.0/Intel.PresentMon.installer.yaml",
+        "https://github.com/GameTechDev/PresentMon/releases/download/v2.6.0/PresentMon-2.6.0.msi"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1414,18 +1411,18 @@
       "evidence": ""
     },
     {
-      "key": "w:grammarly.grammarly|1.2.320.2019",
-      "winget_id": "Grammarly.Grammarly",
-      "slug": "grammarly-grammarly",
-      "version": "1.2.320.2019",
+      "key": "w:iobit.driverbooster|14.1.0.572",
+      "winget_id": "IObit.DriverBooster",
+      "slug": "iobit-driverbooster",
+      "version": "14.1.0.572",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Grammarly/Grammarly/1.2.320.2019/Grammarly.Grammarly.installer.yaml",
-        "https://download-windows.grammarly.com/versions/1.2.320.2019/net10/x64/GrammarlyInstaller.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/IObit/DriverBooster/14.1.0.572/IObit.DriverBooster.installer.yaml",
+        "https://cdn.iobit.com/dl/driver_booster_setup.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1433,18 +1430,37 @@
       "evidence": ""
     },
     {
-      "key": "w:greenshot.greenshot|1.3.328",
-      "winget_id": "Greenshot.Greenshot",
-      "slug": "greenshot-greenshot",
-      "version": "1.3.328",
+      "key": "w:iobit.malwarefighter|14.0.0.1766",
+      "winget_id": "IObit.MalwareFighter",
+      "slug": "iobit-malwarefighter",
+      "version": "14.0.0.1766",
+      "arch": "neutral",
+      "kind": "new_artifact",
+      "outcome": "Broken",
+      "reason": "winget manifest missing",
+      "note": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/IObit/MalwareFighter/14.0.0.1766/IObit.MalwareFighter.installer.yaml",
+      "tried": [
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/IObit/MalwareFighter/14.0.0.1766/IObit.MalwareFighter.installer.yaml"
+      ],
+      "candidate_version": "14.1.0.1796",
+      "candidate_url": "https://cdn.iobit.com/dl/iobit_malware_fighter_setup.exe",
+      "candidate_sha256": "75d99c19aa32b133c4a2b0131b6c8269bb84bb83b31af5f1dece789b34f5fa7d",
+      "evidence": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/IObit/MalwareFighter/14.1.0.1796/IObit.MalwareFighter.installer.yaml manifests/i/IObit/MalwareFighter/14.1.0.1796@7ca2185626b2e5b5030b037ac0028b53ff549d2c approved version missing from winget-pkgs; newer manifest found (needs review, not downloaded)"
+    },
+    {
+      "key": "w:irfanskiljan.irfanview|4.76",
+      "winget_id": "IrfanSkiljan.IrfanView",
+      "slug": "irfanskiljan-irfanview",
+      "version": "4.76",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Greenshot/Greenshot/1.3.328/Greenshot.Greenshot.installer.yaml",
-        "https://github.com/greenshot/greenshot/releases/download/v1.3.328/Greenshot-INSTALLER-1.3.328-RELEASE.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/IrfanSkiljan/IrfanView/4.76/IrfanSkiljan.IrfanView.installer.yaml",
+        "https://download.fileforum.com/download/967963863-1/iview476_setup.exe",
+        "https://download.fileforum.com/download/967963863-1/iview476_x64_setup.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1452,18 +1468,18 @@
       "evidence": ""
     },
     {
-      "key": "w:guru3d.afterburner|4.6.6",
-      "winget_id": "Guru3D.Afterburner",
-      "slug": "guru3d-afterburner",
-      "version": "4.6.6",
+      "key": "w:iridiumio.compactgui|latest",
+      "winget_id": "IridiumIO.CompactGUI",
+      "slug": "iridiumio-compactgui",
+      "version": "latest",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Guru3D/Afterburner/4.6.6/Guru3D.Afterburner.installer.yaml",
-        "https://ftp.nluug.nl/pub/games/PC/guru3d/afterburner/[Guru3D]-MSIAfterburnerSetup466Build16757.zip"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/IridiumIO/CompactGUI/3.8.0/IridiumIO.CompactGUI.installer.yaml",
+        "https://github.com/IridiumIO/CompactGUI/releases/download/v3.8.0/CompactGUI.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1471,18 +1487,18 @@
       "evidence": ""
     },
     {
-      "key": "w:guru3d.rtss|7.3.7",
-      "winget_id": "Guru3D.RTSS",
-      "slug": "guru3d-rtss",
-      "version": "7.3.7",
+      "key": "w:itchio.itch|26.22.0",
+      "winget_id": "ItchIo.Itch",
+      "slug": "itchio-itch",
+      "version": "26.22.0",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Guru3D/RTSS/7.3.7/Guru3D.RTSS.installer.yaml",
-        "https://ftp.nluug.nl/pub/games/PC/guru3d/afterburner/[Guru3D]-RTSSSetup737Build28314.zip"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/ItchIo/Itch/26.22.0/ItchIo.Itch.installer.yaml",
+        "https://broth.itch.zone/install-itch/windows-amd64/1.31.0+808e1c8/archive/default"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1490,18 +1506,19 @@
       "evidence": ""
     },
     {
-      "key": "w:gyan.ffmpeg.shared|9.1",
-      "winget_id": "Gyan.FFmpeg.Shared",
-      "slug": "gyan-ffmpeg-shared",
-      "version": "9.1",
+      "key": "w:iterate.cyberduck|9.6.0.46406",
+      "winget_id": "Iterate.Cyberduck",
+      "slug": "iterate-cyberduck",
+      "version": "9.6.0.46406",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Gyan/FFmpeg/Shared/9.1/Gyan.FFmpeg.Shared.installer.yaml",
-        "https://github.com/GyanD/codexffmpeg/releases/download/9.1/ffmpeg-9.1-full_build-shared.zip"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/Iterate/Cyberduck/9.6.0.46406/Iterate.Cyberduck.installer.yaml",
+        "https://update.cyberduck.io/release/Cyberduck-Installer-9.6.0.46406.exe",
+        "https://update.cyberduck.io/release/Cyberduck-Installer-9.6.0.46406.msi"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1509,18 +1526,18 @@
       "evidence": ""
     },
     {
-      "key": "w:gyan.ffmpeg|9.1",
-      "winget_id": "Gyan.FFmpeg",
-      "slug": "gyan-ffmpeg",
-      "version": "9.1",
+      "key": "w:izarc.izarc|4.6",
+      "winget_id": "IZArc.IZArc",
+      "slug": "izarc-izarc",
+      "version": "4.6",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Gyan/FFmpeg/9.1/Gyan.FFmpeg.installer.yaml",
-        "https://github.com/GyanD/codexffmpeg/releases/download/9.1/ffmpeg-9.1-full_build.zip"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/IZArc/IZArc/4.6/IZArc.IZArc.installer.yaml",
+        "https://www.izarc.org/downloads/IZArc_4.6.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1528,18 +1545,18 @@
       "evidence": ""
     },
     {
-      "key": "w:gyroflow.gyroflow|1.7.1",
-      "winget_id": "Gyroflow.Gyroflow",
-      "slug": "gyroflow-gyroflow",
-      "version": "1.7.1",
+      "key": "w:jackieliu.notepadsapp|1.5.6.0",
+      "winget_id": "JackieLiu.NotepadsApp",
+      "slug": "jackieliu-notepadsapp",
+      "version": "1.5.6.0",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Gyroflow/Gyroflow/1.7.1/Gyroflow.Gyroflow.installer.yaml",
-        "https://github.com/gyroflow/gyroflow/releases/download/v1.7.1/Gyroflow-windows64.zip"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JackieLiu/NotepadsApp/1.5.6.0/JackieLiu.NotepadsApp.installer.yaml",
+        "https://github.com/0x7c13/Notepads/releases/download/v1.5.6.0/Notepads_1.5.6.0_x86_x64_arm64.msixbundle"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1547,19 +1564,18 @@
       "evidence": ""
     },
     {
-      "key": "w:handbrake.handbrake|1.11.2",
-      "winget_id": "HandBrake.HandBrake",
-      "slug": "handbrake",
-      "version": "1.11.2",
-      "arch": "x64,arm64,neutral",
+      "key": "w:jamsoftware.treesize.free|4.8.1.610",
+      "winget_id": "JAMSoftware.TreeSize.Free",
+      "slug": "jamsoftware-treesize-free",
+      "version": "4.8.1.610",
+      "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-x86_64-Win_GUI.exe",
-        "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-arm64-Win_GUI.exe",
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/HandBrake/HandBrake/1.11.2/HandBrake.HandBrake.installer.yaml"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JAMSoftware/TreeSize/Free/4.8.1.610/JAMSoftware.TreeSize.Free.installer.yaml",
+        "https://downloads.jam-software.de/treesize_free/archive/v4.8.1.610/TreeSizeFreeSetup.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1567,18 +1583,18 @@
       "evidence": ""
     },
     {
-      "key": "w:harman.adobeair|51.4.1.2",
-      "winget_id": "HARMAN.AdobeAIR",
-      "slug": "harman-adobeair",
-      "version": "51.4.1.2",
-      "arch": "neutral",
+      "key": "w:jan.jan|0.8.8",
+      "winget_id": "Jan.Jan",
+      "slug": "jan-jan",
+      "version": "0.8.8",
+      "arch": "x64,neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/HARMAN/AdobeAIR/51.4.1.2/HARMAN.AdobeAIR.installer.yaml",
-        "https://airsdk.wxlift.com/assets/downloads/51.4.1.2/AdobeAIR.exe"
+        "https://github.com/janhq/jan/releases/download/v0.8.8/Jan_0.8.8_x64-setup.exe",
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/Jan/Jan/0.8.8/Jan.Jan.installer.yaml"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1586,19 +1602,19 @@
       "evidence": ""
     },
     {
-      "key": "w:hashicorp.consul|2.1.1",
-      "winget_id": "Hashicorp.Consul",
-      "slug": "hashicorp-consul",
-      "version": "2.1.1",
+      "key": "w:jandedobbeleer.ohmyposh|33.4.2",
+      "winget_id": "JanDeDobbeleer.OhMyPosh",
+      "slug": "jandedobbeleer-ohmyposh",
+      "version": "33.4.2",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/Hashicorp/Consul/2.1.1/Hashicorp.Consul.installer.yaml",
-        "https://releases.hashicorp.com/consul/2.1.1/consul_2.1.1_windows_386.zip",
-        "https://releases.hashicorp.com/consul/2.1.1/consul_2.1.1_windows_amd64.zip"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JanDeDobbeleer/OhMyPosh/33.4.2/JanDeDobbeleer.OhMyPosh.installer.yaml",
+        "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.4.2/install-x64.msix",
+        "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.4.2/install-arm64.msix"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1606,19 +1622,18 @@
       "evidence": ""
     },
     {
-      "key": "w:hashicorp.packer|1.16.3",
-      "winget_id": "Hashicorp.Packer",
-      "slug": "hashicorp-packer",
-      "version": "1.16.3",
+      "key": "w:jannisx11.blockbench|5.2.4",
+      "winget_id": "JannisX11.Blockbench",
+      "slug": "jannisx11-blockbench",
+      "version": "5.2.4",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/Hashicorp/Packer/1.16.3/Hashicorp.Packer.installer.yaml",
-        "https://releases.hashicorp.com/packer/1.16.3/packer_1.16.3_windows_386.zip",
-        "https://releases.hashicorp.com/packer/1.16.3/packer_1.16.3_windows_amd64.zip"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JannisX11/Blockbench/5.2.4/JannisX11.Blockbench.installer.yaml",
+        "https://github.com/JannisX11/blockbench/releases/download/v5.2.4/Blockbench_5.2.4.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1626,19 +1641,19 @@
       "evidence": ""
     },
     {
-      "key": "w:hashicorp.terraform|1.17.2",
-      "winget_id": "Hashicorp.Terraform",
-      "slug": "hashicorp-terraform",
-      "version": "1.17.2",
+      "key": "w:jeffreypfau.mgba|0.10.5",
+      "winget_id": "JeffreyPfau.mGBA",
+      "slug": "jeffreypfau-mgba",
+      "version": "0.10.5",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/Hashicorp/Terraform/1.17.2/Hashicorp.Terraform.installer.yaml",
-        "https://releases.hashicorp.com/terraform/1.17.2/terraform_1.17.2_windows_386.zip",
-        "https://releases.hashicorp.com/terraform/1.17.2/terraform_1.17.2_windows_amd64.zip"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JeffreyPfau/mGBA/0.10.5/JeffreyPfau.mGBA.installer.yaml",
+        "https://github.com/mgba-emu/mgba/releases/download/0.10.5/mGBA-0.10.5-win64-installer.exe",
+        "https://github.com/mgba-emu/mgba/releases/download/0.10.5/mGBA-0.10.5-win32-installer.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1646,19 +1661,18 @@
       "evidence": ""
     },
     {
-      "key": "w:hashicorp.vagrant|2.4.9",
-      "winget_id": "Hashicorp.Vagrant",
-      "slug": "hashicorp-vagrant",
-      "version": "2.4.9",
+      "key": "w:jellyfin.jellyfinmediaplayer|1.12.0",
+      "winget_id": "Jellyfin.JellyfinMediaPlayer",
+      "slug": "jellyfin-jellyfinmediaplayer",
+      "version": "1.12.0",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/Hashicorp/Vagrant/2.4.9/Hashicorp.Vagrant.installer.yaml",
-        "https://releases.hashicorp.com/vagrant/2.4.9/vagrant_2.4.9_windows_i686.msi",
-        "https://releases.hashicorp.com/vagrant/2.4.9/vagrant_2.4.9_windows_amd64.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/Jellyfin/JellyfinMediaPlayer/1.12.0/Jellyfin.JellyfinMediaPlayer.installer.yaml",
+        "https://github.com/jellyfin/jellyfin-media-player/releases/download/v1.12.0/JellyfinMediaPlayer-1.12.0-windows-x64.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1666,19 +1680,18 @@
       "evidence": ""
     },
     {
-      "key": "w:hashicorp.vault|2.2.2",
-      "winget_id": "Hashicorp.Vault",
-      "slug": "hashicorp-vault",
-      "version": "2.2.2",
+      "key": "w:jellyfin.server|12.4",
+      "winget_id": "Jellyfin.Server",
+      "slug": "jellyfin-server",
+      "version": "12.4",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/Hashicorp/Vault/2.2.2/Hashicorp.Vault.installer.yaml",
-        "https://releases.hashicorp.com/vault/2.2.2/vault_2.2.2_windows_386.zip",
-        "https://releases.hashicorp.com/vault/2.2.2/vault_2.2.2_windows_amd64.zip"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/Jellyfin/Server/12.4/Jellyfin.Server.installer.yaml",
+        "https://repo.jellyfin.org/files/server/windows/stable/v12.4/amd64/jellyfin_12.4_windows-x64.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1686,18 +1699,19 @@
       "evidence": ""
     },
     {
-      "key": "w:hasleo.backupsuitefree|6.0.2.0",
-      "winget_id": "Hasleo.BackupSuiteFree",
-      "slug": "hasleo-backupsuitefree",
-      "version": "6.0.2.0",
+      "key": "w:jely2002.youtube-dl-gui|3.2.1",
+      "winget_id": "jely2002.youtube-dl-gui",
+      "slug": "jely2002-youtube-dl-gui",
+      "version": "3.2.1",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/Hasleo/BackupSuiteFree/6.0.2.0/Hasleo.BackupSuiteFree.installer.yaml",
-        "https://www.easyuefi.com/backup-software/downloads/Hasleo_Backup_Suite_Free.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/jely2002/youtube-dl-gui/3.2.1/jely2002.youtube-dl-gui.installer.yaml",
+        "https://github.com/jely2002/youtube-dl-gui/releases/download/app-v3.2.1/Open.Video.Downloader_3.2.1_x64-setup.exe",
+        "https://github.com/jely2002/youtube-dl-gui/releases/download/app-v3.2.1/Open.Video.Downloader_3.2.1_arm64-setup.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1705,18 +1719,20 @@
       "evidence": ""
     },
     {
-      "key": "w:haystacksoftware.arq|7.51.0.0",
-      "winget_id": "HaystackSoftware.Arq",
-      "slug": "haystacksoftware-arq",
-      "version": "7.51.0.0",
+      "key": "w:jesseduffield.lazygit|0.67.0",
+      "winget_id": "JesseDuffield.lazygit",
+      "slug": "jesseduffield-lazygit",
+      "version": "0.67.0",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/HaystackSoftware/Arq/7.51.0.0/HaystackSoftware.Arq.installer.yaml",
-        "https://www.arqbackup.com/download/arqbackup/Arq7.51.0.0.msi"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JesseDuffield/lazygit/0.67.0/JesseDuffield.lazygit.installer.yaml",
+        "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_Windows_32-bit.zip",
+        "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_Windows_x86_64.zip",
+        "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_Windows_arm64.zip"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1724,18 +1740,19 @@
       "evidence": ""
     },
     {
-      "key": "w:heidisql.heidisql|12.22.0.7382",
-      "winget_id": "HeidiSQL.HeidiSQL",
-      "slug": "heidisql-heidisql",
-      "version": "12.22.0.7382",
+      "key": "w:jetbrains.clion|2026.2.4",
+      "winget_id": "JetBrains.CLion",
+      "slug": "jetbrains-clion",
+      "version": "2026.2.4",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/HeidiSQL/HeidiSQL/12.22.0.7382/HeidiSQL.HeidiSQL.installer.yaml",
-        "https://github.com/HeidiSQL/HeidiSQL/releases/download/v12.22/HeidiSQL_12.22.0.7382_Setup.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/CLion/2026.2.4/JetBrains.CLion.installer.yaml",
+        "https://download.jetbrains.com/cpp/CLion-2026.2.4.exe",
+        "https://download.jetbrains.com/cpp/CLion-2026.2.4-aarch64.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1743,18 +1760,19 @@
       "evidence": ""
     },
     {
-      "key": "w:helix.helix|25.07.1",
-      "winget_id": "Helix.Helix",
-      "slug": "helix-helix",
-      "version": "25.07.1",
+      "key": "w:jetbrains.datagrip|2026.3.0.1",
+      "winget_id": "JetBrains.DataGrip",
+      "slug": "jetbrains-datagrip",
+      "version": "2026.3.0.1",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/Helix/Helix/25.07.1/Helix.Helix.installer.yaml",
-        "https://github.com/helix-editor/helix/releases/download/25.07.1/helix-25.07.1-x86_64-windows.zip"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/DataGrip/2026.3.0.1/JetBrains.DataGrip.installer.yaml",
+        "https://download.jetbrains.com/datagrip/datagrip-2026.3.0.1.exe",
+        "https://download.jetbrains.com/datagrip/datagrip-2026.3.0.1-aarch64.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1762,19 +1780,19 @@
       "evidence": ""
     },
     {
-      "key": "w:helm.helm|4.3.2",
-      "winget_id": "Helm.Helm",
-      "slug": "helm-helm",
-      "version": "4.3.2",
+      "key": "w:jetbrains.dataspell|2026.1.3.2",
+      "winget_id": "JetBrains.DataSpell",
+      "slug": "jetbrains-dataspell",
+      "version": "2026.1.3.2",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/Helm/Helm/4.3.2/Helm.Helm.installer.yaml",
-        "https://get.helm.sh/helm-v4.3.2-windows-amd64.zip",
-        "https://get.helm.sh/helm-v4.3.2-windows-arm64.zip"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/DataSpell/2026.1.3.2/JetBrains.DataSpell.installer.yaml",
+        "https://download.jetbrains.com/python/dataspell-2026.1.3.2.exe",
+        "https://download.jetbrains.com/python/dataspell-2026.1.3.2-aarch64.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1782,18 +1800,18 @@
       "evidence": ""
     },
     {
-      "key": "w:henry++.simplewall|3.8.7",
-      "winget_id": "Henry++.simplewall",
-      "slug": "henrypp-simplewall",
-      "version": "3.8.7",
+      "key": "w:jetbrains.dotpeek|2026.3.0.2",
+      "winget_id": "JetBrains.dotPeek",
+      "slug": "jetbrains-dotpeek",
+      "version": "2026.3.0.2",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/Henry++/simplewall/3.8.7/Henry++.simplewall.installer.yaml",
-        "https://github.com/henrypp/simplewall/releases/download/v.3.8.7/simplewall-3.8.7-setup.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/dotPeek/2026.3.0.2/JetBrains.dotPeek.installer.yaml",
+        "https://download.jetbrains.com/resharper/dotUltimate.2026.3.0.2/JetBrains.dotPeek.2026.3.0.2.web.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1801,19 +1819,19 @@
       "evidence": ""
     },
     {
-      "key": "w:hermannschinagl.linkshellextension|3.9.3.5",
-      "winget_id": "HermannSchinagl.LinkShellExtension",
-      "slug": "hermannschinagl-linkshellextension",
-      "version": "3.9.3.5",
+      "key": "w:jetbrains.gateway|2026.3.0.1",
+      "winget_id": "JetBrains.Gateway",
+      "slug": "jetbrains-gateway",
+      "version": "2026.3.0.1",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/HermannSchinagl/LinkShellExtension/3.9.3.5/HermannSchinagl.LinkShellExtension.installer.yaml",
-        "https://schinagl.priv.at/nt/hardlinkshellext/save/3935/HardLinkShellExt_X64.exe",
-        "https://schinagl.priv.at/nt/hardlinkshellext/save/3935/HardLinkShellExt_win32.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/Gateway/2026.3.0.1/JetBrains.Gateway.installer.yaml",
+        "https://download.jetbrains.com/idea/gateway/JetBrainsGateway-2026.3.0.1.exe",
+        "https://download.jetbrains.com/idea/gateway/JetBrainsGateway-2026.3.0.1-aarch64.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1821,21 +1839,19 @@
       "evidence": ""
     },
     {
-      "key": "w:heroicgameslauncher.heroicgameslauncher|2.22.4",
-      "winget_id": "HeroicGamesLauncher.HeroicGamesLauncher",
-      "slug": "heroicgameslauncher-heroicgameslauncher",
-      "version": "2.22.4",
+      "key": "w:jetbrains.goland|2026.3.0.1",
+      "winget_id": "JetBrains.GoLand",
+      "slug": "jetbrains-goland",
+      "version": "2026.3.0.1",
       "arch": "neutral",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/HeroicGamesLauncher/HeroicGamesLauncher/2.22.4/HeroicGamesLauncher.HeroicGamesLauncher.installer.yaml",
-        "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/releases/download/v2.22.4/Heroic-2.22.4-Setup-x64.exe",
-        "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/releases/download/v2.22.4/Heroic-2.22.4-Portable-x64.exe",
-        "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/releases/download/v2.22.4/Heroic-2.22.4-Setup-arm64.exe",
-        "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/releases/download/v2.22.4/Heroic-2.22.4-Portable-arm64.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/GoLand/2026.3.0.1/JetBrains.GoLand.installer.yaml",
+        "https://download.jetbrains.com/go/goland-2026.3.0.1.exe",
+        "https://download.jetbrains.com/go/goland-2026.3.0.1-aarch64.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
@@ -1843,38 +1859,19 @@
       "evidence": ""
     },
     {
-      "key": "w:heroku.herokucli|11.0.0",
-      "winget_id": "Heroku.HerokuCLI",
-      "slug": "heroku-herokucli",
-      "version": "11.0.0",
-      "arch": "neutral",
+      "key": "w:jetbrains.intellijidea.community|2025.3",
+      "winget_id": "JetBrains.IntelliJIDEA.Community",
+      "slug": "jetbrains-intellijidea-community",
+      "version": "2025.3",
+      "arch": "neutral,x64",
       "kind": "healthy",
       "outcome": "Ok",
       "reason": "",
       "note": "",
       "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/Heroku/HerokuCLI/11.0.0/Heroku.HerokuCLI.installer.yaml",
-        "https://cli-assets.heroku.com/channels/stable/heroku-x64.exe"
-      ],
-      "candidate_version": "",
-      "candidate_url": "",
-      "candidate_sha256": "",
-      "evidence": ""
-    },
-    {
-      "key": "w:hexchat.hexchat|2.16.2",
-      "winget_id": "HexChat.HexChat",
-      "slug": "hexchat-hexchat",
-      "version": "2.16.2",
-      "arch": "neutral",
-      "kind": "healthy",
-      "outcome": "Ok",
-      "reason": "",
-      "note": "",
-      "tried": [
-        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/HexChat/HexChat/2.16.2/HexChat.HexChat.installer.yaml",
-        "https://github.com/hexchat/hexchat/releases/download/v2.16.2/HexChat.2.16.2.x86.exe",
-        "https://github.com/hexchat/hexchat/releases/download/v2.16.2/HexChat.2.16.2.x64.exe"
+        "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/IntelliJIDEA/Community/2025.3/JetBrains.IntelliJIDEA.Community.installer.yaml",
+        "https://download.jetbrains.com/idea/idea-2025.3.exe",
+        "https://download.jetbrains.com/idea/idea-2025.3-aarch64.exe"
       ],
       "candidate_version": "",
       "candidate_url": "",
