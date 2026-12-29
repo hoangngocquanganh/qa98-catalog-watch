@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T09:42:02.7964434Z",
+  "updated_at": "2026-12-29T21:15:27.4795776Z",
   "last_run": {
-    "at": "2026-12-29T09:42:02.7964434Z",
-    "seconds": 32,
-    "failing": 63,
-    "healed": 39,
+    "at": "2026-12-29T21:15:27.4795776Z",
+    "seconds": 27,
+    "failing": 64,
+    "healed": 40,
     "blocked": 24,
-    "downloads": 28,
-    "downloaded_mb": 1919,
+    "downloads": 21,
+    "downloaded_mb": 851,
     "harvested": 0,
     "anchors": 478
   },
@@ -411,6 +411,26 @@
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/IObit/AdvancedSystemCare/20.0.1.256/IObit.AdvancedSystemCare.installer.yaml",
       "candidate_version": "20.1.0.293",
       "checked_at": "2026-12-28T23:51:21.1573525Z"
+    },
+    {
+      "vkey": "w:iobit.malwarefighter|14.0.0.1766",
+      "slug": "iobit-malwarefighter",
+      "winget_id": "IObit.MalwareFighter",
+      "version": "14.0.0.1766",
+      "kind": "winget_newer",
+      "url": "https://cdn.iobit.com/dl/iobit_malware_fighter_setup.exe",
+      "sha256": "75d99c19aa32b133c4a2b0131b6c8269bb84bb83b31af5f1dece789b34f5fa7d",
+      "size": 67640232,
+      "signer_subject": "CN=\"IObit Co., Ltd.\", O=\"IObit Co., Ltd.\", L=Chengdu, S=Sichuan, C=CN, OID.1.3.6.1.4.1.311.60.2.1.1=Chengdu, OID.1.3.6.1.4.1.311.60.2.1.2=Sichuan, OID.1.3.6.1.4.1.311.60.2.1.3=CN, SERIALNUMBER=91510107072412418F, OID.2.5.4.15=Private Organization",
+      "signer_thumbprint": "247D09F992D07CB1F1B6C992DA4003C4A3102B69",
+      "final_host": "cdn.iobit.com",
+      "hosts": [
+        "cdn.iobit.com"
+      ],
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=\"IObit Co., Ltd.\", O=\"IObit Co., Ltd.\", L=Chengdu, S=Sichuan, C=CN, OID.1.3.6.1.4.1.311.60.2.1.1=Chengdu, OID.1.3.6.1.4.1.311.60.2.1.2=Sichuan, OID.1.3.6.1.4.1.311.60.2.1.3=CN, SERIALNUMBER=91510107072412418F, OID.2.5.4.15=Private Organization\"; cùng chứng chỉ với bản tham chiếu 14.0.0.1766 (pin, thumbprint trùng); 64.5 MB (tham chiếu 64.7 MB)",
+      "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/IObit/MalwareFighter/14.0.0.1766/IObit.MalwareFighter.installer.yaml",
+      "candidate_version": "14.1.0.1796",
+      "checked_at": "2026-12-29T21:15:27.4795776Z"
     },
     {
       "vkey": "w:jtksoftware.joytokey|7.4.0",
