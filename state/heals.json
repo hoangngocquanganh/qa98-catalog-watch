@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T21:15:27.4795776Z",
+  "updated_at": "2026-12-30T09:26:12.7334203Z",
   "last_run": {
-    "at": "2026-12-29T21:15:27.4795776Z",
-    "seconds": 27,
-    "failing": 64,
+    "at": "2026-12-30T09:26:12.7334203Z",
+    "seconds": 33,
+    "failing": 65,
     "healed": 40,
-    "blocked": 24,
-    "downloads": 21,
-    "downloaded_mb": 851,
+    "blocked": 25,
+    "downloads": 30,
+    "downloaded_mb": 1918,
     "harvested": 0,
-    "anchors": 478
+    "anchors": 479
   },
   "heals": [
     {
@@ -533,6 +533,26 @@
       "checked_at": "2026-12-29T09:42:02.7964434Z"
     },
     {
+      "vkey": "w:malwarebytes.adwcleaner|8.8.1.639",
+      "slug": "malwarebytes-adwcleaner",
+      "winget_id": "Malwarebytes.AdwCleaner",
+      "version": "8.8.1.639",
+      "kind": "winget_newer",
+      "url": "https://adwcleaner.malwarebytes.com/adwcleaner?channel=release",
+      "sha256": "899e3adf70c020c58fddf37080832040c5d1ce9b12d784a484ccd2ee71db34e4",
+      "size": 9701752,
+      "signer_subject": "CN=Malwarebytes Inc, O=Malwarebytes Inc, L=Santa Clara, S=California, C=US, SERIALNUMBER=5430750, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
+      "signer_thumbprint": "C3B4897BD2D586C7527A0501BFF8C24DB710838C",
+      "final_host": "adwcleaner.malwarebytes.com",
+      "hosts": [
+        "adwcleaner.malwarebytes.com"
+      ],
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Malwarebytes Inc, O=Malwarebytes Inc, L=Santa Clara, S=California, C=US, SERIALNUMBER=5430750, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US\"; SHA-256 trùng manifest winget-pkgs bản 8.8.2.649; 9.3 MB",
+      "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Malwarebytes/AdwCleaner/8.8.1.639/Malwarebytes.AdwCleaner.installer.yaml",
+      "candidate_version": "8.8.2.649",
+      "checked_at": "2026-12-30T09:26:12.7334203Z"
+    },
+    {
       "vkey": "w:mega.megasync|6.7.1.0",
       "slug": "mega-megasync",
       "winget_id": "Mega.MEGASync",
@@ -599,8 +619,8 @@
       "version": "3.22.3",
       "kind": "winget_newer",
       "url": "https://www.ocenaudio.com/downloads/index.php/ocenaudio_windows64.exe",
-      "sha256": "4e3c3b34259928cf9aaba472218ca52729291cdb934be9796d591cf449494f5f",
-      "size": 61227776,
+      "sha256": "1deca054bb145b095359c4e1ea8863acc863041abf55ee247f4783f92cb9c943",
+      "size": 61419448,
       "signer_subject": "CN=Rui Seara Junior, O=Rui Seara Junior, S=Santa Catarina, C=BR",
       "signer_thumbprint": "3C106B30200122F2401BAF61EECB33D6E9592D59",
       "final_host": "3c80cb58ada14a02e3df326d2a3095cf.r2.cloudflarestorage.com",
@@ -608,10 +628,10 @@
         "www.ocenaudio.com",
         "3c80cb58ada14a02e3df326d2a3095cf.r2.cloudflarestorage.com"
       ],
-      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Rui Seara Junior, O=Rui Seara Junior, S=Santa Catarina, C=BR\"; cùng chứng chỉ với bản tham chiếu 3.22.3 (pin, thumbprint trùng); 58.4 MB (tham chiếu 58.1 MB)",
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Rui Seara Junior, O=Rui Seara Junior, S=Santa Catarina, C=BR\"; cùng chứng chỉ với bản tham chiếu 3.22.3 (pin, thumbprint trùng); 58.6 MB (tham chiếu 58.1 MB)",
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/o/Ocenaudio/Ocenaudio/3.22.3/Ocenaudio.Ocenaudio.installer.yaml",
-      "candidate_version": "3.22.5",
-      "checked_at": "2026-12-28T09:53:50.2154512Z"
+      "candidate_version": "3.22.6",
+      "checked_at": "2026-12-30T09:26:12.7334203Z"
     },
     {
       "vkey": "w:perplexity.comet|157.0.8103.368",
@@ -632,7 +652,7 @@
       "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"E=dmitryp@perplexity.ai, CN=\"PERPLEXITY AI, INC.\", O=\"PERPLEXITY AI, INC.\", L=San Francisco, S=California, C=US, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US, SERIALNUMBER=6909743, OID.2.5.4.15=Private Organization\"; cùng chứng chỉ với bản tham chiếu 158.0.8127.333 (winget, thumbprint trùng); 178.6 MB (tham chiếu 230.5 MB)",
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/Perplexity/Comet/157.0.8103.368/Perplexity.Comet.installer.yaml",
       "candidate_version": "159.0.8154.574",
-      "checked_at": "2026-12-28T09:53:50.2154512Z"
+      "checked_at": "2026-12-30T09:26:12.7334203Z"
     },
     {
       "vkey": "w:quora.poe|1.1.40",
@@ -652,7 +672,7 @@
       "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=\"Quora, Inc.\", O=\"Quora, Inc.\", L=Mountain View, S=California, C=US\"; cùng chứng chỉ với bản tham chiếu 1.1.48 (winget, thumbprint trùng); 115.6 MB (tham chiếu 115.6 MB)",
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/q/Quora/Poe/1.1.40/Quora.Poe.installer.yaml",
       "candidate_version": "1.1.48",
-      "checked_at": "2026-12-28T09:53:50.2154512Z"
+      "checked_at": "2026-12-30T09:26:12.7334203Z"
     },
     {
       "vkey": "w:rockstargames.launcher|1.0.110.3150",
@@ -672,28 +692,7 @@
       "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=\"Rockstar Games, Inc.\", OU=Rockstar Partners, O=\"Rockstar Games, Inc.\", L=New York, S=New York, C=US\"; cùng chứng chỉ với bản tham chiếu 1.0.111.3202 (winget, thumbprint trùng); 105.5 MB (tham chiếu 105.5 MB)",
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RockstarGames/Launcher/1.0.110.3150/RockstarGames.Launcher.installer.yaml",
       "candidate_version": "1.0.111.3202",
-      "checked_at": "2026-12-28T09:53:50.2154512Z"
-    },
-    {
-      "vkey": "w:sibersystems.goodsync|12.11.14.4",
-      "slug": "sibersystems-goodsync",
-      "winget_id": "SiberSystems.GoodSync",
-      "version": "12.11.14.4",
-      "kind": "winget_newer",
-      "url": "https://www.goodsync.com/download/GoodSync-vsub-Setup.msi",
-      "sha256": "119842a44705323749ba77b927d4c537686a50fe2cc63073eaf8b034c4a3652c",
-      "size": 83947520,
-      "signer_subject": "CN=Siber Systems, O=Siber Systems, S=Virginia, C=US",
-      "signer_thumbprint": "B745796BD3492350C170EFF5691813F3C2FC298E",
-      "final_host": "services.goodsync.com",
-      "hosts": [
-        "www.goodsync.com",
-        "services.goodsync.com"
-      ],
-      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Siber Systems, O=Siber Systems, S=Virginia, C=US\"; cùng chứng chỉ với bản tham chiếu 12.11.14.4 (pin, thumbprint trùng); 80.1 MB (tham chiếu 79.7 MB)",
-      "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/SiberSystems/GoodSync/12.11.14.4/SiberSystems.GoodSync.installer.yaml",
-      "candidate_version": "12.12.1.1",
-      "checked_at": "2026-12-28T09:53:50.2154512Z"
+      "checked_at": "2026-12-30T09:26:12.7334203Z"
     },
     {
       "vkey": "w:softdeluxe.freedownloadmanager|6.36.0.7128",
@@ -701,19 +700,19 @@
       "winget_id": "SoftDeluxe.FreeDownloadManager",
       "version": "6.36.0.7128",
       "kind": "winget_newer",
-      "url": "https://files2.freedownloadmanager.org/6/latest/fdm_x64_setup.exe",
-      "sha256": "e786c3c17a2c8af5abe15fa91c80661b30d7e5b9cb740f6b8c437ed5e2bfc240",
-      "size": 54109400,
+      "url": "https://dn3.freedownloadmanager.org/6/latest/fdm_x64_setup.exe",
+      "sha256": "f9910b896b96b7f6561f1ad958aae89065955d536726be021c4d6ee84a776520",
+      "size": 54556344,
       "signer_subject": "E=administrator@softdeluxe.com, CN=Softdeluxe LLC, O=Softdeluxe LLC, L=Minsk, S=Minsk, C=BY",
       "signer_thumbprint": "BE0D55314F859BE0341756C1853F01F67EDBEFB8",
-      "final_host": "files2.freedownloadmanager.org",
+      "final_host": "dn3.freedownloadmanager.org",
       "hosts": [
-        "files2.freedownloadmanager.org"
+        "dn3.freedownloadmanager.org"
       ],
-      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"E=administrator@softdeluxe.com, CN=Softdeluxe LLC, O=Softdeluxe LLC, L=Minsk, S=Minsk, C=BY\"; cùng chứng chỉ với bản tham chiếu 6.36.0.7128 (pin, thumbprint trùng); 51.6 MB (tham chiếu 49.8 MB)",
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"E=administrator@softdeluxe.com, CN=Softdeluxe LLC, O=Softdeluxe LLC, L=Minsk, S=Minsk, C=BY\"; cùng chứng chỉ với bản tham chiếu 6.36.0.7128 (pin, thumbprint trùng); 52.0 MB (tham chiếu 49.8 MB)",
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/SoftDeluxe/FreeDownloadManager/6.36.0.7128/SoftDeluxe.FreeDownloadManager.installer.yaml",
-      "candidate_version": "6.37.0.7199",
-      "checked_at": "2026-12-28T09:53:50.2154512Z"
+      "candidate_version": "6.38.0.7290",
+      "checked_at": "2026-12-30T09:26:12.7334203Z"
     },
     {
       "vkey": "w:softperfect.networkscanner|26.9",
@@ -753,7 +752,7 @@
       "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Spotify AB, O=Spotify AB, L=Stockholm, C=SE, SERIALNUMBER=556703-7485, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=SE\"; cùng chứng chỉ với bản tham chiếu 1.3.12.2781.g1dd5c2566d12 (winget, thumbprint trùng); 163.0 MB (tham chiếu 156.4 MB)",
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/Spotify/Spotify/1.3.11.2657.gab535a3f4acc/Spotify.Spotify.installer.yaml",
       "candidate_version": "1.3.14.3042.gfdd7fef95d9f",
-      "checked_at": "2026-12-28T09:53:50.2154512Z"
+      "checked_at": "2026-12-30T09:26:12.7334203Z"
     },
     {
       "vkey": "w:toggl.toggltrack|10.18.1",
@@ -773,7 +772,7 @@
       "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Toggl OÜ, O=Toggl OÜ, S=Harjumaa, C=EE\"; cùng chứng chỉ với bản tham chiếu 10.18.2 (winget, thumbprint trùng); 117.1 MB (tham chiếu 117.1 MB)",
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Toggl/TogglTrack/10.18.1/Toggl.TogglTrack.installer.yaml",
       "candidate_version": "10.19.0",
-      "checked_at": "2026-12-28T09:53:50.2154512Z"
+      "checked_at": "2026-12-30T09:26:12.7334203Z"
     },
     {
       "vkey": "w:ubisoft.connect|175.2.0.13423",
@@ -793,7 +792,7 @@
       "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=UBISOFT ENTERTAINMENT INC., O=UBISOFT ENTERTAINMENT INC., L=San Francisco, S=California, C=US\"; cùng người ký với bản tham chiếu 175.2.0.13423 (pin), chứng chỉ đã gia hạn; 250.9 MB (tham chiếu 251.0 MB)",
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/u/Ubisoft/Connect/175.2.0.13423/Ubisoft.Connect.installer.yaml",
       "candidate_version": "175.4.0.13459",
-      "checked_at": "2026-12-28T09:53:50.2154512Z"
+      "checked_at": "2026-12-30T09:26:12.7334203Z"
     },
     {
       "vkey": "w:wire.wire|3.46.5382",
@@ -925,6 +924,12 @@
       "slug": "razerinc-razerinstaller-synapse3",
       "version": "1.22.0.737",
       "reason_vi": "máy chủ chặn bot: tải được với User-Agent trình duyệt + Referer trang chủ: HTTP 403; winget-pkgs chưa có bản mới hơn 1.22.0.737"
+    },
+    {
+      "vkey": "w:sibersystems.goodsync|12.11.14.4",
+      "slug": "sibersystems-goodsync",
+      "version": "12.11.14.4",
+      "reason_vi": "installer của manifest winget-pkgs bản mới hơn: SHA-256 không trùng manifest winget-pkgs của link này (SHA-256 2a33bfaed3efd8215607e3d9cbaab63c4f56a01f21d6f3a90ddbe9e24ce4cad2, 80.3 MB)"
     },
     {
       "vkey": "w:techpowerup.gpu-z|2.72.0",
@@ -3583,6 +3588,16 @@
       "thumbprint": "2AC14E4727E50C42282FD5BEE4B8CD3F4630E77D",
       "source": "pin",
       "at": "2026-11-14T09:02:40.6390042Z"
+    },
+    {
+      "id": "w:malwarebytes.adwcleaner",
+      "version": "8.8.2.649",
+      "sha256": "899e3adf70c020c58fddf37080832040c5d1ce9b12d784a484ccd2ee71db34e4",
+      "size": 9701752,
+      "subject": "CN=Malwarebytes Inc, O=Malwarebytes Inc, L=Santa Clara, S=California, C=US, SERIALNUMBER=5430750, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
+      "thumbprint": "C3B4897BD2D586C7527A0501BFF8C24DB710838C",
+      "source": "winget",
+      "at": "2026-12-30T09:26:12.7334203Z"
     },
     {
       "id": "w:mariadb.server",
