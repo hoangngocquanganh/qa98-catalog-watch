@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T09:32:19.7391586Z",
+  "updated_at": "2026-12-31T20:57:39.2121243Z",
   "last_run": {
-    "at": "2026-12-31T09:32:19.7391586Z",
-    "seconds": 40,
-    "failing": 65,
+    "at": "2026-12-31T20:57:39.2121243Z",
+    "seconds": 31,
+    "failing": 66,
     "healed": 40,
-    "blocked": 25,
-    "downloads": 30,
-    "downloaded_mb": 2064,
+    "blocked": 26,
+    "downloads": 22,
+    "downloaded_mb": 867,
     "harvested": 0,
     "anchors": 479
   },
@@ -888,6 +888,12 @@
       "slug": "microsoft-sysinternals-sysmon",
       "version": "15.22",
       "reason_vi": "installer của manifest winget-pkgs bản mới hơn: tệp không có chữ ký Authenticode hợp lệ (UnknownError) (SHA-256 7f9a33d68973834b02f0b37409aaf46f1d0b69e5f2ea3b1b5006b48b9da8660c, 3.5 MB)"
+    },
+    {
+      "vkey": "w:mirc.mirc|7.83",
+      "slug": "mirc-mirc",
+      "version": "7.83",
+      "reason_vi": "máy chủ chặn bot: tải được với User-Agent trình duyệt + Referer trang chủ: HTTP 403; winget-pkgs chưa có bản mới hơn 7.83"
     },
     {
       "vkey": "w:nikse.subtitleedit|5.4.0",
