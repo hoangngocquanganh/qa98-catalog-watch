@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "tool_version": "1.1.0",
-  "checked_at": "2027-01-01T20:34:31.3088589Z",
+  "checked_at": "2027-01-02T01:37:11.4859868Z",
   "enabled": true,
   "config_from_server": true,
   "config": {
@@ -11,12 +11,12 @@
     "concurrency_per_host": 2,
     "run_now_after": ""
   },
-  "ran_probe": true,
+  "ran_probe": false,
   "last_probe_at": "2027-01-01T20:34:31.3088589Z",
   "catalog_revision": 414,
-  "total_keys": 1016,
-  "hidden": 63,
-  "cycle_position": 810,
+  "total_keys": 0,
+  "hidden": 0,
+  "cycle_position": 0,
   "error": "",
   "pages": {
     "catalog_revision": 414,
@@ -1662,6 +1662,108 @@
       "checked_at": "2026-12-31T09:32:19.7391586Z"
     },
     {
+      "vkey": "w:ocenaudio.ocenaudio|3.22.3",
+      "slug": "ocenaudio-ocenaudio",
+      "winget_id": "Ocenaudio.Ocenaudio",
+      "version": "3.22.3",
+      "kind": "winget_newer",
+      "url": "https://www.ocenaudio.com/downloads/index.php/ocenaudio_windows64.exe",
+      "sha256": "1deca054bb145b095359c4e1ea8863acc863041abf55ee247f4783f92cb9c943",
+      "size": 61419448,
+      "signer_subject": "CN=Rui Seara Junior, O=Rui Seara Junior, S=Santa Catarina, C=BR",
+      "signer_thumbprint": "3C106B30200122F2401BAF61EECB33D6E9592D59",
+      "final_host": "3c80cb58ada14a02e3df326d2a3095cf.r2.cloudflarestorage.com",
+      "hosts": [
+        "www.ocenaudio.com",
+        "3c80cb58ada14a02e3df326d2a3095cf.r2.cloudflarestorage.com"
+      ],
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Rui Seara Junior, O=Rui Seara Junior, S=Santa Catarina, C=BR\"; cùng chứng chỉ với bản tham chiếu 3.22.3 (pin, thumbprint trùng); 58.6 MB (tham chiếu 58.1 MB)",
+      "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/o/Ocenaudio/Ocenaudio/3.22.3/Ocenaudio.Ocenaudio.installer.yaml",
+      "candidate_version": "3.22.6",
+      "checked_at": "2027-01-01T21:22:33.6304536Z"
+    },
+    {
+      "vkey": "w:perplexity.comet|157.0.8103.368",
+      "slug": "perplexity-comet",
+      "winget_id": "Perplexity.Comet",
+      "version": "157.0.8103.368",
+      "kind": "winget_newer",
+      "url": "https://www.perplexity.ai/rest/browser/download?platform=win_x64&channel=stable",
+      "sha256": "6aa122cee7661b5e2056256cd63feab278d1644c4ecff1cd913e1f87f2e7af3c",
+      "size": 187312784,
+      "signer_subject": "E=dmitryp@perplexity.ai, CN=\"PERPLEXITY AI, INC.\", O=\"PERPLEXITY AI, INC.\", L=San Francisco, S=California, C=US, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US, SERIALNUMBER=6909743, OID.2.5.4.15=Private Organization",
+      "signer_thumbprint": "8CFB9438B9B067F76A972856C1CDD17559808ED7",
+      "final_host": "pplx-browser-binaries.a0adf9b772aecba4fa8883581f3c9180.r2.cloudflarestorage.com",
+      "hosts": [
+        "www.perplexity.ai",
+        "pplx-browser-binaries.a0adf9b772aecba4fa8883581f3c9180.r2.cloudflarestorage.com"
+      ],
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"E=dmitryp@perplexity.ai, CN=\"PERPLEXITY AI, INC.\", O=\"PERPLEXITY AI, INC.\", L=San Francisco, S=California, C=US, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US, SERIALNUMBER=6909743, OID.2.5.4.15=Private Organization\"; cùng chứng chỉ với bản tham chiếu 158.0.8127.333 (winget, thumbprint trùng); 178.6 MB (tham chiếu 230.5 MB)",
+      "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/Perplexity/Comet/157.0.8103.368/Perplexity.Comet.installer.yaml",
+      "candidate_version": "159.0.8154.574",
+      "checked_at": "2027-01-01T21:22:33.6304536Z"
+    },
+    {
+      "vkey": "w:quora.poe|1.1.40",
+      "slug": "quora-poe",
+      "winget_id": "Quora.Poe",
+      "version": "1.1.40",
+      "kind": "winget_newer",
+      "url": "https://desktop-app.poecdn.net/downloads/PoeSetup.exe",
+      "sha256": "7289927f035ab6ab5613c69bad0b3db6196d68da602b43601f7eab8abaecb38c",
+      "size": 121218128,
+      "signer_subject": "CN=\"Quora, Inc.\", O=\"Quora, Inc.\", L=Mountain View, S=California, C=US",
+      "signer_thumbprint": "561122DC9236C32E04E1C80BFBBCE1B4A7EF619F",
+      "final_host": "desktop-app.poecdn.net",
+      "hosts": [
+        "desktop-app.poecdn.net"
+      ],
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=\"Quora, Inc.\", O=\"Quora, Inc.\", L=Mountain View, S=California, C=US\"; cùng chứng chỉ với bản tham chiếu 1.1.48 (winget, thumbprint trùng); 115.6 MB (tham chiếu 115.6 MB)",
+      "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/q/Quora/Poe/1.1.40/Quora.Poe.installer.yaml",
+      "candidate_version": "1.1.48",
+      "checked_at": "2027-01-01T21:22:33.6304536Z"
+    },
+    {
+      "vkey": "w:rockstargames.launcher|1.0.110.3150",
+      "slug": "rockstargames-launcher",
+      "winget_id": "RockstarGames.Launcher",
+      "version": "1.0.110.3150",
+      "kind": "winget_newer",
+      "url": "https://gamedownloads.rockstargames.com/public/installer/Rockstar-Games-Launcher.exe",
+      "sha256": "4d032c062ed5374ac203a490ee17e3c60d90a29e67493dfde15499aa3998453f",
+      "size": 110667384,
+      "signer_subject": "CN=\"Rockstar Games, Inc.\", OU=Rockstar Partners, O=\"Rockstar Games, Inc.\", L=New York, S=New York, C=US",
+      "signer_thumbprint": "AD00A9C3007FD1450A559D0634547B075AD3E688",
+      "final_host": "gamedownloads.rockstargames.com",
+      "hosts": [
+        "gamedownloads.rockstargames.com"
+      ],
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=\"Rockstar Games, Inc.\", OU=Rockstar Partners, O=\"Rockstar Games, Inc.\", L=New York, S=New York, C=US\"; cùng chứng chỉ với bản tham chiếu 1.0.111.3202 (winget, thumbprint trùng); 105.5 MB (tham chiếu 105.5 MB)",
+      "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RockstarGames/Launcher/1.0.110.3150/RockstarGames.Launcher.installer.yaml",
+      "candidate_version": "1.0.111.3202",
+      "checked_at": "2027-01-01T21:22:33.6304536Z"
+    },
+    {
+      "vkey": "w:softdeluxe.freedownloadmanager|6.36.0.7128",
+      "slug": "softdeluxe-freedownloadmanager",
+      "winget_id": "SoftDeluxe.FreeDownloadManager",
+      "version": "6.36.0.7128",
+      "kind": "winget_newer",
+      "url": "https://dn3.freedownloadmanager.org/6/latest/fdm_x64_setup.exe",
+      "sha256": "f9910b896b96b7f6561f1ad958aae89065955d536726be021c4d6ee84a776520",
+      "size": 54556344,
+      "signer_subject": "E=administrator@softdeluxe.com, CN=Softdeluxe LLC, O=Softdeluxe LLC, L=Minsk, S=Minsk, C=BY",
+      "signer_thumbprint": "BE0D55314F859BE0341756C1853F01F67EDBEFB8",
+      "final_host": "dn3.freedownloadmanager.org",
+      "hosts": [
+        "dn3.freedownloadmanager.org"
+      ],
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"E=administrator@softdeluxe.com, CN=Softdeluxe LLC, O=Softdeluxe LLC, L=Minsk, S=Minsk, C=BY\"; cùng chứng chỉ với bản tham chiếu 6.36.0.7128 (pin, thumbprint trùng); 52.0 MB (tham chiếu 49.8 MB)",
+      "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/SoftDeluxe/FreeDownloadManager/6.36.0.7128/SoftDeluxe.FreeDownloadManager.installer.yaml",
+      "candidate_version": "6.38.0.7290",
+      "checked_at": "2027-01-01T21:22:33.6304536Z"
+    },
+    {
       "vkey": "w:softperfect.networkscanner|26.9",
       "slug": "softperfect-networkscanner",
       "winget_id": "SoftPerfect.NetworkScanner",
@@ -1680,6 +1782,66 @@
       "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/SoftPerfect/NetworkScanner/26.9/SoftPerfect.NetworkScanner.installer.yaml",
       "candidate_version": "26.12",
       "checked_at": "2026-12-31T09:32:19.7391586Z"
+    },
+    {
+      "vkey": "w:spotify.spotify|1.3.11.2657.gab535a3f4acc",
+      "slug": "spotify-spotify",
+      "winget_id": "Spotify.Spotify",
+      "version": "1.3.11.2657.gab535a3f4acc",
+      "kind": "winget_newer",
+      "url": "https://download.scdn.co/SpotifyFullSetupX64.exe",
+      "sha256": "ceba3041c2748dfcf8849b24ea619c85f07082c2cf354429e6a3bc2b6869696d",
+      "size": 170912416,
+      "signer_subject": "CN=Spotify AB, O=Spotify AB, L=Stockholm, C=SE, SERIALNUMBER=556703-7485, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=SE",
+      "signer_thumbprint": "7287E33F0E02D3E581EE80B647B334653BE171E0",
+      "final_host": "download.scdn.co",
+      "hosts": [
+        "download.scdn.co"
+      ],
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Spotify AB, O=Spotify AB, L=Stockholm, C=SE, SERIALNUMBER=556703-7485, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=SE\"; cùng chứng chỉ với bản tham chiếu 1.3.12.2781.g1dd5c2566d12 (winget, thumbprint trùng); 163.0 MB (tham chiếu 156.4 MB)",
+      "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/Spotify/Spotify/1.3.11.2657.gab535a3f4acc/Spotify.Spotify.installer.yaml",
+      "candidate_version": "1.3.14.3042.gfdd7fef95d9f",
+      "checked_at": "2027-01-01T21:22:33.6304536Z"
+    },
+    {
+      "vkey": "w:toggl.toggltrack|10.18.1",
+      "slug": "toggl-toggltrack",
+      "winget_id": "Toggl.TogglTrack",
+      "version": "10.18.1",
+      "kind": "winget_newer",
+      "url": "https://toggl.com/track/toggl-desktop/downloads/windows/stable/TogglTrack-windows64.exe",
+      "sha256": "d87fc12650924fe5f2f0a8225169c7512471c2105f70b14dcf3cecd17c5dfd28",
+      "size": 122814496,
+      "signer_subject": "CN=Toggl OÜ, O=Toggl OÜ, S=Harjumaa, C=EE",
+      "signer_thumbprint": "31F0AD4067783EC887401620D5D34B8770497599",
+      "final_host": "toggl.com",
+      "hosts": [
+        "toggl.com"
+      ],
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=Toggl OÜ, O=Toggl OÜ, S=Harjumaa, C=EE\"; cùng chứng chỉ với bản tham chiếu 10.18.2 (winget, thumbprint trùng); 117.1 MB (tham chiếu 117.1 MB)",
+      "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Toggl/TogglTrack/10.18.1/Toggl.TogglTrack.installer.yaml",
+      "candidate_version": "10.19.0",
+      "checked_at": "2027-01-01T21:22:33.6304536Z"
+    },
+    {
+      "vkey": "w:ubisoft.connect|175.2.0.13423",
+      "slug": "ubisoft-connect",
+      "winget_id": "Ubisoft.Connect",
+      "version": "175.2.0.13423",
+      "kind": "winget_newer",
+      "url": "https://static3.cdn.ubi.com/orbit/launcher_installer/UbisoftConnectInstaller.exe",
+      "sha256": "b8ea1cad19af2d73501d0e6cd808065003d327b99a6adf7496dee787ba6c9ddb",
+      "size": 263106208,
+      "signer_subject": "CN=UBISOFT ENTERTAINMENT INC., O=UBISOFT ENTERTAINMENT INC., L=San Francisco, S=California, C=US",
+      "signer_thumbprint": "4C7B6FA9AB41BE76475AFD62354358C1DF21AB61",
+      "final_host": "static3.cdn.ubi.com",
+      "hosts": [
+        "static3.cdn.ubi.com"
+      ],
+      "evidence_vi": "installer của manifest winget-pkgs bản mới hơn; Authenticode hợp lệ, ký bởi \"CN=UBISOFT ENTERTAINMENT INC., O=UBISOFT ENTERTAINMENT INC., L=San Francisco, S=California, C=US\"; cùng người ký với bản tham chiếu 175.2.0.13423 (pin), chứng chỉ đã gia hạn; 250.9 MB (tham chiếu 251.0 MB)",
+      "from_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/u/Ubisoft/Connect/175.2.0.13423/Ubisoft.Connect.installer.yaml",
+      "candidate_version": "175.4.0.13459",
+      "checked_at": "2027-01-01T21:22:33.6304536Z"
     },
     {
       "vkey": "w:wire.wire|3.46.5382",
@@ -1744,67 +1906,61 @@
       "vkey": "w:magic-wormhole.magic-wormhole|0.24.0",
       "slug": "magic-wormhole-magic-wormhole",
       "version": "0.24.0",
-      "reason_vi": "installer của manifest winget-pkgs bản mới hơn: tệp không có chữ ký Authenticode hợp lệ (NotSigned) (SHA-256 28270f31b56fb91125be99f80ffbaa0ad29064a7bda9ad5f918297e7c1acf11f, 31.2 MB); hết hạn mức tải của lượt này, để lượt sau"
+      "reason_vi": "installer của manifest winget-pkgs bản mới hơn: tệp không có chữ ký Authenticode hợp lệ (NotSigned) (SHA-256 28270f31b56fb91125be99f80ffbaa0ad29064a7bda9ad5f918297e7c1acf11f, 31.2 MB); installer của manifest winget-pkgs bản mới hơn: tệp không có chữ ký Authenticode hợp lệ (NotSigned) (SHA-256 a08509ff46f7ede69fa8e283ee6d11cd32d8b899ab952a7f0dd35464d62bc412, 23.8 MB)"
     },
     {
       "vkey": "w:microsoft.sysinternals.autoruns|14.3",
       "slug": "microsoft-sysinternals-autoruns",
       "version": "14.3",
-      "reason_vi": "hết hạn mức tải của lượt này, để lượt sau"
+      "reason_vi": "installer của manifest winget-pkgs bản mới hơn: tệp không có chữ ký Authenticode hợp lệ (UnknownError) (SHA-256 986a89d58b44018deac4ea960575dc3a2b895b790e2c181219748898543455ad, 3.2 MB)"
     },
     {
       "vkey": "w:microsoft.sysinternals.processmonitor|4.13",
       "slug": "microsoft-sysinternals-processmonitor",
       "version": "4.13",
-      "reason_vi": "hết hạn mức tải của lượt này, để lượt sau"
+      "reason_vi": "installer của manifest winget-pkgs bản mới hơn: tệp không có chữ ký Authenticode hợp lệ (UnknownError) (SHA-256 f4156a80f127f65d40decdcedc7c50720f7bdbc9f81dce34e3a2f8d9737b561f, 6.9 MB)"
     },
     {
       "vkey": "w:microsoft.sysinternals.pstools|2026-11-05",
       "slug": "microsoft-sysinternals-pstools",
       "version": "2026-11-05",
-      "reason_vi": "hết hạn mức tải của lượt này, để lượt sau"
+      "reason_vi": "installer của manifest winget-pkgs bản mới hơn: tệp không có chữ ký Authenticode hợp lệ (UnknownError) (SHA-256 deec880b471a9c8c70443bf6a180051fbcc48a546176841cffd9486bf10471de, 4.9 MB)"
     },
     {
       "vkey": "w:microsoft.sysinternals.rammap|1.63",
       "slug": "microsoft-sysinternals-rammap",
       "version": "1.63",
-      "reason_vi": "hết hạn mức tải của lượt này, để lượt sau"
+      "reason_vi": "installer của manifest winget-pkgs bản mới hơn: tệp không có chữ ký Authenticode hợp lệ (UnknownError) (SHA-256 ff0f3dbb5132fcbe55290e9114b4712d5796a2baf05fb77005d72a5a6f7240f2, 0.7 MB)"
     },
     {
       "vkey": "w:microsoft.sysinternals.sysmon|15.22",
       "slug": "microsoft-sysinternals-sysmon",
       "version": "15.22",
-      "reason_vi": "hết hạn mức tải của lượt này, để lượt sau"
+      "reason_vi": "installer của manifest winget-pkgs bản mới hơn: tệp không có chữ ký Authenticode hợp lệ (UnknownError) (SHA-256 7f9a33d68973834b02f0b37409aaf46f1d0b69e5f2ea3b1b5006b48b9da8660c, 3.5 MB)"
     },
     {
       "vkey": "w:nikse.subtitleedit|5.4.0",
       "slug": "nikse-subtitleedit",
       "version": "5.4.0",
-      "reason_vi": "hết hạn mức tải của lượt này, để lượt sau"
+      "reason_vi": "installer của manifest winget-pkgs bản mới hơn: tệp không có chữ ký Authenticode hợp lệ (NotSigned) (SHA-256 1f99f2807df3fa463d458dc937bb92d80740671316bcd08d5c910d319aa7807b, 59.8 MB)"
     },
     {
       "vkey": "w:nordsecurity.nordpass|7.13.7",
       "slug": "nordsecurity-nordpass",
       "version": "7.13.7",
-      "reason_vi": "hết hạn mức tải của lượt này, để lượt sau"
-    },
-    {
-      "vkey": "w:ocenaudio.ocenaudio|3.22.3",
-      "slug": "ocenaudio-ocenaudio",
-      "version": "3.22.3",
-      "reason_vi": "hết hạn mức tải của lượt này, để lượt sau"
+      "reason_vi": "installer của manifest winget-pkgs bản mới hơn: NGƯỜI KÝ ĐỔI: bản tham chiếu \"E=admin@nordvpn.com, CN=nordvpn s.a., O=nordvpn s.a., STREET=\"PH F&F Tower, 50th Street & 56th Street, Suite 32-D\", L=Panama City, S=Panama, C=PA, OID.1.3.6.1.4.1.311.60.2.1.3=PA, SERIALNUMBER=155694934, OID.2.5.4.15=Private Organization\", tệp mới \"E=admin@nordvpn.com, CN=nordvpn s.a., O=nordvpn s.a., L=Panama City, S=Panama, C=PA, OID.1.3.6.1.4.1.311.60.2.1.3=PA, SERIALNUMBER=155694934, OID.2.5.4.15=Private Organization\" (SHA-256 72c6bdf49702181473db1caa964eb4df80a2e58081c9ff91d64e236028d5e754, 123.6 MB)"
     },
     {
       "vkey": "w:passmark.performancetest|11.1.1014.0",
       "slug": "passmark-performancetest",
       "version": "11.1.1014.0",
-      "reason_vi": "hết hạn mức tải của lượt này, để lượt sau; winget-pkgs chưa có bản mới hơn 11.1.1014.0"
+      "reason_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới): chưa có chữ ký tham chiếu của gói (bản tốt đã ghim) để đối chiếu; tệp mới ký bởi \"CN=PassMark Software Pty Ltd, O=PassMark Software Pty Ltd, S=New South Wales, C=AU, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=AU, SERIALNUMBER=49 099 321 392\" (SHA-256 b925a90d7ba6083a0d99195d169216ef1281e312f9e354036e2a53411e84da96, 151.1 MB); winget-pkgs chưa có bản mới hơn 11.1.1014.0"
     },
     {
       "vkey": "w:paulpacifico.shutterencoder|20.5",
       "slug": "paulpacifico-shutterencoder",
       "version": "20.5",
-      "reason_vi": "hết hạn mức tải của lượt này, để lượt sau"
+      "reason_vi": "máy chủ chặn bot: tải được với User-Agent trình duyệt + Referer trang chủ: HTTP 503"
     },
     {
       "vkey": "w:pearai.pearai|1.8.9",
@@ -1813,52 +1969,22 @@
       "reason_vi": "không sinh được link thay thế cho lỗi \"HTTP 404\" (winget-pkgs chưa có bản mới hơn 1.8.9)"
     },
     {
-      "vkey": "w:perplexity.comet|157.0.8103.368",
-      "slug": "perplexity-comet",
-      "version": "157.0.8103.368",
-      "reason_vi": "hết hạn mức tải của lượt này, để lượt sau"
-    },
-    {
-      "vkey": "w:quora.poe|1.1.40",
-      "slug": "quora-poe",
-      "version": "1.1.40",
-      "reason_vi": "hết hạn mức tải của lượt này, để lượt sau"
-    },
-    {
       "vkey": "w:razerinc.razerinstaller.synapse3|1.22.0.737",
       "slug": "razerinc-razerinstaller-synapse3",
       "version": "1.22.0.737",
-      "reason_vi": "hết hạn mức tải của lượt này, để lượt sau; winget-pkgs chưa có bản mới hơn 1.22.0.737"
-    },
-    {
-      "vkey": "w:rockstargames.launcher|1.0.110.3150",
-      "slug": "rockstargames-launcher",
-      "version": "1.0.110.3150",
-      "reason_vi": "hết hạn mức tải của lượt này, để lượt sau"
+      "reason_vi": "máy chủ chặn bot: tải được với User-Agent trình duyệt + Referer trang chủ: HTTP 403; winget-pkgs chưa có bản mới hơn 1.22.0.737"
     },
     {
       "vkey": "w:sibersystems.goodsync|12.11.14.4",
       "slug": "sibersystems-goodsync",
       "version": "12.11.14.4",
-      "reason_vi": "hết hạn mức tải của lượt này, để lượt sau"
-    },
-    {
-      "vkey": "w:softdeluxe.freedownloadmanager|6.36.0.7128",
-      "slug": "softdeluxe-freedownloadmanager",
-      "version": "6.36.0.7128",
-      "reason_vi": "hết hạn mức tải của lượt này, để lượt sau"
-    },
-    {
-      "vkey": "w:spotify.spotify|1.3.11.2657.gab535a3f4acc",
-      "slug": "spotify-spotify",
-      "version": "1.3.11.2657.gab535a3f4acc",
-      "reason_vi": "hết hạn mức tải của lượt này, để lượt sau"
+      "reason_vi": "installer của manifest winget-pkgs bản mới hơn: SHA-256 không trùng manifest winget-pkgs của link này (SHA-256 2a33bfaed3efd8215607e3d9cbaab63c4f56a01f21d6f3a90ddbe9e24ce4cad2, 80.3 MB)"
     },
     {
       "vkey": "w:techpowerup.gpu-z|2.72.0",
       "slug": "techpowerup-gpu-z",
       "version": "2.72.0",
-      "reason_vi": "hết hạn mức tải của lượt này, để lượt sau; winget-pkgs chưa có bản mới hơn 2.72.0"
+      "reason_vi": "link cố định không ghi số phiên bản: HTTP 404; winget-pkgs chưa có bản mới hơn 2.72.0"
     },
     {
       "vkey": "w:techpowerup.nvcleanstall|1.19.0",
@@ -1876,13 +2002,7 @@
       "vkey": "w:tidalmusicas.tidal|2.48.0",
       "slug": "tidalmusicas-tidal",
       "version": "2.48.0",
-      "reason_vi": "hết hạn mức tải của lượt này, để lượt sau; winget-pkgs chưa có bản mới hơn 2.48.0"
-    },
-    {
-      "vkey": "w:toggl.toggltrack|10.18.1",
-      "slug": "toggl-toggltrack",
-      "version": "10.18.1",
-      "reason_vi": "hết hạn mức tải của lượt này, để lượt sau"
+      "reason_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới): chưa có chữ ký tham chiếu của gói (bản tốt đã ghim) để đối chiếu; tệp mới ký bởi \"CN=TIDAL Music AS, O=TIDAL Music AS, L=Oslo, C=NO\" (SHA-256 ff9ee574c3f6ac13ddb5b54a3e399f72fb9d54c31a06acb0435d022b317fff64, 131.2 MB); winget-pkgs chưa có bản mới hơn 2.48.0"
     },
     {
       "vkey": "w:tonec.internetdownloadmanager|6.43.19",
@@ -1891,16 +2011,10 @@
       "reason_vi": "không sinh được link thay thế cho lỗi \"winget manifest missing\" (winget-pkgs đã xoá cả thư mục gói)"
     },
     {
-      "vkey": "w:ubisoft.connect|175.2.0.13423",
-      "slug": "ubisoft-connect",
-      "version": "175.2.0.13423",
-      "reason_vi": "hết hạn mức tải của lượt này, để lượt sau"
-    },
-    {
       "vkey": "w:virtualdesktop.streamer|1.34.25",
       "slug": "virtualdesktop-streamer",
       "version": "1.34.25",
-      "reason_vi": "hết hạn mức tải của lượt này, để lượt sau; winget-pkgs chưa có bản mới hơn 1.34.25"
+      "reason_vi": "nhà phát hành thay tệp tại chỗ (cùng link, SHA-256 mới): chưa có chữ ký tham chiếu của gói (bản tốt đã ghim) để đối chiếu; tệp mới ký bởi \"CN=\"Virtual Desktop, Inc\", O=\"Virtual Desktop, Inc\", L=Los Angeles, S=California, C=US, SERIALNUMBER=5848606, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=California, OID.1.3.6.1.4.1.311.60.2.1.3=US\" (SHA-256 1034b427785a3474dc6273ee0c3d4a7af8dc0ef782d0ddf8d20b001f3e677256, 74.5 MB); winget-pkgs chưa có bản mới hơn 1.34.25"
     }
   ]
 }
